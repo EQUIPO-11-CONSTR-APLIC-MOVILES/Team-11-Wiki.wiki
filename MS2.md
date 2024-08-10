@@ -24,7 +24,8 @@ User will have access to deeply descriptions of all the access points, elevators
 # Interviews
 ## Santiago Chamie Rey 
 ### Interview structure
-[[Interview s]]
+
+
 
 ### Interview summary
 ### Full interview

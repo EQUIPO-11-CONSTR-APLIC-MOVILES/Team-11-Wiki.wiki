@@ -25,7 +25,28 @@ User will have access to deeply descriptions of all the access points, elevators
 ## Santiago Chamie Rey 
 ### Interview structure
 
+_University Gastronomic Offer_
 
+1. How often do you get food from places around the university? 
+> Get to know the interviewee and find out if they would use an app targeting this theme.
+2. What places do you frequent?
+> Get to know their preferences.
+3. How long have you been going to these places?
+> Check if they are the target audience for this application.
+4. How often do you go get food somewhere you have never been before? Why?
+> Find out the reason why people don't try different things that often, proving the hypothesis, and confirming the utility of an application for this issue.
+5. Do you like trying out different kinds of food? Why or why not?
+> Verify if people like the interviewee see trying different kinds of food as something they desire.
+6. Would you use an application that displayed the restaurants and their information, in order to invite users to try new places? Why or why not?
+> Know directly if the interviewee would be interested in an application with this purpose.
+7. Who do you think would gain the most from this type of application?
+> Find out who the interviewee would consider the target audience for this application.
+8. Do you think the problem tackled by this application needs to be addressed?
+> Confirm if the problem is something that people want to be fixed, or if they are not interested.
+9. What features would you expect an application with this purpose to have in order to be useful?
+> Get the interviewee's perspective on the problem by making them consider the features the app needs for them to be interested.
+10. Would having an application of this kind encourage you to visit new places to eat?
+> Question the utility of the application in terms of if it would accomplish its purpose.
 
 ### Interview summary
 ### Full interview
@@ -67,9 +88,6 @@ User will have access to deeply descriptions of all the access points, elevators
 * Evaluate the need and effect of reviews (Hypothesis)
 11. How do you feel about discovering new places (not restaurants, i.e. the zone behind the ML building) in the Uniandes’ area? Can you tell us about previous experiences? Where there restaurants? How did you feel?
 * Evaluate the hypothesis of location information (Hypothesis)
-
-
-
 
 ### Interview summary
 ### Full interview

@@ -22,4 +22,10 @@ We propose an application that can lead people with disability to explore and kn
 User will have access to deeply descriptions of all the access points, elevators, ramps etc, so they can identify it easily. Besides this, they could leave comments for the campus managers so they can enhance the experience for handicaps inside the campus
 
 # Interviews
+## Santiago Chamie Rey 
+### Interview structure
 
+
+### Interview summary
+### Full interview
+### Situations

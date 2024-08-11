@@ -52,6 +52,8 @@ User will have access to deeply descriptions of all the access points, elevators
 
 ## Daniel Escalante Perez - University Gastronomic offer 
 ### Interview structure
+**Introduction:** Hello, my name is Daniel Escalante Perez, Systems and Computer Engineering student and I am currently coursing the Mobile App Development course. We are looking to solve a problem with a software solution going through a human centric design process, this means that the first phase is to empathize with people in the context of a problem to see their needs and how we can solve them. With this interview we are looking to gain insight on hypotheses we have on the personas, problem and solutions for further phases. Before we begin, are you ok with me recording the interview?
+
 1. Tell us about yourself. (Name, age, type of member in the Uniandes Area) 
 > Get to know more and make a profile of the interviewee
 2. How often do you eat on campus or around? What meals? 

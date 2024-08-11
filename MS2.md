@@ -22,10 +22,8 @@ We propose an application that can lead people with disability to explore and kn
 User will have access to deeply descriptions of all the access points, elevators, ramps etc, so they can identify it easily. Besides this, they could leave comments for the campus managers so they can enhance the experience for handicaps inside the campus
 
 # Interviews
-## Santiago Chamie Rey 
+## Santiago Chamie Rey - University Gastronomic offer
 ### Interview structure
-
-_University Gastronomic Offer_
 
 1. How often do you get food from places around the university? 
 > Get to know the interviewee and find out if they would use an app targeting this theme.
@@ -52,7 +50,7 @@ _University Gastronomic Offer_
 ### Full interview
 ### Situations
 
-## Daniel Escalante Perez
+## Daniel Escalante Perez 
 ### Interview structure
 1. Tell us about yourself. (Name, age, type of member in the Uniandes Area) 
 * Get to know more and make a profile of the interviewee
@@ -88,6 +86,43 @@ _University Gastronomic Offer_
 * Evaluate the need and effect of reviews (Hypothesis)
 11. How do you feel about discovering new places (not restaurants, i.e. the zone behind the ML building) in the Uniandes’ area? Can you tell us about previous experiences? Where there restaurants? How did you feel?
 * Evaluate the hypothesis of location information (Hypothesis)
+
+### Interview summary
+### Full interview
+### Situations
+
+## Diego Ortiz - InMobile App
+### Interview structure
+
+1. Can you describe any challenges you’ve faced while navigating the campus?
+> Follow-up: How often do these challenges occur?
+
+2. Which specific areas or buildings on campus do you find the most difficult to access?
+> Follow-up: Are there any specific routes you avoid because of accessibility issues?
+
+3. What features would you find most useful in an app designed to help navigate the campus?
+> Follow-up: Would you prioritize information about ramps, elevators, or accessible entrances?
+
+4. How do you currently find information about accessible routes or facilities on campus?
+> Follow-up: How accurate and helpful do you find these sources?
+
+5. Are there any existing technologies or tools you use to assist with navigation on campus?
+> Follow-up: What do you like or dislike about these tools?
+
+6. How important is it to have real-time information about accessibility (e.g., temporary blockages, construction)?
+> Follow-up: How would you like to receive such updates (e.g., notifications, maps)?
+
+7. Would you use a feature that allows you to leave feedback or report issues related to accessibility?
+> Follow-up: What type of feedback or issues would you report?
+
+8. How would you prefer to see information about accessibility points (e.g., maps, lists, interactive features)?
+> Follow-up: How detailed should this information be?
+
+9. What concerns or reservations do you have about using a mobile app to navigate the campus?
+> Follow-up: How could these concerns be addressed?
+
+10. Do you have any suggestions or ideas for additional features that would make this app more helpful for you?
+> Follow-up: Are there any features you’ve seen in other apps that you think could be useful?
 
 ### Interview summary
 ### Full interview

@@ -127,3 +127,8 @@ User will have access to deeply descriptions of all the access points, elevators
 ### Interview summary
 ### Full interview
 ### Situations
+### Interviewees hunt
+In order to find people with disabilities we consider would be useful to use massive canals on social media to attract potential interviewees. In this case we have posted a publication on a Uniandes informal students group called "CBUs que deberias meter" at Facebook:
+
+![image](https://github.com/user-attachments/assets/8cafd84d-d091-4f31-b788-c5dd50a49d7c)
+

@@ -105,6 +105,61 @@ User will have access to deeply descriptions of all the access points, elevators
 ### Full interview
 ### Situations
 
+## Samuel Goncalves - University Gastronomic offer 
+### Interview structure
+**Introduction:** Hello, my name is Daniel Escalante Perez, Systems and Computer Engineering student and I am currently coursing the Mobile App Development course. We are looking to solve a problem with a software solution going through a human centric design process, this means that the first phase is to empathize with people in the context of a problem to see their needs and how we can solve them. With this interview we are looking to gain insight on hypotheses we have on the personas, problem and solutions for further phases. Before we begin, are you ok with me recording the interview?
+
+1. Tell us about yourself. (Name, age, type of member in the Uniandes Area) 
+> Get to know more and make a profile of the interviewee
+2. How often do you eat on campus or around? What meals? 
+> Check if he/she is a costumer of the university zone’s restaurants
+
+> Check if categorizing restaurants by meal is useful (Solution hypothesis)
+3. When not in a hurry, where do you go depending on the meal you are having? How often do you go there? Why? Feelings?
+> Understand the process of picking a restaurant. (Understand the problem)
+
+> Evaluate the variety of restaurants that the person likes, knows and goes when having time to eat. Check if the list is limited. (Understand the problem)
+ 
+> Check if categorizing restaurants by meal is useful (Solution hypothesis)
+
+> To know if people choose restaurants based on available time. (Solution hypothesis)
+
+> Understand possible situations and journey maps related to the problem (Information for method 1 and 2)
+4. When in a hurry, where do you go depending on the meal you are having? How often do you go there? Why? Feelings?
+> Understand the process of picking a restaurant. (Understand the problem)
+
+> Evaluate the variety of restaurants that the person likes, knows and goes when in a hurry. Check if the list is limited. (Understand the problem) 
+
+> To know if people choose restaurants based on available time. (Solution hypothesis)
+
+> Understand possible situations and journey maps related to the problem (Information for method 1 and 2)
+5. Tell us the areas where your favorite restaurants are. Note: Try to mention hidden areas or not that known restaurants to see if visibility is a problem.
+> Evaluate if visibility is a problem (Solution hypothesis) (Understand the problem)
+
+> Check if not knowing a location limits the user (Solution hypothesis)
+6. How often do you try a new/unknown restaurant in the area? Do you like trying out new places? Why? What do you feel when doing so? How do you feel about the unknown aspects about it? (i.e. You are not sure you will like it, what does it offer, where it is?)
+> Evaluate diversification and expansion of the options the person has (Understand the problem)
+
+> Understand possible situations related to the problem (Information for method 1)
+
+> Evaluate if people give new restaurant chances or if they need a push to get started in the zone. (Solution hypothesis)
+7. How do you get to know about new/unknown restaurants around the area or/and what motivates you to try them? Friends/Family? Advertisements? You see them in your daily walking/driving routes? Would you use an app for this purpose? Give details
+> Evaluate current methods of restaurant discovery (Understand the problem)
+
+> Validate if software would be used to tackle the problem (Solution hypothesis)
+8. Describe in detail the process of going to a restaurant and ordering mentioning aspects of the context, related actors, thoughts and feelings.
+> Development of situations and journey maps (Methods 1 and 2)
+9. Would you find useful a mobile solution where you can list restaurants based on categories and time requirements, and get detailed information about them? (i.e. Location, menu, prices, reviews, description) Would you add something or remove something?
+> Validate hypotheses on the solution of the problem (Solution hypothesis)
+10. How does the opinion of others (reviews, voice to voice comments) on restaurants affect your view on them? 
+> Evaluate the need and effect of reviews (Solution hypothesis)
+11. How do you feel about discovering new places (not restaurants, i.e. the zone behind the ML building) in the Uniandes’ area? Can you tell us about previous experiences? Where there restaurants? How did you feel?
+> Evaluate the hypothesis of location information (Solution hypothesis)
+
+### Interview summary
+### Full interview
+### Situations
+
 ## Diego Ortiz - InMobile App
 ### Interview structure
 

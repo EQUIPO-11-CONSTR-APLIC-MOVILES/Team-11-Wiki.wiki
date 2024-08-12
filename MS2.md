@@ -164,6 +164,9 @@ User will have access to deeply descriptions of all the access points, elevators
 > To gather insights on how to improve the app’s functionalities and enhance the user experience.
 
 ### Interview summary
+
+
+
 ### Full interview
 ### Situations
 

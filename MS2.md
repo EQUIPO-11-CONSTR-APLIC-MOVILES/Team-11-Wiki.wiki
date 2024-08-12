@@ -167,7 +167,41 @@ User will have access to deeply descriptions of all the access points, elevators
 ### Full interview
 ### Situations
 
-***
+## Manuela Pacheco Malagón - Recycling Points in Bogotá
+### Interview structure
+
+**Introduction:** Hello, my name is Manuela Pacheco Malagón, and I’m a student of Systems and Computer Engineering. I’m currently working on a project for my Mobile App Development course, where I’m exploring the potential for an application that could help people in Bogotá find recycling points and composting services based on their current location.
+
+The purpose of this interview is to gather insights and understand the challenges people face when trying to recycle or compost their waste. Your feedback will be invaluable in shaping an app that addresses these issues effectively. I appreciate your time and willingness to share your experiences.
+
+
+1. Where do you live (neighborhood or locality in Bogotá)?
+> Defining the geographic distribution of users within Bogotá. This can help in identifying areas with higher or lower access to recycling and composting points.
+2. What types of waste do you regularly dispose of, and how do you currently manage your waste disposal?
+> Understanding the interviewee's current waste disposal habits and identifying which types of waste are most relevant to them.
+3. Are you aware of any recycling or composting points in your area? If so, how did you find out about them?
+> Measuring awareness of existing recycling and composting points
+4. What challenges do you face when trying to recycle or compost your waste?
+> Identifying issues in the current process of recycling or composting.
+5. Have you ever looked for specific recycling or composting points and had difficulty finding them? Can you describe that experience?
+> Understanding the user experience in searching for these points.
+6. How do you feel about using a mobile application to find recycling and composting points near you? What features would be most useful to you?
+> Estimating interest in the proposed solution and identify the most desired features.
+7. What do you think are the most important factors when choosing a recycling or composting point (e.g., distance, type of waste accepted, operating hours, home collection)?
+> Determining the criteria users consider when selecting a recycling or composting point.
+8. Are there any specific types of waste you struggle to dispose of properly?
+> Discovering less obvious or neglected types of waste that might need more attention within the application.
+9. Who else in your household or community is involved in waste disposal, and how do they influence your recycling or composting practices?
+> Understanding the broader social context and how other individuals might affect the interviewee's behaviors.
+10. How often do you use mobile applications to find services or locations (e.g., maps, restaurant finders, service directories)?
+> Study the interviewee's familiarity and comfort level with using mobile apps for finding services. 
+
+
+### Interview summary
+### Full interview
+### Situations
+
+
 
 ## Diego Ortiz - InMobile App
 ### Interview structure

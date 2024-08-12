@@ -109,7 +109,7 @@ User will have access to deeply descriptions of all the access points, elevators
 ### Interview structure
 **Introduction:** Hi, my name is Samuel Goncalves, and I’m a Systems and Computer Engineering student. I’m working on a project to develop a mobile app that addresses an important issue in Bogotá: the lack of awareness about recycling points across the city. I’d like to ask you a few questions to better understand the experiences of people who are concerned about the environment and interested in recycling. Your insights will help shape a solution that truly meets the needs of Bogotá’s residents.
 
-1. Tell us about yourself (Name, age, career, etc) 
+1. Tell us about yourself, where do you live? (Name, age, career, etc) 
 
 >  Get to know more and make a profile of the interviewee
 

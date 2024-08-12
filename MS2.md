@@ -111,23 +111,23 @@ User will have access to deeply descriptions of all the access points, elevators
 
 1. Tell us about yourself (Name, age, career, etc) 
 
-> Get to know more and make a profile of the interviewee
+>  Get to know more and make a profile of the interviewee
 
 2. How often do you recycle?
 
-> To assess the interviewee's awareness and habits regarding recycling.
+>  To assess the interviewee's awareness and habits regarding recycling.
 
 3. Are there any recycling points near your home or university? Do you know the location of any recycling points?
 
->  (Understand the problem)
+>  Evaluate the knowledge of people about the recycling points.
 
-> Validate the problem by determining if the interviewee is aware of nearby recycling points and how many they can identify (Validate the problem). 
+>  Validate the problem by determining if the interviewee is aware of nearby recycling points and how many they can identify. 
 
 4. How often do you throw away cables, technology waste, Tetrapak®, or light bulbs? If you do, do you use recycling points?
 
-> Validate if people are using recycling points to dispose of these specific items  (Validate the problem)
+> Validate if people are using recycling points to dispose of these specific items  
 
-> Understand why people do or do not use recycling points when disposing of these items (Understand the problem) 
+> Understand why people do or do not use recycling points when disposing of these items 
 
 5. If you go to a recycling point, how did you find out about it? If you don’t know about any recycling points, why do you think that is?
 
@@ -155,13 +155,13 @@ User will have access to deeply descriptions of all the access points, elevators
 
 > Understand the journey map
 
-9. Would you find useful a mobile solution that shows the recycling points locations and finds the closest one to the current location?
+9. Would you find it useful to have a mobile solution that shows recycling point locations and finds the closest one to your current location?
 
-> Validate if a mobile app can be relevant and solves the problem for the users.
+> To validate if a mobile app could be relevant and effectively address the problem for users.
 
-10. Based on the previous answer which funcionalities you would change or add to the app to give be more useful and get a better experience for the user?
+10. Based on your previous answer, what functionalities would you change or add to the app to make it more useful and provide a better experience for users?
 
-> Evaluate the need and effect of reviews (Solution hypothesis)
+> To gather insights on how to improve the app’s functionalities and enhance the user experience.
 
 ### Interview summary
 ### Full interview

@@ -155,20 +155,19 @@ User will have access to deeply descriptions of all the access points, elevators
 
 > Understand the journey map
 
-9. Would you find useful a mobile solution where you can list restaurants based on categories and time requirements, and get detailed information about them? (i.e. Location, menu, prices, reviews, description) Would you add something or remove something?
+9. Would you find useful a mobile solution that shows the recycling points locations and finds the closest one to the current location?
 
-> Validate hypotheses on the solution of the problem (Solution hypothesis)
-10. How does the opinion of others (reviews, voice to voice comments) on restaurants affect your view on them? 
+> Validate if a mobile app can be relevant and solves the problem for the users.
+
+10. Based on the previous answer which funcionalities you would change or add to the app to give be more useful and get a better experience for the user?
 
 > Evaluate the need and effect of reviews (Solution hypothesis)
-
-11. How do you feel about discovering new places (not restaurants, i.e. the zone behind the ML building) in the Uniandes’ area? Can you tell us about previous experiences? Where there restaurants? How did you feel?
-
-> Evaluate the hypothesis of location information (Solution hypothesis)
 
 ### Interview summary
 ### Full interview
 ### Situations
+
+***
 
 ## Diego Ortiz - InMobile App
 ### Interview structure

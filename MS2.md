@@ -244,3 +244,49 @@ In order to find people with disabilities we consider would be useful to use mas
 
 ![image](https://github.com/user-attachments/assets/8cafd84d-d091-4f31-b788-c5dd50a49d7c)
 
+
+## Luis Felipe Torres Galvis - Turn machine
+### Interview structure
+
+**Introduction:** Hello, my name is Luis Felipe Torres Galvis, a Systems and Computer Engineering student currently enrolled in the Mobile App Development course. We are working on solving a real-world problem through a software solution, and we are adopting a human-centered design approach. This means that the first phase involves empathizing with people affected by the problem to understand their needs and how we might address them. Your insights during this interview will help us validate our hypotheses about the personas, the problem, and potential solutions for the next phases. Before we start, are you comfortable with me recording this interview?
+
+1. Tell us about yourself. (Name, age, occupation, relationship with the business area or service industry)
+> Get to know the interviewee's background and understand their interaction with environments where queues are common.
+
+2. How often do you find yourself waiting in queues? Where do these queues usually occur (e.g., pharmacies, restaurants, banks)? How long do you usually wait?
+> Assess the frequency and types of queues the interviewee encounters to understand the scope of the problem.
+
+3. Can you describe a recent experience where you had to wait in a queue? What were you waiting for, how long did you wait, and how did you feel during the wait?
+> Gain insight into the emotional and practical impact of waiting in queues.
+
+4. What do you usually do while waiting in a queue? Do you feel that this time could be better spent elsewhere? How do you feel about the current methods of queue management (e.g., physical queues, number systems, beepers)?
+> Understand the perceived inefficiency of queues and how current systems are viewed.
+
+5. In your opinion, what makes waiting in a queue particularly \*emotion answered in 4.\*? Can you think of any situations where the waiting experience was especially like this?
+> Identify the pain points that make queuing experiences negative and areas where improvement is needed.
+
+6. Have you ever used any virtual queue systems or apps that help manage waiting times (e.g., appointment booking, mobile ordering)? If yes, what was your experience like? If no, why haven’t you used them?
+> Evaluate the interviewee’s familiarity with and attitudes towards existing virtual queue solutions.
+
+7. If there were a mobile app that could virtualize queues, allowing you to hold your place in line remotely and receive notifications when it’s your turn, would you use it? What features would you find most useful in such an app?
+> Validate the solution hypothesis and gather ideas for features that would enhance user experience.
+
+8. Would you trust a virtual queue system to keep your place in line? What concerns would you have about using such a system?
+> Address potential trust issues and concerns related to the implementation of a virtual queue system.
+
+9. How important is it to you to know your estimated waiting time or your position in the queue while waiting? Would this information influence your decision to wait or seek an alternative?
+> Understand the importance of transparency in queue management and how it affects user decisions.
+
+10. How does the experience of waiting in queues affect your perception of the business or service? Have you ever decided not to return to a place because of long waits?
+> Assess the impact of queue management on customer loyalty and business reputation.
+
+11. Would you be willing to provide feedback through a mobile app about your queue experience? What would motivate you to do so?
+> Evaluate the willingness to engage in feedback and how it can be incentivized.
+
+12. Can you think of any other areas of your life where waiting is a common issue? How would a virtual queue solution benefit you in those situations?
+> Explore other contexts where a virtual queue solution could be applied and gain insights into potential market expansion.
+
+
+### Interview summary
+### Full interview
+### Situations

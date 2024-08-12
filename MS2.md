@@ -137,7 +137,7 @@ User will have access to deeply descriptions of all the access points, elevators
 
 > Analyze the reasons why people might not be aware of the existence of recycling points.
 
-6. If you started using a recycling point or found one that was closer to your home, how do you think it would benefit you?
+6. If you started using a recycling point or found a new one that was closer to your home, how do you think it would benefit you?
 
 >  Evaluate the impact of the solution on people.
 

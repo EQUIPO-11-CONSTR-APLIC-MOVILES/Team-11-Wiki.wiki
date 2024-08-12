@@ -105,27 +105,25 @@ User will have access to deeply descriptions of all the access points, elevators
 ### Full interview
 ### Situations
 
-## Samuel Goncalves - University Gastronomic offer 
+## Samuel Goncalves - Recycling Points in Bogotá
 ### Interview structure
-**Introduction:** Hello, my name is Daniel Escalante Perez, Systems and Computer Engineering student and I am currently coursing the Mobile App Development course. We are looking to solve a problem with a software solution going through a human centric design process, this means that the first phase is to empathize with people in the context of a problem to see their needs and how we can solve them. With this interview we are looking to gain insight on hypotheses we have on the personas, problem and solutions for further phases. Before we begin, are you ok with me recording the interview?
+**Introduction:** Hi, my name is Samuel Goncalves, and I’m a Systems and Computer Engineering student. I’m working on a project to develop a mobile app that addresses an important issue in Bogotá: the lack of awareness about recycling points across the city. I’d like to ask you a few questions to better understand the experiences of people who are concerned about the environment and interested in recycling. Your insights will help shape a solution that truly meets the needs of Bogotá’s residents.
 
-1. Tell us about yourself. (Name, age, type of member in the Uniandes Area) 
+1. Tell us about yourself (Name, age, career, etc) 
+
 > Get to know more and make a profile of the interviewee
-2. How often do you eat on campus or around? What meals? 
-> Check if he/she is a costumer of the university zone’s restaurants
 
-> Check if categorizing restaurants by meal is useful (Solution hypothesis)
-3. When not in a hurry, where do you go depending on the meal you are having? How often do you go there? Why? Feelings?
-> Understand the process of picking a restaurant. (Understand the problem)
+2. How often do you recycle?
 
-> Evaluate the variety of restaurants that the person likes, knows and goes when having time to eat. Check if the list is limited. (Understand the problem)
- 
-> Check if categorizing restaurants by meal is useful (Solution hypothesis)
+> To assess the interviewee's awareness and habits regarding recycling.
 
-> To know if people choose restaurants based on available time. (Solution hypothesis)
+3. Are there any recycling points near your home or university? Do you know the location of any recycling points?
+>  (Validate the problem)
+
+> Validate the problem by determining if the interviewee is aware of nearby recycling points and how many they can identify (Understand the problem). 
 
 > Understand possible situations and journey maps related to the problem (Information for method 1 and 2)
-4. When in a hurry, where do you go depending on the meal you are having? How often do you go there? Why? Feelings?
+4. How often do you throw away cables and technology wastes,tetrapack or light bulbs? If you do it you use recycling points?
 > Understand the process of picking a restaurant. (Understand the problem)
 
 > Evaluate the variety of restaurants that the person likes, knows and goes when in a hurry. Check if the list is limited. (Understand the problem) 

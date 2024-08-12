@@ -165,11 +165,7 @@ User will have access to deeply descriptions of all the access points, elevators
 
 ### Interview summary
 
-[Interview summary](https://github.com/EQUIPO-11-CONSTR-APLIC-MOVILES/Team-11-Wiki/blob/main/MS2%20-%20Full%20Interview/Full%20interview%20Samuel%20Goncalves.mp4)
-
 ### Full interview
-
-
 
 ### Situations
 

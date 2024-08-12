@@ -118,40 +118,52 @@ User will have access to deeply descriptions of all the access points, elevators
 > To assess the interviewee's awareness and habits regarding recycling.
 
 3. Are there any recycling points near your home or university? Do you know the location of any recycling points?
->  (Validate the problem)
 
-> Validate the problem by determining if the interviewee is aware of nearby recycling points and how many they can identify (Understand the problem). 
+>  (Understand the problem)
 
-> Understand possible situations and journey maps related to the problem (Information for method 1 and 2)
-4. How often do you throw away cables and technology wastes,tetrapack or light bulbs? If you do it you use recycling points?
-> Understand the process of picking a restaurant. (Understand the problem)
+> Validate the problem by determining if the interviewee is aware of nearby recycling points and how many they can identify (Validate the problem). 
 
-> Evaluate the variety of restaurants that the person likes, knows and goes when in a hurry. Check if the list is limited. (Understand the problem) 
+4. How often do you throw away cables, technology waste, Tetrapak®, or light bulbs? If you do, do you use recycling points?
 
-> To know if people choose restaurants based on available time. (Solution hypothesis)
+> Validate if people are using recycling points to dispose of these specific items  (Validate the problem)
 
-> Understand possible situations and journey maps related to the problem (Information for method 1 and 2)
-5. Tell us the areas where your favorite restaurants are. Note: Try to mention hidden areas or not that known restaurants to see if visibility is a problem.
-> Evaluate if visibility is a problem (Solution hypothesis) (Understand the problem)
+> Understand why people do or do not use recycling points when disposing of these items (Understand the problem) 
 
-> Check if not knowing a location limits the user (Solution hypothesis)
-6. How often do you try a new/unknown restaurant in the area? Do you like trying out new places? Why? What do you feel when doing so? How do you feel about the unknown aspects about it? (i.e. You are not sure you will like it, what does it offer, where it is?)
-> Evaluate diversification and expansion of the options the person has (Understand the problem)
+5. If you go to a recycling point, how did you find out about it? If you don’t know about any recycling points, why do you think that is?
 
-> Understand possible situations related to the problem (Information for method 1)
+>  To understand how people discover recycling points.
 
-> Evaluate if people give new restaurant chances or if they need a push to get started in the zone. (Solution hypothesis)
-7. How do you get to know about new/unknown restaurants around the area or/and what motivates you to try them? Friends/Family? Advertisements? You see them in your daily walking/driving routes? Would you use an app for this purpose? Give details
-> Evaluate current methods of restaurant discovery (Understand the problem)
+>  Evaluate if information about recycling points is easily accessible.
 
-> Validate if software would be used to tackle the problem (Solution hypothesis)
-8. Describe in detail the process of going to a restaurant and ordering mentioning aspects of the context, related actors, thoughts and feelings.
-> Development of situations and journey maps (Methods 1 and 2)
+> Analyze the reasons why people might not be aware of the existence of recycling points.
+
+6. If you started using a recycling point or found one that was closer to your home, how do you think it would benefit you?
+
+>  Evaluate the impact of the solution on people.
+
+> Understand the benefits of the solution for both people and the environment.
+
+> Assess whether people would start using recycling points.
+
+7. Do you frequently search for information about recycling points for specific types of waste, or is this not important to you?
+
+> To determine if people are genuinely interested in learning more about recycling points.
+
+> Analyze if a mobile app is a good solution for this problem.
+
+8. Describe in detail the process of going to a recycling point. How much time do you spend? Does the point accept all types of waste? Is it easily accessible and visible? If you don’t go to a recycling point, describe what you think the ideal experience would be like.
+
+> Understand the journey map
+
 9. Would you find useful a mobile solution where you can list restaurants based on categories and time requirements, and get detailed information about them? (i.e. Location, menu, prices, reviews, description) Would you add something or remove something?
+
 > Validate hypotheses on the solution of the problem (Solution hypothesis)
 10. How does the opinion of others (reviews, voice to voice comments) on restaurants affect your view on them? 
+
 > Evaluate the need and effect of reviews (Solution hypothesis)
+
 11. How do you feel about discovering new places (not restaurants, i.e. the zone behind the ML building) in the Uniandes’ area? Can you tell us about previous experiences? Where there restaurants? How did you feel?
+
 > Evaluate the hypothesis of location information (Solution hypothesis)
 
 ### Interview summary

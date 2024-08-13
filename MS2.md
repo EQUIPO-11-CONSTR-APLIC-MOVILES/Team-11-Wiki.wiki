@@ -317,3 +317,6 @@ In order to find people with disabilities we consider would be useful to use mas
 ### Interview summary
 ### Full interview
 ### Situations
+
+# Journey Maps
+![luisJourneyMap](https://github.com/user-attachments/assets/d29cefb5-af2b-42fd-ab2c-66b2224d7a5e)

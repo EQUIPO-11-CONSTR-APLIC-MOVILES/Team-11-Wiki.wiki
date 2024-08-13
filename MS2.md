@@ -182,6 +182,14 @@ User will have access to deeply descriptions of all the access points, elevators
 
 ### Situations
 
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | A person is looking lost with a bag full of plastic bottles and paper for recycling, trying to find a recycling point. | He is disoriented and a little desperate. | He is acting this way because he waited a full month, keeping the plastic bottles and paper, as he wants to start recycling. A friend told him that doing so might give him some discounts at his favorite coffee shop. | A young man who lives alone in Bogotá. |
+| 2 | A lady goes down with her weekly recycling to deposit it at a recycling point, but when she arrives, all the containers are full. | She is angry and demotivated by the situation. | This is happening because she recycles frequently, but the recycling point she usually visits has been consistently disorganized and overflowing lately. She has to leave her bags on the ground, contributing to the mess. | A young lady who recycles frequently. |
+| 3 | A man who lives in a central area of Bogotá, has never recycled because he believes there are no recycling points near his house. | He feels bad because he wants to recycle but doesn’t know where the recycling points are located. | The man feels this way because he always collects items to recycle but can't find a recycling point, and there isn’t enough information about them in his neighborhood. | A middle-aged man who lives in Bogotá. |
+| 4 | A mother tries to teach her children the importance of recycling, but when she goes to the recycling point, it only accepts plastic bottles, and she has electronic waste. | She feels lost and saddened along with her children. | This happens because the mother wanted to teach her children to start recycling, but the recycling point doesn’t accept electronic waste, and she doesn’t know where to take it. | A mother who lives with her children. |
+
+
 ## Manuela Pacheco Malagón - Recycling Points in Bogotá
 ### Interview structure
 

@@ -325,6 +325,13 @@ In order to find people with disabilities we consider would be useful to use mas
 ### [Full interview](https://uniandes-my.sharepoint.com/:u:/g/personal/l_torresg_uniandes_edu_co/EYlbqdWNwDtDsGEUihZwm2sBTmpaprg8HiBjqIapZwfDTQ?e=Pw3Xys&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 ### Situations
 
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | A person arrives at a popular restaurant and finds a long queue outside. | They are frustrated because they feel stuck in the line, unable to use the waiting time for something more productive. | The person was hoping to enjoy a nice meal during their break, but the long wait is preventing them from making the most of their time. | A busy professional looking to maximize their lunch break. |
+| 2 | A person goes to the bank to make a deposit, only to find a long line of people waiting for the same service. | They are frustrated because they are losing valuable time that could be used to get back to work or complete other tasks. | The person feels trapped in the line, knowing they have other responsibilities that need their attention. | A working professional on a tight schedule. |
+| 3 | A shopper at the supermarket is ready to check out but finds all the checkout lines are long. | They are irritated because they could be spending the waiting time finishing other errands, looking for more things to buy or simply relaxing at home. | The shopper is frustrated that the time spent in the queue could have been better used elsewhere. | A shopper with a full day of tasks to complete. |
+| 4 | A young woman spends time carefully selecting clothes at a store, but when she goes to the checkout, the queue is too long. | She is disappointed because she realizes that standing in line will waste time she could have spent doing something else, like looking for more clothe options. | The woman values her time and decides that waiting in a long line isn't worth missing out on other activities she had planned. | A young woman with different activities planned for the day. |
+
 # Journey Maps
 ## University Gastronomic offer
 ![luisJourneyMap](https://github.com/user-attachments/assets/d29cefb5-af2b-42fd-ab2c-66b2224d7a5e)

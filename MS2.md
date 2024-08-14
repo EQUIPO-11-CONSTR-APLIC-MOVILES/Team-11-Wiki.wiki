@@ -236,6 +236,8 @@ The purpose of this interview is to gather insights and understand the challenge
 ## Diego Ortiz - InMobile App
 ### Interview structure
 
+Introduction: Hello, my name is Diego Ortiz, I'm majoring software engineering and I really appreciate that you grant me a moment to ask to you some questions. So let me know more about you. 
+
 1. Can you describe any challenges you’ve faced while navigating the campus?
 > Follow-up: How often do these challenges occur?
 
@@ -273,6 +275,13 @@ The purpose of this interview is to gather insights and understand the challenge
 
 [Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
 ### Situations
+
+| Situation  | What?  | How?   | Why?   | Who?   |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+|  1 | A girl on crutches due to an apparent fracture in her foot is returned inside the RDG building on floor 0 after leaving with a look of apparent discomfort on her face.  | She does so moving slowly, given her condition, and with some annoyance.  | Having some kind of physical limitation and having to climb a large number of stairs to go out into the street represents a great limitation. The girl probably had to go up to the 1st floor and exit through the porter's lodge of the Navas building.  | A girl on crutches, carrying her suitcase and unaccompanied.  |
+| 2  |  A group of workers drive a catering cart up the ramp between building C and the central cafeteria. | Given the apparent weight of the cart, they do so with great effort and care. Always taking care not to go off the ramp and not to shake the cart so much.  |  The ramp at this location zig zags and has a considerable slope. Climbing any wheeled item on this site can be difficult.  Now imagine someone in a wheelchair. |  Three workers from the university catering service. |
+|  3| A person in a wheelchair seeks to enter the parking garage on the fourth floor of the SD building.| With his power chair he went to the end of the 4th floor hallway to find that the entrance had a step which made it difficult to enter, then went to the other end to find a ramped entrance.| Not knowing the facilities for someone with limitations can be a big challenge because getting around is already a challenge.| A person with a mechanized wheelchair. |
+|  4 |A person sits on the access ramp of the ML building.|With a somewhat relaxed attitude he sits smoking a cigarette on this ramp while looking at his cell phone.|It is common to mistake these spaces for resting places when they are not, given the lack of signage.|An outsider or non-campus visitor.|
 ### Interviewees hunt
 In order to find people with disabilities we consider would be useful to use massive canals on social media to attract potential interviewees. In this case we have posted a publication on a Uniandes informal students group called "CBUs que deberias meter" at Facebook:
 

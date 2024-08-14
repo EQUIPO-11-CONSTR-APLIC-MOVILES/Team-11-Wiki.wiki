@@ -225,10 +225,10 @@ The purpose of this interview is to gather insights and understand the challenge
 
 
 ### Interview summary
-[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
+
 ### Full interview
 
-[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
+
 ### Situations
 
 
@@ -267,7 +267,11 @@ The purpose of this interview is to gather insights and understand the challenge
 > Follow-up: Are there any features you’ve seen in other apps that you think could be useful?
 
 ### Interview summary
+
+[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
 ### Full interview
+
+[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
 ### Situations
 ### Interviewees hunt
 In order to find people with disabilities we consider would be useful to use massive canals on social media to attract potential interviewees. In this case we have posted a publication on a Uniandes informal students group called "CBUs que deberias meter" at Facebook:

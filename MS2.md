@@ -343,4 +343,5 @@ In order to find people with disabilities we consider would be useful to use mas
 
 # Journey Maps
 ## University Gastronomic offer
-![luisJourneyMap](https://github.com/user-attachments/assets/d29cefb5-af2b-42fd-ab2c-66b2224d7a5e)
+![luisJourneyMap](https://github.com/user-attachments/assets/8c17d089-29fa-47b6-800b-eff8c32b77ed)
+

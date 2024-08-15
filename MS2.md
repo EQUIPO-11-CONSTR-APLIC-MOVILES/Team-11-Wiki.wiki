@@ -268,12 +268,9 @@ Introduction: Hello, my name is Diego Ortiz, I'm majoring software engineering a
 10. Do you have any suggestions or ideas for additional features that would make this app more helpful for you?
 > Follow-up: Are there any features you’ve seen in other apps that you think could be useful?
 
-### Interview summary
-
-[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
-### Full interview
-
-[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
+###[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
+ 
+###[Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
 ### Situations
 
 | Situation  | What?  | How?   | Why?   | Who?   |
@@ -345,7 +342,9 @@ In order to find people with disabilities we consider would be useful to use mas
 ## University Gastronomic offer
 ![luisJourneyMap](https://github.com/user-attachments/assets/8c17d089-29fa-47b6-800b-eff8c32b77ed)
 
-## Otro
+## InMobile App
+![luisJourneyMap (1)](https://github.com/user-attachments/assets/ea5148cc-508e-40c8-b2f3-fd5b5f1cb5da)
+
 
 # Brainstorming process
 After developing the journey maps and conducting interviews from the four problems selected, we began a brainstorming process as part of the 'ideate' stage of Design Thinking, as well as the 'Divergence' stage of the Divergence-Convergence pattern. The first step of this process was for each of the members to write down every idea they could come up with around the problems selected. We wrote these ideas con yellow post-it notes and displayed them over a small white board so each of us could read the other submissions. 

@@ -348,5 +348,16 @@ In order to find people with disabilities we consider would be useful to use mas
 ## Otro
 
 # Brainstorming process
-
+After developing the journey maps and conducting interviews from the four problems selected, we began a brainstorming process as part of the 'ideate' stage of Design Thinking, as well as the 'Divergence' stage of the Divergence-Convergence pattern. The first step of this process was for each of the members to write down every idea they could come up with around the problems selected. We wrote these ideas con yellow post-it notes and displayed them over a small white board so each of us could read the other submissions. 
+![WhatsApp Image 2024-08-14 at 1 42 58 PM](https://github.com/user-attachments/assets/4c165312-d43f-4512-be87-95079d582be9)
+Next, we continued on to the next stage of the process, where we would vote for the ideas we liked the most. For this purpose we grouped the ideas according to the problems they tackled and stacked ideas that did the same thing. With the post-its organized in groups we took turn voting for the ideas we liked the most, where each member has the right to vote three times.
+![WhatsApp Image 2024-08-14 at 1 42 59 PM](https://github.com/user-attachments/assets/1fda2056-0fe5-4db3-bdf6-d4626939eb85)
+To whittle down the large pool of ideas we removed the ones that had the least votes, such as the DIY recycling app. With the new set of ideas we did another voting round, this time with each member having only one vote, so we could select the best two remaining ideas.
+![WhatsApp Image 2024-08-14 at 1 42 59 PM(1)](https://github.com/user-attachments/assets/21b92207-aef2-40ae-bd9c-16150846dfbd)
+At the end, we selected the Virtual Queue App as well as the Restaurant Finder App as our best two ideas, from which we voted again to decide which of the two we liked best, to start working on a possible prototype. The winner of this final vote was the Restaurant Finder App.
+![WhatsApp Image 2024-08-14 at 1 42 59 PM(2)](https://github.com/user-attachments/assets/543be4f2-53ca-4b8c-9b64-5c5ca44f06d6)
+Finally, we conducted a convergence process, where we combined elements from the other discarded ideas with the selected one to build a more robust and complete solution, as well as including a couple of features we would like the solutions to include.
+![WhatsApp Image 2024-08-14 at 1 43 00 PM](https://github.com/user-attachments/assets/52b1c011-0049-4e76-b290-929885a3dbd5)
+With the brainstorming process complete, we were ready to start working on the prototype.
 # Solution prototype video
+

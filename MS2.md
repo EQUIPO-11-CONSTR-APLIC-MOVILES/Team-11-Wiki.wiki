@@ -345,3 +345,8 @@ In order to find people with disabilities we consider would be useful to use mas
 ## University Gastronomic offer
 ![luisJourneyMap](https://github.com/user-attachments/assets/8c17d089-29fa-47b6-800b-eff8c32b77ed)
 
+## Otro
+
+# Brainstorming process
+
+# Solution prototype video

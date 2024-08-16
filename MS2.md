@@ -339,7 +339,7 @@ In order to find people with disabilities we consider would be useful to use mas
 ![luisJourneyMap](https://github.com/user-attachments/assets/8c17d089-29fa-47b6-800b-eff8c32b77ed)
 
 ## InMobile App
-![luisJourneyMap (1)](https://github.com/user-attachments/assets/ea5148cc-508e-40c8-b2f3-fd5b5f1cb5da)
+![emilioJourneyMap](https://github.com/user-attachments/assets/b2d1751f-c510-491a-8078-7a4c79b325f5)
 
 
 # Brainstorming process

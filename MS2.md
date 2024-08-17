@@ -373,3 +373,8 @@ With the brainstorming process complete, we were ready to start working on the p
 
 # Solution prototype video
 
+https://github.com/user-attachments/assets/5f07786b-a937-4c84-8aa0-d34d078b466d
+
+[Video Link](https://uniandes-my.sharepoint.com/:v:/g/personal/l_torresg_uniandes_edu_co/EXsgSXeogllGtpttWE3E7a4BJdIPm9vODWY8TA5vanN78g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jU4lIY)
+
+

@@ -280,7 +280,7 @@ Introduction: Hello, my name is Diego Ortiz, I'm majoring software engineering a
 > Follow-up: Are there any features you’ve seen in other apps that you think could be useful?
 > The purpose of this question is to know any other important information.
 
-### [Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
+### [Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EfFbw74WOpFPriI-WY6-dHMBbERX2VrdFpd42V0MrjjqVg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=3BeLdQ)
  
 ### [Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
 ### Situations

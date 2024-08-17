@@ -379,7 +379,7 @@ Finally, we conducted a convergence process, where we combined elements from the
 
 ![WhatsApp Image 2024-08-14 at 1 43 00 PM](https://github.com/user-attachments/assets/52b1c011-0049-4e76-b290-929885a3dbd5)
 
-With the brainstorming process complete, we were ready to start working on the prototype.
+With the brainstorming process complete, we were ready to start working on the prototype for the University Gastronomic offer App. This app consists allows you to look at a map of restaurants around campus and explore their qualities, such as type of food, pricing and user ratings. On the other hand, it also allows you to get a random restaurant from a set of characteristics.
 
 # Solution prototype video
 

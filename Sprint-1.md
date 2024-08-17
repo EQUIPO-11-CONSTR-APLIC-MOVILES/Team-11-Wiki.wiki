@@ -4,10 +4,10 @@
 * Participation in problem selection.
 * Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
 * Interview execution and recording.
-* Interview audio edit to make the summary.
+* Own interview audio editing to make the summary.
 * Addition of full interview audio and summary to the wiki.
 * Identification of 4 situations for own interview and the inclusion of them in the wiki.
 * Participation in the development and upload of the Gastronomic offer journey map.
-* Leading and participating in the brainstorming process.
+* Leading and participating during the brainstorming process.
 * Participation in the development of the restaurant list, detail, map, review, random and menu screens in the wireframe prototype.
-* Participation in the prototype video in the introduction and thethe restaurant list and detail screens sections.
+* Participation in the prototype video in the introduction and the restaurant list and detail screens sections.

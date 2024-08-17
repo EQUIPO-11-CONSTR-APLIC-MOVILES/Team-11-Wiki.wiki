@@ -41,7 +41,7 @@ For the decision process we used the convergence strategy. The group realized th
 
 ![358289609-1fda2056-0fe5-4db3-bdf6-d4626939eb85](https://github.com/user-attachments/assets/2e482526-a3b7-43a4-a2af-091a2dd222bc)
 
-As you might also observe in the image, for the next part of the convergence process, each team member voted for 3 ideas. This way we were able to rule out longshot (ideas with great risk and great rewards) or darling (likely to do because of personal preferences) ideas and concentrated on the rational choices.
+As you might also observe in the image, for the next part of the convergence process, each team member voted for 3 ideas. This way we were able to rule out longshot (ideas with great risk and great rewards) or darling (likely to do because of personal preferences) ideas and concentrate on the rational choices.
 
 This process left us with the following ideas:
 * An app with a catalogue that shows access points, ramps and others. Also, given a location it will show you the route of how to reach a place if you are disabled.

@@ -242,33 +242,43 @@ Introduction: Hello, my name is Diego Ortiz, I'm majoring software engineering a
 
 1. Can you describe any challenges you’ve faced while navigating the campus?
 > Follow-up: How often do these challenges occur?
+> The purpose of this question is to ensure that navigation is a problem to people with disbilities in the campus.
 
 2. Which specific areas or buildings on campus do you find the most difficult to access?
 > Follow-up: Are there any specific routes you avoid because of accessibility issues?
+> The purpose of this question is dive further in the specific areas where navigation represent a problem.
 
 3. What features would you find most useful in an app designed to help navigate the campus?
 > Follow-up: Would you prioritize information about ramps, elevators, or accessible entrances?
+> The purpose of this question is knowing the main features of a potential application.
 
 4. How do you currently find information about accessible routes or facilities on campus?
 > Follow-up: How accurate and helpful do you find these sources?
+> The purpose of this question is discovering the current resources related to navigation.
 
 5. Are there any existing technologies or tools you use to assist with navigation on campus?
 > Follow-up: What do you like or dislike about these tools?
+> The purpose of this question is know other alternatives.
 
 6. How important is it to have real-time information about accessibility (e.g., temporary blockages, construction)?
 > Follow-up: How would you like to receive such updates (e.g., notifications, maps)?
+> The purpose of this question is to know how important is the real time information.
 
 7. Would you use a feature that allows you to leave feedback or report issues related to accessibility?
 > Follow-up: What type of feedback or issues would you report?
+> The purpose of this question is to know how important the real time information is.
 
 8. How would you prefer to see information about accessibility points (e.g., maps, lists, interactive features)?
 > Follow-up: How detailed should this information be?
+> The purpose of this question is to know the best way to get to know the information.
 
 9. What concerns or reservations do you have about using a mobile app to navigate the campus?
 > Follow-up: How could these concerns be addressed?
+> The purpose of this question is to know the possible setbacks for the potential application to this kind of population.
 
 10. Do you have any suggestions or ideas for additional features that would make this app more helpful for you?
 > Follow-up: Are there any features you’ve seen in other apps that you think could be useful?
+> The purpose of this question is to know any other important information.
 
 ### [Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/df_ortizr1_uniandes_edu_co/EZ4iHDPXP6pMqK5Mnr-tN5MB94T9iwz5-TSaA9EOUFWJ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HZaLi2)
  

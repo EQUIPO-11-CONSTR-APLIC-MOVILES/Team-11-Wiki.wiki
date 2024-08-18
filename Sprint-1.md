@@ -11,7 +11,7 @@
 * Leading and participating during the brainstorming process.
 * Participation in the development of the restaurant list, detail, map, review, random and menu screens in the wireframe prototype.
 * Participation in the prototype video in the introduction and the restaurant list and detail screens sections.
-###MS3
+### MS3
 
 ## Santiago Chamie Rey's Contributions
 ### MS2
@@ -24,5 +24,20 @@
 * Leading and participating during the brainstorming process.
 * Participation in the development of the restaurant log in screen in the wireframe prototype.
 * Participation in the prototype video in the restaurant review section.
-* Documentation of the brainstowming process
-###MS3
+* Documentation of the brainstorming process
+### MS3
+
+## Diego Ortiz's Contributions
+### MS2
+* Proposing, adding and detailing the InMobile App in the problems and ideas Padlet.
+* Participation in problem selection.
+* Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
+* Interview execution and recording.
+* Lead the hunting of the interviews for the InMobile App idea.
+* Addition of full interview audio and summary to the wiki.
+* Identification of 4 situations for own interview and the inclusion of them in the wiki.
+* Participation in the development and upload of the InMobile App journey map.
+* Leading and participating during the brainstorming process.
+* Participation in the prototype video in the restaurant's product list section for the Gastronomic offer prototype.
+### MS3
+

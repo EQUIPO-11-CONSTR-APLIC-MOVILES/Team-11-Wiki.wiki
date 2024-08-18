@@ -11,3 +11,14 @@
 * Leading and participating during the brainstorming process.
 * Participation in the development of the restaurant list, detail, map, review, random and menu screens in the wireframe prototype.
 * Participation in the prototype video in the introduction and the restaurant list and detail screens sections.
+
+## Santiago Chamie Rey's Contributions
+* Participation in problem selection.
+* Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
+* Interview execution and recording.
+* Addition of full interview audio and summary to the wiki.
+* Identification of 4 situations for own interview and the inclusion of them in the wiki.
+* Participation in the development and upload of the Gastronomic offer journey map.
+* Leading and participating during the brainstorming process.
+* Participation in the development of the restaurant log in screen in the wireframe prototype.
+* Participation in the prototype video in the restaurant review section.

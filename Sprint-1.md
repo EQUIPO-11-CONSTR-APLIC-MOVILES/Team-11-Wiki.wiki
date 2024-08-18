@@ -22,3 +22,4 @@
 * Leading and participating during the brainstorming process.
 * Participation in the development of the restaurant log in screen in the wireframe prototype.
 * Participation in the prototype video in the restaurant review section.
+* Documentation of the brainstowming process

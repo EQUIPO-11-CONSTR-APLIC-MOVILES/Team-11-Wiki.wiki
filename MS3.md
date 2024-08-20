@@ -72,8 +72,7 @@ The idea chosen to work this semester was an app with information on a list of n
 
 ![imagen](https://github.com/user-attachments/assets/388631f4-9631-43d7-815a-297959887035)
 
-![Untitled_2024-08-20_20-55-22](https://github.com/user-attachments/assets/52f4e412-a8ec-4260-bc92-902e8474750a)
-
+![Untitled_2024-08-20_20-56-34](https://github.com/user-attachments/assets/933f1810-5958-479c-99c8-4305641699e0)
 
 # YX personas
 # Solution description

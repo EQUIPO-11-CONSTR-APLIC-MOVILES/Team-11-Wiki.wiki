@@ -97,5 +97,8 @@ As seen in the image, the top 3 voted features were:
 
 ![Untitled_2024-08-20_21-37-47](https://github.com/user-attachments/assets/f5426a53-2b62-47f9-923d-7c9b37e5f86c)
 
+[Empatia map_2024-08-20_22-43-17.pdf](https://github.com/user-attachments/files/16683057/Empatia.map_2024-08-20_22-43-17.pdf)
+
+
 # YX personas
 # Solution description

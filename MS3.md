@@ -67,12 +67,36 @@ The idea chosen to work this semester was an app with information on a list of n
 
 ![Untitled](https://github.com/user-attachments/assets/01e2da69-4052-442f-b577-0a89683b2d30)
 
+#Smart features
+After deciding the idea for the semester, we developed a similar brainstorming process but for the purpose of finding interesting smart features to include in the app that we are going to develop. As with the brainstorming process for solutions, we began writing down ideas in post its (this time online using draw.io) without thinking about if they might be unrealistic or longshots. 
+
+![imagen](https://github.com/user-attachments/assets/02286a8c-2bfe-4d02-b908-6d63283eeeba)
+
+As seen in the image we came up with 8 ideas which are the following:
+1. Recommended restaurants based on the restaurants that the user has liked.
+2. Show only the restaurants in a radius surrounding the user.
+3. Sort reviews based on the important factors for the user.
+4. Profile recommendations based on users with similar tastes as yours.
+5. Random restaurant selector based on filters that narrow down the search pool.
+6. Show restaurant proximity.
+7. Interactive Maps with Real-Time Offers and Events
+8. Dynamic Menu Suggestions Based on Current Weather and Time of Day
+
+With this ideas in mind we proceeded with a voting process. Similarly to what we did with the solution ideas, each had 3 votes and voted for the ideas that each liked the most considering if they were rational, likely to delight, darling, or a longshot idea. 
+
+![imagen](https://github.com/user-attachments/assets/2acefb3a-ba61-43b3-a54b-2c5a72836d14)
+
+As seen in the image, the top 3 voted idea were:
+1. Recommended restaurants based on the restaurants that the user has liked.
+2. Interactive Maps with Real-Time Offers and Events
+3. Show only the restaurants in a radius surrounding the user.
 
 # XY empathy maps
 
 ![imagen](https://github.com/user-attachments/assets/388631f4-9631-43d7-815a-297959887035)
 
-![Untitled_2024-08-20_20-56-34](https://github.com/user-attachments/assets/933f1810-5958-479c-99c8-4305641699e0)
+![Untitled_2024-08-20_20-55-22](https://github.com/user-attachments/assets/52f4e412-a8ec-4260-bc92-902e8474750a)
+
 
 # YX personas
 # Solution description

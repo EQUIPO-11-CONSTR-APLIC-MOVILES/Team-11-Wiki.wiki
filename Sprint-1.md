@@ -41,3 +41,17 @@
 * Participation in the prototype video in the restaurant's product list section for the Gastronomic offer prototype.
 ### MS3
 
+## Luis Felipe Torres's Contributions
+### MS2
+* Participation in problem selection.
+* Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
+* Interview execution and recording.
+* Own interview audio editing to make the summary.
+* Addition of full interview audio and summary to the wiki.
+* Identification of 4 situations for own interview and the inclusion of them in the wiki.
+* Small participation in the development and upload of the InMobile App journey map.
+* Leading and participating during the brainstorming process.
+* Participation in the prototype video, showcasing the map section with different restaurants near the user, in the Gastronomic offer prototype.
+* Editing and upload of the prototype video.
+### MS3
+

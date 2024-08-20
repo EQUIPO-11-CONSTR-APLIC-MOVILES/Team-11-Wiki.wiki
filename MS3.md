@@ -95,8 +95,7 @@ As seen in the image, the top 3 voted features were:
 
 ![imagen](https://github.com/user-attachments/assets/388631f4-9631-43d7-815a-297959887035)
 
-![Untitled_2024-08-20_20-55-22](https://github.com/user-attachments/assets/52f4e412-a8ec-4260-bc92-902e8474750a)
-
+![Untitled_2024-08-20_20-56-34](https://github.com/user-attachments/assets/bd9a0d51-91a2-46e3-af9e-4dd7d882b7d4)
 
 # YX personas
 # Solution description

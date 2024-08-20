@@ -67,7 +67,7 @@ The idea chosen to work this semester was an app with information on a list of n
 
 ![Untitled](https://github.com/user-attachments/assets/01e2da69-4052-442f-b577-0a89683b2d30)
 
-#Smart features
+# Smart features
 After deciding the idea for the semester, we developed a similar brainstorming process but for the purpose of finding interesting smart features to include in the app that we are going to develop. As with the brainstorming process for solutions, we began writing down ideas in post its (this time online using draw.io) without thinking about if they might be unrealistic or longshots. 
 
 ![imagen](https://github.com/user-attachments/assets/02286a8c-2bfe-4d02-b908-6d63283eeeba)
@@ -86,7 +86,7 @@ With this ideas in mind we proceeded with a voting process. Similarly to what we
 
 ![imagen](https://github.com/user-attachments/assets/2acefb3a-ba61-43b3-a54b-2c5a72836d14)
 
-As seen in the image, the top 3 voted idea were:
+As seen in the image, the top 3 voted features were:
 1. Recommended restaurants based on the restaurants that the user has liked.
 2. Interactive Maps with Real-Time Offers and Events
 3. Show only the restaurants in a radius surrounding the user.

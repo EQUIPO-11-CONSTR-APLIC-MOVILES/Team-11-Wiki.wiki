@@ -70,7 +70,7 @@ The idea chosen to work this semester was an app with information on a list of n
 
 # XY empathy maps
 
-![imagen](https://github.com/user-attachments/assets/881cc3db-95c0-415c-aae1-cb7fb611369a)
+![imagen](https://github.com/user-attachments/assets/ecdc8b70-f834-488d-bbed-f50599cc6c34)
 
 # YX personas
 # Solution description

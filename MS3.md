@@ -157,6 +157,31 @@ As seen in the image we came up with 8 ideas which are the following:
 7. Interactive Maps with Real-Time Offers and Events
 8. Dynamic Menu Suggestions Based on Current Weather and Time of Day
 
+We classified this ideas in 4 categories as seen below.
+<table>
+    <tr>
+        <th>The rational choice</th>
+        <th>The most likely to delight</th>
+        <th>The darling</th>
+        <th>The long shot</th>
+    </tr>
+    <tr>
+        <td>Show only the restaurants in a radius surrounding the user</td>
+        <td>Recommended restaurants based on the restaurants that the user has liked</td>
+        <td rowspan="3">Random restaurant selector based on filters that narrow down the search pool</td>
+        <td rowspan="3">Dynamic Menu Suggestions Based on Current Weather and Time of Day</td>
+    </tr>
+    <tr>
+        <td>Show restaurant proximity</td>
+        <td>Profile recommendations based on users with similar tastes as yours</td>
+    </tr>
+    <tr>
+        <td>Sort reviews based on the important factors for the user</td>
+        <td>Interactive Maps with Real-Time Offers and Events</td>
+    </tr>
+</table>
+
+
 With this ideas in mind we proceeded with a voting process. Similarly to what we did with the solution ideas, each had 3 votes and voted for the ideas that each liked the most considering if they were rational, likely to delight, darling, or a longshot idea. 
 
 ![imagen](https://github.com/user-attachments/assets/2acefb3a-ba61-43b3-a54b-2c5a72836d14)

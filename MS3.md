@@ -25,6 +25,8 @@ Having a disability represent a constant barrier for getting access to several s
 We propose an application that can lead people with disability to explore and know routes they can use in order to move around in the campus. For example, if you are in the Aulas building and need to get to the SD building, the app must be able to show you the shortest and safest path for you taking in consideration your limitations.
 User will have access to deeply descriptions of all the access points, elevators, ramps etc, so they can identify it easily. Besides this, they could leave comments for the campus managers so they can enhance the experience for handicaps inside the campus
 
+## Divergence
+
 For the 'ideate' phase of the design thinking process, we gathered the team in class to generate a large quantity of solutions with the potential of solving the problems based on the insights and validated hypotheses gathered previously in the 'define' phase. For the brainstorming processes we followed the divergence strategy to create a lot of ideas without considering if they are unrealistic or disruptive. For this, with a stack of post-its and a whiteboard, we started producing ideas within a timestamp of 15 min. During this process everybody tried keeping an open mind to avoid ruling out others' ideas.
 
 ![358288612-4c165312-d43f-4512-be87-95079d582be9](https://github.com/user-attachments/assets/bf917f43-e234-4be0-8cff-0027bf26c794)

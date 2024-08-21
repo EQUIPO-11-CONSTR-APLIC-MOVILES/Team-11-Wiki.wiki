@@ -63,6 +63,53 @@ As a result of the brainstorming process we got ourselves with a set of ideas an
 * Reward system
 * Fun easter eggs in app
 
+## Convergence
+### Categorization of ideas
+
+<table>
+    <tr>
+        <th>The rational choice</th>
+        <th>The most likely to delight</th>
+        <th>The darling</th>
+        <th>The long shot</th>
+    </tr>
+    <tr>
+        <td rowspan="2">An app with restaurants with information such as name, location, schedule, prices, menu, reviews, contact information and others.</td>
+        <td rowspan="2">An app with a catalog of all the restaurants near a location.</td>
+        <td rowspan="2">An app that gives you a random restaurant based on your preferences.</td>
+        <td rowspan="1">A restaurant reservation app where you reserve tables the same way you do for concerts.</td>
+    </tr>
+    <tr>
+        <td>AR app to guide disabled people to their destiny.</td>
+    </tr>
+    <tr>
+        <td rowspan="2">A map with recycling points and a guide on how to dispose based on your object.</td>
+        <td rowspan="2">Virtual queue app (Gives optimization analytics) (real-time updates) (Appointment integration).</td>
+        <td rowspan="2">A real-time catalog of restaurants near campus.</td>
+        <td>Phone NFC for optimization in services.</td>
+    </tr>
+    <tr>
+        <td>Reward system.</td>
+    </tr>
+    <tr>
+        <td rowspan="2">Dynamic map that shows recycling points near your area.</td>
+        <td rowspan="2">An app that shows the nearby recycling points and gives rewards in the app for recycling in these points.</td>
+        <td rowspan="2">An app for rating restaurants similar to social media where you can follow others and make posts about your visits to certain restaurants.</td>
+        <td>Fun easter eggs in app.</td>
+    </tr>
+    <tr>
+        <td>Turn app with the ability of ordering and paying.</td>
+    </tr>
+    <tr>
+        <td rowspan="2">DIY tutorials app where you input a recyclable waste and gives you possible ways of reusing it yourself.</td>
+        <td rowspan="2">App to make lines. You can join a line with a QR code. See estimated time. Get notifications when it's your turn.</td>
+        <td rowspan="2">App that given a location, it creates a route in the university to go from one place to another focused on disabled people.</td>
+        <td>App where you type a kind of trash and gives you instructions on how to dispose it.</td>
+    </tr>
+    <tr>
+        <td>Create a catalog in real time with access points, ramps, and others in campus.</td>
+    </tr>
+</table>
 
 # Decision process
 For the decision process we used the convergence strategy. We realized that there were lots of ideas to vote for, and noticed that some ideas where repeated or tackled similar issues. Consequently, we grouped these ideas and then proceeded with the voting process. In the following image you can observe the grouped ideas:

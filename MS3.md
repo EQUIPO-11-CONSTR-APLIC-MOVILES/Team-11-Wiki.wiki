@@ -101,6 +101,8 @@ As seen in the image, the top 3 voted features were:
 
 ![empathy map](https://github.com/user-attachments/assets/15d1be53-76f4-4a9d-9bed-fdc899002721)
 
+![Empathy map Juan](https://github.com/user-attachments/assets/21c97aa5-2260-41d5-af51-bc5cfde35533)
+
 
 
 # YX personas

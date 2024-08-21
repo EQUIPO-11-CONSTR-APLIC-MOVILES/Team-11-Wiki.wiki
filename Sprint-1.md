@@ -55,3 +55,18 @@
 * Editing and upload of the prototype video.
 ### MS3
 
+## Manuela Pacheco Malagón
+### MS2
+* Participation in problem selection.
+* Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
+* Interview execution and recording.
+* Own interview audio editing to make the summary.
+* Addition of full interview audio and summary to the wiki.
+* Identification of 4 situations for own interview and the inclusion of them in the wiki.
+* Participating during the brainstorming process.
+* Participation in the prototype video, showcasing the random restaurant selector.
+* Selection of the wireframe template.
+* Participation in the development of the liked restaurant screen in the wireframe prototype.
+* Revising and fixing design of the wireframe prototype.
+
+### MS3

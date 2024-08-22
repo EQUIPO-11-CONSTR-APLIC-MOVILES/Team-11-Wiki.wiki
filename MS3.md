@@ -197,7 +197,8 @@ As seen in the image, the top 3 voted features were:
 
 ![Untitled_2024-08-22_00-24-38](https://github.com/user-attachments/assets/204d0a69-45ac-4375-bc89-a5c2d1b8f38c)
 
-![Untitled_2024-08-21_15-24-07](https://github.com/user-attachments/assets/fa0a4d22-5b85-4f7a-9635-e995446f6347)
+![Untitled_2024-08-22_22-25-27](https://github.com/user-attachments/assets/9db67754-4a5c-4034-851e-688fd443084b)
+
 ![Empatia map_2024-08-22_21-46-32](https://github.com/user-attachments/assets/d88e7316-6c96-4464-99f0-e18952192988)
 
 ![empathy map](https://github.com/user-attachments/assets/15d1be53-76f4-4a9d-9bed-fdc899002721)

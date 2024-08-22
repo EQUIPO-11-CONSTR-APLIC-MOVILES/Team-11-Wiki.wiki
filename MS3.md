@@ -195,7 +195,7 @@ As seen in the image, the top 3 voted features were:
 
 # XY empathy maps
 
-![imagen](https://github.com/user-attachments/assets/388631f4-9631-43d7-815a-297959887035)
+![Untitled_2024-08-22_00-24-38](https://github.com/user-attachments/assets/204d0a69-45ac-4375-bc89-a5c2d1b8f38c)
 
 ![Untitled_2024-08-21_15-24-07](https://github.com/user-attachments/assets/fa0a4d22-5b85-4f7a-9635-e995446f6347)
 

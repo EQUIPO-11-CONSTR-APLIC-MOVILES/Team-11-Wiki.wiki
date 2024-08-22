@@ -212,4 +212,8 @@ As seen in the image, the top 3 voted features were:
 
 
 # YX personas
+
+![persona1 drawio](https://github.com/user-attachments/assets/7cca148e-2a37-4e2a-b5ee-948591621893)
+
+
 # Solution description

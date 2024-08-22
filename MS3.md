@@ -63,8 +63,9 @@ As a result of the brainstorming process we got ourselves with a set of ideas an
 * Reward system
 * Fun easter eggs in app
 
-## Convergence
-### Categorization of ideas
+# Decision process
+
+## Categorization of ideas
 
 <table>
     <tr>
@@ -111,7 +112,8 @@ As a result of the brainstorming process we got ourselves with a set of ideas an
     </tr>
 </table>
 
-# Decision process
+## Convergence
+
 For the decision process we used the convergence strategy. We realized that there were lots of ideas to vote for, and noticed that some ideas where repeated or tackled similar issues. Consequently, we grouped these ideas and then proceeded with the voting process. In the following image you can observe the grouped ideas:
 
 ![358289609-1fda2056-0fe5-4db3-bdf6-d4626939eb85](https://github.com/user-attachments/assets/2e482526-a3b7-43a4-a2af-091a2dd222bc)

@@ -68,7 +68,7 @@
 * Editing and upload of the prototype video.
 ### MS3
 
-## Manuela Pacheco Malagón
+## Manuela Pacheco Malagón's Constributions
 ### MS2
 * Participation in problem selection.
 * Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.

@@ -215,5 +215,6 @@ As seen in the image, the top 3 voted features were:
 
 ![persona1 drawio](https://github.com/user-attachments/assets/7cca148e-2a37-4e2a-b5ee-948591621893)
 
+![Persona2 drawio](https://github.com/user-attachments/assets/177ac150-bf09-48ea-938e-461fa9b483eb)
 
 # Solution description

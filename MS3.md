@@ -223,3 +223,7 @@ As seen in the image, the top 3 voted features were:
 
 
 # Solution description
+
+We are , and are developing a way to solve the problem of finding restaurants where to eat , focusing on students near the uniandes area and with the purpose of reducing the time of picking a restaurant, introducing variety to ones options, taking care of the students budget, giving new restaurants opportunities and make meals more enjoyable.
+
+The solution will introduce a list of all the open restaurants at the moment. A map will be shown with the locations of these restaurants aroung campus. Each restaurant will include information on the restaurant (description on the restaurant and the physical location, daily offers, menu, schedule, phone number, review, a photo, overall score). The menu of the restaurants will include current pricing and dish description. You will be able to save the restaurants that you like for checking them later.  

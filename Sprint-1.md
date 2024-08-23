@@ -10,8 +10,16 @@
 * Participation in the development and upload of the Gastronomic offer journey map.
 * Leading and participating during the brainstorming process.
 * Participation in the development of the restaurant list, detail, map, review, random and menu screens in the wireframe prototype.
+* Navigation in the figma prototype
 * Participation in the prototype video in the introduction and the restaurant list and detail screens sections.
 ### MS3
+* Rephrasing of the MS2 brainstorming process and listing of ideas.
+* Rephrasing of the MS2 decision process.
+* Development of Nicolas' Empathy Map.
+* Leading and participating in the smart feature brainstorm process.
+* Participation and improvement of persona 1. 
+* Participation in the development of persona 3.
+* Writing part of the solution description
 
 ## Santiago Chamie Rey's Contributions
 ### MS2

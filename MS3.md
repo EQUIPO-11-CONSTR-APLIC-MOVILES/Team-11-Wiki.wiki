@@ -201,7 +201,8 @@ As seen in the image, the top 3 voted features were:
 
 ![Empatia map_2024-08-22_21-46-32](https://github.com/user-attachments/assets/d88e7316-6c96-4464-99f0-e18952192988)
 
-![empathy map](https://github.com/user-attachments/assets/15d1be53-76f4-4a9d-9bed-fdc899002721)
+![Empathy map - Luis Felipe Torres](https://github.com/user-attachments/assets/210fc30c-e007-4ef9-94b8-d63e64122e5c)
+
 
 ![Empathy map Juan](https://github.com/user-attachments/assets/d0577420-05ab-4409-8498-017b0833bcb2)
 

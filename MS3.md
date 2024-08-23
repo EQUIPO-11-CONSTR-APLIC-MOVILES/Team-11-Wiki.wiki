@@ -218,4 +218,7 @@ As seen in the image, the top 3 voted features were:
 
 ![Persona2 drawio](https://github.com/user-attachments/assets/177ac150-bf09-48ea-938e-461fa9b483eb)
 
+![guason persona](https://github.com/user-attachments/assets/d73b389d-463c-44d8-bd87-8b125a0dbc29)
+
+
 # Solution description

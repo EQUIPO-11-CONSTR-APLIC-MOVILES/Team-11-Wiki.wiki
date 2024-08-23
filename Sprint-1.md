@@ -67,6 +67,11 @@
 * Participation in the prototype video, showcasing the map section with different restaurants near the user, in the Gastronomic offer prototype.
 * Editing and upload of the prototype video.
 ### MS3
+* Development of Gaby's Empathy Map.
+* Participation and voting in brainstorming for smart features.
+* Participation in the development of persona 3.
+* Revision and minor corrections of the solution's description.
+
 
 ## Manuela Pacheco Malagón's Constributions
 ### MS2

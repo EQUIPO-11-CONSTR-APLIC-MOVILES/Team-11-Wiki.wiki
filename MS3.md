@@ -218,7 +218,8 @@ As seen in the image, the top 3 voted features were:
 
 ![Persona2](https://github.com/user-attachments/assets/02856b34-e935-49f9-a2d1-8f5b76d0a5dd)
 
-![guason persona](https://github.com/user-attachments/assets/d73b389d-463c-44d8-bd87-8b125a0dbc29)
+![persona angela](https://github.com/user-attachments/assets/d54e5353-d667-467b-bcac-9cdff7f6685e)
+
 
 
 # Solution description

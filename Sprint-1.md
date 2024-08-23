@@ -34,6 +34,11 @@
 * Participation in the prototype video in the restaurant review section.
 * Documentation of the brainstorming process
 ### MS3
+* Rough draft of brainstorming process description
+* Participation and voting in brainstorming for smart features
+* Development of Sara´s empathy map
+* Colaboration in the development of persona 2
+* Structuring, phrasing and cowriting of the solution's description
 
 ## Diego Ortiz's Contributions
 ### MS2

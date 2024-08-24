@@ -81,11 +81,13 @@
 * Adding the full interview and summary to the wiki.
 * Identification of 4 situations for own interview and the inclusion of them in the wiki.
 * Participation with great ideas in the brainstorming process.
+* Participation in the design of the figma prototype, the login, sign up and profile description screen.
 * Participation in the prototype video, showing the login and sign up page and also explaining the user profile screen.
 ### MS3
-* Development of Gaby's Empathy Map.
+* Development of Juan's Empathy Map.
+* Participation in the Convergence process.
 * Participation and voting in brainstorming for smart features.
-* Participation in the development of persona 3.
+* Participation in the development of persona 2.
 * Revision and minor corrections of the solution's description.
 
 

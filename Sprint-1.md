@@ -72,6 +72,22 @@
 * Participation in the development of persona 3.
 * Revision and minor corrections of the solution's description.
 
+## Samuel Gonvalves Vergara's Contributions
+### MS2
+* Participation in problem selection.
+* Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
+* Execution of the interview.
+* Audio editing for the interview summary.
+* Adding the full interview and summary to the wiki.
+* Identification of 4 situations for own interview and the inclusion of them in the wiki.
+* Participation with great ideas in the brainstorming process.
+* Participation in the prototype video, showing the login and sign up page and also explaining the user profile screen.
+### MS3
+* Development of Gaby's Empathy Map.
+* Participation and voting in brainstorming for smart features.
+* Participation in the development of persona 3.
+* Revision and minor corrections of the solution's description.
+
 
 ## Manuela Pacheco Malagón's Constributions
 ### MS2

@@ -67,9 +67,9 @@ The proposed solution will include information of restaurants near the uniandes 
     </tr>
     <tr>
       <td>8</td>
-      <td>My friends and I like to support local businesses because we know that it is not easy to get established, but it’s not as easy as we may think to find them.</td>
-      <td>We try to stroll around the university area trying to discover new places to try. Although very pleasant, this is a quest that we cannot always be willing to do due to time limitations.</td>
-      <td>A feature that allows users to tag a new restaurant so that other users can identify it easily and give it a chance.</td>
+      <td> I do not consider myself as a picky eater so from time to time I like to get surprised by trying, unknow for me thus far, new restaurants. Nevertheless, the process of picking a random restaurant based on my preferences is time consuming .</td>
+      <td> Sometimes I surf through internet or social media trying to get tempted to try a new restaurant. However not all restaurants are accessible for me. </td>
+      <td> The users can lead the app to pick a random restaurant for them based on their preferences, budget, location and other factors.</td>
     </tr>
   </tbody>
 </table>

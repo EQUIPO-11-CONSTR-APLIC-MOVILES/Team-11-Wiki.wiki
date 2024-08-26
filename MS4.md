@@ -66,7 +66,7 @@ The proposed solution will include information of restaurants near the uniandes 
       <td>A feature that allows users to tag a new restaurant so that other users can identify it easily and give it a chance.</td>
     </tr>
     <tr>
-      <td>7</td>
+      <td>8</td>
       <td>My friends and I like to support local businesses because we know that it is not easy to get established, but it’s not as easy as we may think to find them.</td>
       <td>We try to stroll around the university area trying to discover new places to try. Although very pleasant, this is a quest that we cannot always be willing to do due to time limitations.</td>
       <td>A feature that allows users to tag a new restaurant so that other users can identify it easily and give it a chance.</td>

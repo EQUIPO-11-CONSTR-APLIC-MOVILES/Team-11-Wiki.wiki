@@ -37,7 +37,7 @@
 * Rough draft of brainstorming process description
 * Participation and voting in brainstorming for smart features
 * Development of Sara´s empathy map
-* Colaboration in the development of persona 2
+* Collaboration in the development of persona 2
 * Structuring, phrasing and cowriting of the solution's description
 
 ## Diego Ortiz's Contributions
@@ -53,6 +53,11 @@
 * Leading and participating during the brainstorming process.
 * Participation in the prototype video in the restaurant's product list section for the Gastronomic offer prototype.
 ### MS3
+* Participation and voting in brainstorming for smart features
+* Participation in the Convergence process.
+* Development of Diego´s girlfriends empathy map
+* Collaboration in the development of persona 3
+* Revision and minor corrections of the solution's description.
 
 ## Luis Felipe Torres's Contributions
 ### MS2

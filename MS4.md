@@ -33,4 +33,14 @@ The proposed solution will include information of restaurants near the uniandes 
 
 # Business Questions
 
+## Type 1 Questions
+
+## Type 2 Questions
+
+## Type 3 Questions
+
+## Type 4 Questions
+
+## Type 5 Questions
+
 # VD Map

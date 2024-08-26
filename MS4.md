@@ -43,9 +43,15 @@ The proposed solution will include information of restaurants near the uniandes 
 This is a type 2 question because it looks to improve the users' experiences through highlighting in the list and showing a notification of a restaurant(s)  that a lot of people are liking and recommending, these will be shown when the user is near the Uniandes area. This way the user gets to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he might like.
 
 ## Type 3 Questions
+* **What are the screens where the users in average spend the least time weekly?**
+
+This is a type 3 question because it is helping the business decide if a screen with a set of functionalities is not being used nor accepted by the users. If users aren't really using a screen, the business should think about upgrading it, fixing it or removing it. The datasource for this question would be internal by using the time each user spends in the different screens weekly and doing an average. 
 
 ## Type 4 Questions
 
 ## Type 5 Questions
+* **In what area are the restaurants that are the most liked and positively reviewed?**
+
+This is a type 2 question because it will help the users be notified when there are in a area with high quality restaurants according to other users reviews. Now with that in knowledge they could see around or in the app if there is something that calls their attention for eating. The data source would be internal because we would be using using the restaurants, their reviews and locations.  It will be involving the users position, other users interactions with the app and it will help the using be guided towards good restaurants. This is also a type 4 question because it will be using internal information as mentioned before, and the business will be making profit by sharing the answer with a third party such as a external data analyst interested in investigating the location characteristics of restaurants with high and positive flow.
 
 # VD Map

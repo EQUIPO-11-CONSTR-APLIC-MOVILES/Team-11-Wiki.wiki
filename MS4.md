@@ -11,7 +11,7 @@ The proposed solution will include information of restaurants near the uniandes 
 
 # Analytics Persona
 
-## Problemas-Alternatives-Solutions (PAS)
+# Problemas-Alternatives-Solutions (PAS)
 
 | #  | Problems                                                                                                           | Alternatives                                                                                      | Solutions                                                                                                                          |
 |----|--------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|

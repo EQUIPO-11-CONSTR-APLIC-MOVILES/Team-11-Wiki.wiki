@@ -36,6 +36,9 @@ The proposed solution will include information of restaurants near the uniandes 
 ## Type 1 Questions
 
 ## Type 2 Questions
+* **What restaurant has been liked or positively reviewed the most today?**
+
+This is a type 2 question because it looks to improve the users' experiences through highlighting a restaurant in the list that a lot of people are liking and recommending when the user is near the Uniandes area. This way the user gets to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he might like.
 
 ## Type 3 Questions
 

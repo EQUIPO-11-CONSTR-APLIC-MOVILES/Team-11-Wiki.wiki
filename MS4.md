@@ -42,6 +42,10 @@ The proposed solution will include information of restaurants near the uniandes 
 
 This is a type 2 question because it looks to improve the users' experiences through highlighting in the list and showing a notification of the restaurant(s) that get a lot of likes and positive reviews, these will be shown when the user is near the Uniandes area. Consequently, the user will get to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he/she might like.
 
+* **How can we simplify the process of finding restaurants that match users' dietary preferences or restrictions in the app?**
+
+This question is type 2 because it directly aims to improve user experience in their daily interaction with the app. Simplifying the process of finding restaurants that match dietary preferences or restrictions makes the experience smoother, more intuitive, and personalized. This enhances user satisfaction, reduces frustration, and increases the likelihood of users quickly finding suitable options, which is crucial for a positive and recurring app experience.
+
 ## Type 3 Questions
 * **What are the screens where the users in average spend the least time weekly?**
 

@@ -51,6 +51,10 @@ This question is type 2 because it directly aims to improve user experience in t
 
 This is a type 3 question because it is helping the business decide if a screen with a set of functionalities is not being used nor accepted by the users. If users aren't really using a screen, the business should think about upgrading it, fixing it or removing it. The datasource for this question would be internal by using the time each user spends in the different screens weekly and doing an average. 
 
+* **What are the hours with the lowest app usage?**
+
+This question is type 3 because it identifies periods of low engagement, which can inform decisions on when to introduce new features or promotions. By targeting these less active times, you can strategically increase user interaction and optimize the app’s performance.
+
 ## Type 4 Questions
 
 ## Type 5 Questions

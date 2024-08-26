@@ -11,6 +11,8 @@ The proposed solution will include information of restaurants near the uniandes 
 
 # Analytics Persona
 
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/9b5f119b-2ce2-46b2-8423-0e31a3fa1af0)
+
 # Problemas-Alternatives-Solutions (PAS)
 
 | #  | Problems                                                                                                           | Alternatives                                                                                      | Solutions                                                                                                                          |

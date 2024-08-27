@@ -63,9 +63,9 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This is a type 3 question because it is helping the business decide if a screen with a set of functionalities is not being used nor accepted by the users. If users aren't really using a screen, the business should think about upgrading it, fixing it or removing it. The datasource for this question would be internal by using the time each user spends in the different screens weekly and doing an average. 
 
-* **What are the hours with the lowest app usage?**
+* **How frequently does a user rate and leave a review after visiting a restaurant?**
 
->This question is type 3 because it identifies periods of low engagement, which can inform decisions on when to introduce new features or promotions. By targeting these less active times, you can strategically increase user interaction and optimize the app’s performance.
+>This is a Type 3 question because it focuses on analyzing how frequently users utilize the functionality to rate and leave reviews for restaurants. By understanding the frequency of this behavior, the business can assess the importance and effectiveness of this feature within the app. If usage is high, it indicates that the feature is valuable and should be prioritized for continued development and enhancement. Conversely, if usage is low, the business may consider whether to improve the feature to increase engagement or potentially remove it if it no longer serves a significant purpose.
 
 * **What are the most common navigation paths users take within the app?**
 > This is a type 3 because it focuses on understanding user behavior within the app to optimize features and user experience. By analyzing the navigation paths, the business can identify which features are most frequently accessed, which paths are less intuitive or problematic, and where users might drop off. This insight helps in making informed decisions about feature placement, streamlining the user journey, and potentially removing or updating features that aren't being used as intended. The ultimate goal is to enhance the app’s usability and efficiency, ensuring it meets user needs effectively.

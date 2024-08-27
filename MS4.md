@@ -39,49 +39,54 @@ The proposed solution will include information of restaurants near the uniandes 
 
 * **Is the app's searching time greater than expected?**
 
-This a type 1 question due to the following reason: this question involves any resources of the phone, for example, the memory usage since we are running a searching engine. Next to this, this question refers to possible points of failure, bugs, error, or crashes because if our search operation is wide computational expensive that could cause or system to run out of memory and then cause any kind of failure. Also, the information that we collect from this answer could help us to guide inter questions regarding enhancing and optimization of our app. Finally, the information extracted from these questions will not be presented to final user since this stakeholder, although being affected, is not really engaged in the performance enhancing of the app.
+> This a type 1 question due to the following reason: this question involves any resources of the phone, for example, the memory usage since we are running a searching engine. Next to this, this question refers to possible points of failure, bugs, error, or crashes because if our search operation is wide computational expensive that could cause or system to run out of memory and then cause any kind of failure. Also, the information that we collect from this answer could help us to guide inter questions regarding enhancing and optimization of our app. Finally, the information extracted from these questions will not be presented to final user since this stakeholder, although being affected, is not really engaged in the performance enhancing of the app.
 
 * **What features are causing the app to crash unexpectedly?**
 
-This is a type 1 question because it concerns the monitoring of the app's performance. In this case it relates to bugs causing the app to crash, that should be revised and fixed. The data for type of question is collected internally.
+>This is a type 1 question because it concerns the monitoring of the app's performance. In this case it relates to bugs causing the app to crash, that should be revised and fixed. The data for type of question is collected internally.
 
 ## Type 2 Questions
 * **What restaurant(s) have been the most liked or positively reviewed this week?**
 
-This is a type 2 question because it looks to improve the users' experiences through highlighting in the list and showing a notification of the restaurant(s) that get a lot of likes and positive reviews, these will be shown when the user is near the Uniandes area. Consequently, the user will get to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he/she might like.
+>This is a type 2 question because it looks to improve the users' experiences through highlighting in the list and showing a notification of the restaurant(s) that get a lot of likes and positive reviews, these will be shown when the user is near the Uniandes area. Consequently, the user will get to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he/she might like.
 
 * **How simple it is the process of finding restaurants that match users' dietary preferences or restrictions in the app?**
 
-This question is type 2 because it directly aims to improve user experience in their daily interaction with the app. Simplifying the process of finding restaurants that match dietary preferences or restrictions makes the experience smoother, more intuitive, and personalized. This enhances user satisfaction, reduces frustration, and increases the likelihood of users quickly finding suitable options, which is crucial for a positive and recurring app experience.
+>This question is type 2 because it directly aims to improve user experience in their daily interaction with the app. Simplifying the process of finding restaurants that match dietary preferences or restrictions makes the experience smoother, more intuitive, and personalized. This enhances user satisfaction, reduces frustration, and increases the likelihood of users quickly finding suitable options, which is crucial for a positive and recurring app experience.
 
 * **How intuitive is it to find what you are looking for when using the app?**
 
-This question is type as it looks to understand the intuitiveness of the app design and the experience users have with it. Having the optimal button distribution can help users find what they are looking for quicker and have a better time using the app. A good item layout lets a the user browse through the apps features without frustration.
+>This question is type as it looks to understand the intuitiveness of the app design and the experience users have with it. Having the optimal button distribution can help users find what they are looking for quicker and have a better time using the app. A good item layout lets a the user browse through the apps features without frustration.
 
 ## Type 3 Questions
 * **What are the screens where the users in average spend the least time weekly?**
 
-This is a type 3 question because it is helping the business decide if a screen with a set of functionalities is not being used nor accepted by the users. If users aren't really using a screen, the business should think about upgrading it, fixing it or removing it. The datasource for this question would be internal by using the time each user spends in the different screens weekly and doing an average. 
+>This is a type 3 question because it is helping the business decide if a screen with a set of functionalities is not being used nor accepted by the users. If users aren't really using a screen, the business should think about upgrading it, fixing it or removing it. The datasource for this question would be internal by using the time each user spends in the different screens weekly and doing an average. 
 
 * **What are the hours with the lowest app usage?**
 
-This question is type 3 because it identifies periods of low engagement, which can inform decisions on when to introduce new features or promotions. By targeting these less active times, you can strategically increase user interaction and optimize the app’s performance.
+>This question is type 3 because it identifies periods of low engagement, which can inform decisions on when to introduce new features or promotions. By targeting these less active times, you can strategically increase user interaction and optimize the app’s performance.
+
+* **What are the most common navigation paths users take within the app?**
+> This is a type 3 because it focuses on understanding user behavior within the app to optimize features and user experience. By analyzing the navigation paths, the business can identify which features are most frequently accessed, which paths are less intuitive or problematic, and where users might drop off. This insight helps in making informed decisions about feature placement, streamlining the user journey, and potentially removing or updating features that aren't being used as intended. The ultimate goal is to enhance the app’s usability and efficiency, ensuring it meets user needs effectively.
 
 ## Type 4 Questions
 
 * **What are the most searched cusines or types of food by the users?**
 
-This is a type 4 question due to the following considerations: the main purpose of this question involves making a profit since we can sell this data to a third-party organization who can get advantage of that. Next to this, the main source of this data comes from the interaction of the user with the app given that each search by an user is a new piece of data added to the collection.  
-
+>This is a type 4 question due to the following considerations: the main purpose of this question involves making a profit since we can sell this data to a third-party organization who can get advantage of that. Next to this, the main source of this data comes from the interaction of the user with the app given that each search by an user is a new piece of data added to the collection.  
 As mentioned before, this kind of data could be object of selling to third parties as it could help them to create value for the organization, for example, a sushi restaurant chain near the university is interested in expanding its customer base and wants to target students who are most likely to visit during lunch, this kind of knowledge could be derived from the sold data. Besides this, the answer to this question could help us to put or locate some adds or publicity in our app since the trends extracted from the data could attract potential sponsorships looking for more visibility. Finally, before answering this question it is necessary to find potential stakeholders that could share an interest for the data and eventually benefit for it.
+
+* **What patterns can we identify in user behavior that indicate emerging trends?**
+> This is a type 4 question because it aims to leverage user data to gain insights that can be valuable beyond the immediate user experience. By identifying emerging trends in user behavior, the business can anticipate market shifts, adapt its strategy, and potentially develop new products or services that align with these trends. These insights can also be monetized by sharing trend data with third-party companies, providing them with valuable information for marketing, product development, or strategic planning. Thus, the focus is on using internal data to create external business opportunities and profits.
 
 
 ## Type 5 Questions
 * **In what area are the restaurants that are the most liked and positively reviewed?**
 
-This is a type 2 question because it will help the users be notified when they are in an area with high quality restaurants according to other users' reviews. Now with that in knowledge they could see around or in the app if there is something that calls their attention for eating. The data source would be internal because we would be using using the restaurants, their reviews and locations.  It will be involving the user's position, other users' interactions with the app, and, it will help the user be guided towards good restaurants. This is also a type 4 question because it will be using internal information as mentioned before, and the business will be making profit by sharing the answer with a third party such as an external data analyst interested in investigating the location characteristics of restaurants with high and positive flow.
+>This is a type 2 question because it will help the users be notified when they are in an area with high quality restaurants according to other users' reviews. Now with that in knowledge they could see around or in the app if there is something that calls their attention for eating. The data source would be internal because we would be using using the restaurants, their reviews and locations.  It will be involving the user's position, other users' interactions with the app, and, it will help the user be guided towards good restaurants. This is also a type 4 question because it will be using internal information as mentioned before, and the business will be making profit by sharing the answer with a third party such as an external data analyst interested in investigating the location characteristics of restaurants with high and positive flow.
 
 * **Which of the app's features are the most used and enjoyed by the users?**
-This is a type 2 questions because it concerns the direct user experience of using the different features of the app. It is also a type 3 question because it regards the features with the purpose of understanding which features should be removed or updated to better increase the user's experience. These hybrid question tries to analize the effectivity of each implemented feature in terms of amount of usage and user satisfaction with it. 
+>This is a type 2 questions because it concerns the direct user experience of using the different features of the app. It is also a type 3 question because it regards the features with the purpose of understanding which features should be removed or updated to better increase the user's experience. These hybrid question tries to analize the effectivity of each implemented feature in terms of amount of usage and user satisfaction with it. 
 
 # VD Map

@@ -57,6 +57,13 @@ This question is type 3 because it identifies periods of low engagement, which c
 
 ## Type 4 Questions
 
+* **What are the most searched cusines or types of food by the users?**
+
+This is a type 4 quiestion due to the following considerations: the main purpose of this question involve making a profit since we can sell this date to a third-party organization who can get advantage of that. Next to this, the main source of this data comes from the interaction of the user with the app given that each search by the user is a new piece of data added to the collection.  
+
+As mentioned before, this kind of data could be object of selling to third parties as it could help them to create value for the organization, for example, a sushi restaurant chain near the university is interested in expanding its customer base and wants to target students who are most likely to visit during lunch, this kinf of knowledge could be derived fron the sold data. Besides this, the answer to this quiestion could help us to put or locate some adds or publicity in our app since the trends extracted from the data could attract pottential sponsorships loooking for more visibility. Finallay, before answering this quiestion it is necesary to find potential stakeholders that could share an interest for the data and eventually benefit for it.
+
+
 ## Type 5 Questions
 * **In what area are the restaurants that are the most liked and positively reviewed?**
 

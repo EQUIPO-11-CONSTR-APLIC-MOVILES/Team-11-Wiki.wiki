@@ -37,7 +37,7 @@ The proposed solution will include information of restaurants near the uniandes 
 
 ## Type 1 Questions
 
-* **Is the app's searching time greater than expected?**
+* **What features are causing the average loading time of the app greater than (2ms)? **
 
 > This a type 1 question due to the following reason: this question involves any resources of the phone, for example, the memory usage since we are running a searching engine. Next to this, this question refers to possible points of failure, bugs, error, or crashes because if our search operation is wide computational expensive that could cause or system to run out of memory and then cause any kind of failure. Also, the information that we collect from this answer could help us to guide inter questions regarding enhancing and optimization of our app. Finally, the information extracted from these questions will not be presented to final user since this stakeholder, although being affected, is not really engaged in the performance enhancing of the app.
 

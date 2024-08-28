@@ -54,7 +54,7 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This is a Type 2 question because it directly improves user experience by providing real-time, actionable information based on current conditions. By identifying which restaurants are open and offer a specific type of cuisine, the application delivers relevant and immediate guidance tailored to the user's current needs. This functionality enhances the user's ability to make informed decisions about where to eat based on their preferences and availability, thus improving their day-to-day interactions with the app.
 
-* **How intuitive is it to find what you are looking for when using the app?**
+* **How long does it take a user to get from the home screen to the feature they want to use?**
 
 >This question is type as it looks to understand the intuitiveness of the app design and the experience users have with it. Having the optimal button distribution can help users find what they are looking for quicker and have a better time using the app. A good item layout lets a the user browse through the apps features without frustration.
 

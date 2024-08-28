@@ -97,7 +97,7 @@ As mentioned before, this kind of data could be object of selling to third parti
 
 >This is a type 2 question because it will help the users be notified when they are in an area with high quality restaurants according to other users' reviews. Now with that in knowledge they could see around or in the app if there is something that calls their attention for eating. The data source would be internal because we would be using using the restaurants, their reviews and locations.  It will be involving the user's position, other users' interactions with the app, and, it will help the user be guided towards good restaurants. This is also a type 4 question because it will be using internal information as mentioned before, and the business will be making profit by sharing the answer with a third party such as an external data analyst interested in investigating the location characteristics of restaurants with high and positive flow.
 
-* **Which of the app's features are the most used and enjoyed by the users?**
+* **Which of the app's features are the most used?**
 >This is a type 2 questions because it concerns the direct user experience of using the different features of the app. It is also a type 3 question because it regards the features with the purpose of understanding which features should be removed or updated to better increase the user's experience. These hybrid question tries to analize the effectivity of each implemented feature in terms of amount of usage and user satisfaction with it. 
 
 # VD Map

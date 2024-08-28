@@ -50,7 +50,7 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This is a type 2 question because it looks to improve the users' experiences through highlighting in the list and showing a notification of the restaurant(s) that get a lot of likes and positive reviews, these will be shown when the user is near the Uniandes area. Consequently, the user will get to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he/she might like.
 
-* **Which are the types of cusines most visited by week**
+* **Which are the types of cuisines most visited by week**
 
 >This is a Type 2 question because it directly improves user experience by providing real-time, actionable information based on current conditions. By identifying which restaurants are open and offer a specific type of cuisine, the application delivers relevant and immediate guidance tailored to the user's current needs. This functionality enhances the user's ability to make informed decisions about where to eat based on their preferences and availability, thus improving their day-to-day interactions with the app.
 
@@ -97,7 +97,7 @@ As mentioned before, this kind of data could be object of selling to third parti
 
 >This is a type 2 question because it will help the users be notified when they are in an area with high quality restaurants according to other users' reviews. Now with that in knowledge they could see around or in the app if there is something that calls their attention for eating. The data source would be internal because we would be using using the restaurants, their reviews and locations.  It will be involving the user's position, other users' interactions with the app, and, it will help the user be guided towards good restaurants. This is also a type 4 question because it will be using internal information as mentioned before, and the business will be making profit by sharing the answer with a third party such as an external data analyst interested in investigating the location characteristics of restaurants with high and positive flow.
 
-* **Which of the app's features are the most used by users?**
+* **Which of the app's features are the most used?**
 >This is a type 2 questions because it concerns the direct user experience of using the different features of the app. It is also a type 3 question because it regards the features with the purpose of understanding which features should be removed or updated to better increase the user's experience. These hybrid question tries to analize the effectivity of each implemented feature in terms of amount of usage and user satisfaction with it. 
 
 # VD Map

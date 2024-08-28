@@ -62,6 +62,10 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This is a type 2 question because it focuses on enhancing the user experience by analyzing the efficiency and ease of use within the app. By determining how much time users take to make a decision, the app can assess whether the current interface is intuitive and whether the search and filtering functions are effectively guiding users to their desired choices. If the time taken is longer than expected, it may indicate that users are struggling to find what they need, prompting potential UI improvements or more personalized recommendations. This ensures that users can quickly and efficiently find a restaurant, enhancing their overall satisfaction with the app.
 
+* **Is there a new restaurant nearby that matches the user's 'liked' cuisine types?**
+
+>This is a type 2 question because it enhances the user's dining experience by leveraging their personal preferences to discover new options. By identifying new restaurants that align with the user's 'liked' cuisine types, the app provides personalized recommendations that cater to their tastes. This functionality not only introduces variety but also encourages exploration of new dining experiences, making it easier for the user to find appealing options. The system uses the user's location and historical data to deliver relevant and timely suggestions (via a notification), thereby improving their overall interaction with the app.
+
 ## Type 3 Questions
 * **What are the screens where the users in average spend the least time weekly?**
 

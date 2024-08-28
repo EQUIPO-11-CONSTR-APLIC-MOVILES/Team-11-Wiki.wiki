@@ -54,13 +54,9 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This is a Type 2 question because it directly improves user experience by providing real-time, actionable information based on current conditions. By identifying which restaurants are open and offer a specific type of cuisine, the application delivers relevant and immediate guidance tailored to the user's current needs. This functionality enhances the user's ability to make informed decisions about where to eat based on their preferences and availability, thus improving their day-to-day interactions with the app.
 
-* **How long does it take a user to get from the home screen to the feature they want to use?**
+* **What restaurant has had the most growth compared to their previous week's visits?**
 
->This question is type as it looks to understand the intuitiveness of the app design and the experience users have with it. Having the optimal button distribution can help users find what they are looking for quicker and have a better time using the app. A good item layout lets a the user browse through the apps features without frustration.
-
-* **What is the average time a user takes to select a restaurant in the app?**
-
->This is a type 2 question because it focuses on enhancing the user experience by analyzing the efficiency and ease of use within the app. By determining how much time users take to make a decision, the app can assess whether the current interface is intuitive and whether the search and filtering functions are effectively guiding users to their desired choices. If the time taken is longer than expected, it may indicate that users are struggling to find what they need, prompting potential UI improvements or more personalized recommendations. This ensures that users can quickly and efficiently find a restaurant, enhancing their overall satisfaction with the app.
+>This question is type 2 as it gathers information from the app around the fastest growing restaurants, to help users be up-to-date with the latest trends. It looks to improve the user's experience by letting them try fresh new restaurants that are doing something different. The app can highlight new options for users who like to diversify their culinary preferences.
 
 * **Is there a new restaurant nearby that matches the user's 'liked' cuisine types?**
 

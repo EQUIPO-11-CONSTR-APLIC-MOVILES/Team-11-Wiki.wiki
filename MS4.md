@@ -58,9 +58,9 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This question is type as it looks to understand the intuitiveness of the app design and the experience users have with it. Having the optimal button distribution can help users find what they are looking for quicker and have a better time using the app. A good item layout lets a the user browse through the apps features without frustration.
 
-* **Is there a new restaurant nearby that matches the user's 'liked' cuisine types?**
+* **What is the average time a user takes to select a restaurant in the app?**
 
->This is a type 2 question because it enhances the user's dining experience by leveraging their personal preferences to discover new options. By identifying new restaurants that align with the user's 'liked' cuisine types, the app provides personalized recommendations that cater to their tastes. This functionality not only introduces variety but also encourages exploration of new dining experiences, making it easier for the user to find appealing options. The system uses the user's location and historical data to deliver relevant and timely suggestions, thereby improving their overall interaction with the app.
+>This is a type 2 question because it focuses on enhancing the user experience by analyzing the efficiency and ease of use within the app. By determining how much time users take to make a decision, the app can assess whether the current interface is intuitive and whether the search and filtering functions are effectively guiding users to their desired choices. If the time taken is longer than expected, it may indicate that users are struggling to find what they need, prompting potential UI improvements or more personalized recommendations. This ensures that users can quickly and efficiently find a restaurant, enhancing their overall satisfaction with the app.
 
 ## Type 3 Questions
 * **What are the screens where the users in average spend the least time weekly?**

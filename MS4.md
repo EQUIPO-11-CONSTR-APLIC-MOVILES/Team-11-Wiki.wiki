@@ -58,6 +58,10 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This question is type as it looks to understand the intuitiveness of the app design and the experience users have with it. Having the optimal button distribution can help users find what they are looking for quicker and have a better time using the app. A good item layout lets a the user browse through the apps features without frustration.
 
+* **Is there a new restaurant nearby that matches the user's 'liked' cuisine types?
+
+>This is a type 2 question because it enhances the user's dining experience by leveraging their personal preferences to discover new options. By identifying new restaurants that align with the user's 'liked' cuisine types, the app provides personalized recommendations that cater to their tastes. This functionality not only introduces variety but also encourages exploration of new dining experiences, making it easier for the user to find appealing options. The system uses the user's location and historical data to deliver relevant and timely suggestions, thereby improving their overall interaction with the app.
+
 ## Type 3 Questions
 * **What are the screens where the users in average spend the least time weekly?**
 
@@ -69,6 +73,9 @@ The proposed solution will include information of restaurants near the uniandes 
 
 * **What are the most common navigation paths users take within the app?**
 > This is a type 3 because it focuses on understanding user behavior within the app to optimize features and user experience. By analyzing the navigation paths, the business can identify which features are most frequently accessed, which paths are less intuitive or problematic, and where users might drop off. This insight helps in making informed decisions about feature placement, streamlining the user journey, and potentially removing or updating features that aren't being used as intended. The ultimate goal is to enhance the app’s usability and efficiency, ensuring it meets user needs effectively.
+
+* **Which filtering options (e.g., price, cuisine type) are most frequently used by users?
+>This is a type 3 question because it analyzes the usage patterns of different filtering options within the app. By identifying which filters are most frequently used, the business can determine which aspects of the search functionality are most valuable to users. This information can guide decisions on where to focus development efforts, such as enhancing the most popular filters or optimizing the user interface for easier access. On the other hand, if certain filters are rarely used, the business may consider modifying or removing them to streamline the user experience and reduce clutter in the app's interface. The data source for this question would be internal, based on tracking user interactions with the filtering features over time.
 
 ## Type 4 Questions
 

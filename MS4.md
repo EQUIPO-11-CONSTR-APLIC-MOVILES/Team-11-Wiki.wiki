@@ -50,7 +50,7 @@ The proposed solution will include information of restaurants near the uniandes 
 
 >This is a type 2 question because it looks to improve the users' experiences through highlighting in the list and showing a notification of the restaurant(s) that get a lot of likes and positive reviews, these will be shown when the user is near the Uniandes area. Consequently, the user will get to know, go or try a restaurant that has a great offer or could be having a special event (an offer, a launch, or the offering of a new dish). This question's answer is related to the user's context by location, it uses the users' interactions with a restaurant, uses the system's internal information and will help the user find a restaurant that he/she might like.
 
-* **Which restaurants are currently open that offer a specific type of cuisine?**
+* **Which are the types of cusines most visited by week**
 
 >This is a Type 2 question because it directly improves user experience by providing real-time, actionable information based on current conditions. By identifying which restaurants are open and offer a specific type of cuisine, the application delivers relevant and immediate guidance tailored to the user's current needs. This functionality enhances the user's ability to make informed decisions about where to eat based on their preferences and availability, thus improving their day-to-day interactions with the app.
 

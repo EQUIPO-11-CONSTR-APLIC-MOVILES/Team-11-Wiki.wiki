@@ -1,6 +1,5 @@
 <details>
 <summary>
-
 # Contributions
 
 </summary>

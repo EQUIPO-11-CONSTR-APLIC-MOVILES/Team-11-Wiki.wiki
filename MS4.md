@@ -13,7 +13,7 @@ The proposed solution will include information of restaurants near the uniandes 
 
 ![analyticsPersona drawio(1)](https://github.com/user-attachments/assets/d18de89b-4d8b-471d-9edb-dd41500e301c)
 
-# Problemas-Alternatives-Solutions (PAS)
+# Problems-Alternatives-Solutions (PAS)
 
 | #  | Problems                                                                                                           | Alternatives                                                                                      | Solutions                                                                                                                          |
 |----|--------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|

@@ -46,6 +46,12 @@
 * Development of Sara´s empathy map
 * Collaboration in the development of persona 2
 * Structuring, phrasing and cowriting of the solution's description
+### MS4
+* Development of analytics persona
+* Development of two PAS
+* Collaboration in the context canvas' development
+* Development of three business questions
+* Collaboration in the VD Map's development
 
 ## Diego Ortiz's Contributions
 ### MS2

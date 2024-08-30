@@ -100,3 +100,4 @@ As mentioned before, this kind of data could be object of selling to third parti
 >This is a type 2 questions because it concerns the direct user experience of using the different features of the app. By identifying the most popular features we could highlight them, improving the user experience, making it easier to browse the app. It is also a type 3 question because it regards the features with the purpose of understanding which features should be removed or updated to better increase the user's experience. These hybrid question tries to analize the effectivity of each implemented feature in terms of amount of usage and user satisfaction with it. 
 
 # VD Map
+![VDMap drawio](https://github.com/user-attachments/assets/61750882-0c72-47ec-8ab4-dce78cd22ffd)

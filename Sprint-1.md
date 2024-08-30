@@ -20,6 +20,13 @@
 * Participation and improvement of persona 1. 
 * Participation in the development of persona 3.
 * Writing part of the solution description
+### MS4
+* Writing of problem and solution description
+* Participation in the making of the analytics persona.
+* Development of 2 PAS
+* Participation in the making of the context canvas
+* Development of 3 questions (type 2, 3 and 5)
+* Design of 3 questions, visualizations and aggregation nodes in the VD map.
 
 ## Santiago Chamie Rey's Contributions
 ### MS2

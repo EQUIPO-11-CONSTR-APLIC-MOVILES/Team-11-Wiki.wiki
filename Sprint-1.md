@@ -1,7 +1,11 @@
 # Contributions
 
 <details>
-<summary># Contributions</summary>
+<summary>
+
+# Contributions
+
+</summary>
 
 ## Daniel Escalante Perez's Contributions
 ### MS2

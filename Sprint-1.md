@@ -128,6 +128,9 @@
 * Revising and fixing design of the wireframe prototype.
 
 ### MS3
-
+* Development of Nicolas’ Empathy Map.
+* Participation and voting in brainstorming for smart features.
+* Participation in the development of persona 1. 
+* Classifying ideas and smart features
 
 </details>

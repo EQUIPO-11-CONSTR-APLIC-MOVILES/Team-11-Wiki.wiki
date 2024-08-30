@@ -33,6 +33,8 @@ The proposed solution will include information of restaurants near the uniandes 
 
 # Context Canvas
 
+![contextCanvas drawio](https://github.com/user-attachments/assets/1d350564-1971-43b9-90ed-2e0fdc6a562d)
+
 # Business Questions
 
 ## Type 1 Questions

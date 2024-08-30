@@ -101,3 +101,4 @@ As mentioned before, this kind of data could be object of selling to third parti
 
 # VD Map
 ![VDMap drawio](https://github.com/user-attachments/assets/61750882-0c72-47ec-8ab4-dce78cd22ffd)
+[Link to VD Map](https://drive.google.com/file/d/1UF3BXFm6MzlEEExTrLuki8deUfZ-GWin/view?usp=sharing)

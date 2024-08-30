@@ -37,9 +37,9 @@ The proposed solution will include information of restaurants near the uniandes 
 
 ## Type 1 Questions
 
-* **What is the number of Android downloads of our app?**
+* **What is the number of Android downloads of our app in the last week?**
 
-> This a type 1 question due to the following reason: this question involves any resources of the phone, for example, the memory usage since we are running a searching engine. Next to this, this question refers to possible points of failure, bugs, error, or crashes because if our search operation is wide computational expensive that could cause or system to run out of memory and then cause any kind of failure. Also, the information that we collect from this answer could help us to guide inter questions regarding enhancing and optimization of our app. Finally, the information extracted from these questions will not be presented to final user since this stakeholder, although being affected, is not really engaged in the performance enhancing of the app.
+> This a type 1 question since it measures the apps performance by the number of downloads in the play store. Besides this, the answer to this question helps the team to solve internal questions regarding usage of the app and this information won't be presented to final user by our side, nevertheless, it will be used by the develop team to understand the app performance.
 
 * **What features are causing the app to crash unexpectedly?**
 
@@ -79,10 +79,10 @@ The proposed solution will include information of restaurants near the uniandes 
 
 ## Type 4 Questions
 
-* **What are the most searched cusines or types of food by the users?**
+* **What are the most searched cuisines or types of food by the users?**
 
 >This is a type 4 question due to the following considerations: the main purpose of this question involves making a profit since we can sell this data to a third-party organization who can get advantage of that. Next to this, the main source of this data comes from the interaction of the user with the app given that each search by an user is a new piece of data added to the collection.  
-As mentioned before, this kind of data could be object of selling to third parties as it could help them to create value for the organization, for example, a restaurant chain manager is looking to settle a new business near de campus and wants to target the most preferred gastronomical offers by people, this kind of knowledge could be derived from the sold data. Besides this, the answer to this question could help us to put or locate some adds or publicity in our app since the trends extracted from the data could attract potential sponsorships looking for more visibility. Finally, before answering this question it is necessary to find potential stakeholders that could share an interest for the data and eventually benefit for it.
+As mentioned before, this kind of data could be object of selling to third parties as it could help them to create value for the organization, for example, a restaurant chain manager is looking to settle a new business near de campus and wants to target the most preferred gastronomical options by people, this kind of knowledge could be derived from the sold data. Besides this, the answer to this question could help us to put or locate some adds or publicity in our app since the trends extracted from the data could attract potential sponsorships looking for more visibility. Finally, before answering this question it is necessary to find potential stakeholders that could share an interest for the data and eventually benefit for it.
 
 * **What common qualities are shared by the restaurants most frequently added to users' favorites?**
 > This is a type 4 question because it focuses on leveraging user preference data to identify trends and patterns that can create business opportunities. By analyzing the qualities of popular restaurants, the business can understand what attributes users value the most, such as cuisine type, ambiance, price range, or special features. This information can then be used to attract similar establishments for partnerships, targeted advertising, or promotional deals, thereby generating revenue or strategic alliances that benefit both the business and third-party companies. The goal is to monetize user data insights by aligning them with market demand and potential business partners.

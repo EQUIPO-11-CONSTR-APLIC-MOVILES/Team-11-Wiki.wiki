@@ -54,9 +54,9 @@ The proposed solution will include information of restaurants near the uniandes 
 
 > This is a Type 2 question because understanding the most popular cuisines allows the app to enhance the user experience by tailoring recommendations and highlighting trending dining options. By leveraging this information, the app can suggest relevant places based on current user preferences, making it easier for users to discover and choose dining options that align with their tastes, ultimately improving satisfaction and engagement.
 
-* **What restaurant has had the most growth compared to their previous week's visits?**
+* **What percentage of the restaurant's in an area has the user left a review in?**
 
->This question is type 2 as it gathers information from the app around the fastest growing restaurants, to help users be up-to-date with the latest trends. It looks to improve the user's experience by letting them try fresh new restaurants that are doing something different. The app can highlight new options for users who like to diversify their culinary preferences.
+>This question is type 2 as it provides information that lets a 'food critic' type user see the amount of restaurants they have already reviewed in an area. This provides value to them as it gives them a measurement of how many restaurants they haven't discovered yet. This improves the user's daily experience and interaction as it provides a goal to accompolish in terms of the amount of restaurants they have left to visit.
 
 * **Is there a new restaurant nearby that matches the user's 'liked' cuisine types?**
 

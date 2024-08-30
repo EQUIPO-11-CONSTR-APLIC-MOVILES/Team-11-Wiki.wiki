@@ -133,4 +133,12 @@
 * Participation in the development of persona 1. 
 * Classifying ideas and smart features
 
+### MS4
+* Problem Description
+* Participation in Analytics Persona
+* Development of 2 PAS
+* Development of one Business Question Type 3
+* Development of one Business Question Type 4
+* Fixing VD Map readability
+
 </details>

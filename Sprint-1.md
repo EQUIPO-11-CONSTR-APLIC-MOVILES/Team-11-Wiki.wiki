@@ -1,4 +1,5 @@
 # Contributions
+<details>
 ## Daniel Escalante Perez's Contributions
 ### MS2
 * Participation in problem selection.
@@ -124,3 +125,6 @@
 * Revising and fixing design of the wireframe prototype.
 
 ### MS3
+
+
+</details>

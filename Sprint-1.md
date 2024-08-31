@@ -94,7 +94,7 @@
 * Participation in the development of persona 3.
 * Revision and minor corrections of the solution's description.
 
-## Samuel Gonvalves Vergara's Contributions
+## Samuel Goncalves Vergara's Contributions
 ### MS2
 * Participation in problem selection.
 * Development of own interview structure (introduction, questions and purposes) and it's addition to the wiki.
@@ -111,6 +111,13 @@
 * Participation and voting in brainstorming for smart features.
 * Participation in the development of persona 2.
 * Revision and minor corrections of the solution's description.
+### MS4
+* Writing of problem and solution description
+* Participation in the making of the analytics persona.
+* Development of 2 PAS
+* Participation in the making of the context canvas
+* Development of 2 questions (type 2 and 3)
+* Design of 2 questions, visualizations and aggregation nodes in the VD map.
 
 
 ## Manuela Pacheco Malagón's Constributions

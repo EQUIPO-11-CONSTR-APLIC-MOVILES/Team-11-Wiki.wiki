@@ -149,3 +149,27 @@
 * Fixing VD Map readability
 
 </details>
+
+# Problem and solution description
+
+# PAS Diagram (Problems-Alternatives-Solutions)
+
+# Context Canvas
+
+# Personas
+
+## Prospective Personas
+
+## Analytics Personas
+
+# Empathy Maps
+
+# Business Questions
+
+# VD Map
+
+# Functional Scenarios
+
+# Quality Scenarios
+
+# Ethics Video

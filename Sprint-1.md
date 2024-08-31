@@ -170,6 +170,20 @@
 
 # Functional Scenarios
 
+| # | What the persona is doing | System's response | Execution context |
+|---|---------------------------|-------------------|-------------------|
+| 1  |           (Manolo) I want to find a reliable place to eat regularly, so I can enjoy dishes according to my preferences. I enter the app, press the "All restaurants" filter and go through the restaurant list, when I find one that calls my attention I press it and check the details, then i press the reviews button to see opinions.                |       When opening the app the system will fetch the currently open restaurants and display basic information of each in a list, when the "All restaurants" button is pressed, the app will fetch all the restaurants and display their name and photo. When pressing a specific restaurant, the app will fetch and show the details (menu, type, average score, phone number, description and schedules) of the restaurant. When pressing the reviews button, the app will fetch the reviews from the selected restaurants and display each review with the number of stars, comment and author. When fetching information the app will update the cache of this information. He will be using firestore to fetch the information.             |         The user is using an Android device with internet connectivity. He is already logged in in the application, this is reflected on the state.          |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+|   |                           |                   |                   |
+
 # Quality Scenarios
 
 # Ethics Video

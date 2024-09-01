@@ -152,6 +152,22 @@
 
 # Problem and solution description
 
+## Problem Description
+
+The university area offers a wide range of food options, but students and staff struggle to efficiently discover and access them. There is no centralized platform to explore different cuisines, find meals that cater to specific dietary preferences, or identify consistent places to eat. This lack of organization makes it challenging to find diverse options and adjust choices to fit within a budget. Also, the lack of order limits the visibility of new restaurants, their possibilities of growing in the area and community member's opportunities to find a new restaurant they might like.
+
+## Solution Description
+
+We are developing a way to solve the problem of the lack of a centralized source of information regarding the restaurant offer near the university. We focus on students near the Uniandes area, with the purpose of reducing their time used on choosing restaurants, while introducing variety to their options. It is also important to us to help students take care of their budget, and to give new restaurants the chance to flourish, leading to fresh and more enjoyable meals.
+
+Our solution will compile the information of restaurants near the uniandes area and present their details, to aid in the restaurant picking process. This way the user will be able to easily check all the options and make a quick but informed decision. Also, it will give the user the whole scope of options and help them with certain tasks, such as finding the route to the restaurant or other relevant information (menu, reviews, schedules, contact information, etc.). This will lead to more satisfaction at the moment of going to the chosen restaurants, and avoid situations like going to a closed restaurant, not liking the food they sell and consequently, wasting time.
+
+Among the restaurant details the user can check the menu to plan their budget, and choose what better fits their needs. The app will highlight new restaurants to help them grow by and inviting users to try them. The users will also be able to filter restaurants by certain criteria like: average price, seating arrangement, type of food or user ratings. Additionally, the user can use a randomizer to pick a restaurant for them, removing the burden of having to choose. On the other hand, the solution also allows users to interact with each other by sharing reviews and by displaying their favorite restaurants in their profile. Before visiting a restaurant, a user will be able to see their friends' thoughts about it and they will also be able to share their own reviews for their friends to see
+
+### Revenue Model
+
+### Value proposal
+
 # PAS Diagram (Problems-Alternatives-Solutions)
 
 # Context Canvas

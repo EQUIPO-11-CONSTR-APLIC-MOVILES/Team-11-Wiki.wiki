@@ -188,8 +188,8 @@
 
 | # | Scenario name | Quality attributes | App status and context | Changes in the context | System's reaction |
 |---|---------------|--------------------|------------------------|------------------------|-------------------|
-| 1  |       Entering the app with lack of connection        |         Eventual connectivity, resilence           |          The app is closed and there is no internet connection. There is locally saved information on restaurants and locations.              |            The user opens the application            |         The app will notify the user about the lack of connection and fetch the locally saved information on restaurants.          |
-| 2  |               |                    |                        |                        |                   |
+| 1  |       Entering the app with lack of connection        |         Eventual connectivity, resilence           |          The app is closed and there is no internet connection.             |            The user opens the application            |         The app will notify the user about the lack of connection and fetch the locally saved information on restaurants if the user has been connected before.          |
+| 2  |       Spanish speaking user        |         Internationalization, Usability    |          The app is made in english, it is closed and the mobile device has spanish as the default language.            |          The user opens the application              |         The app should use the spanish language static values for making the app understandable by the spanish speaking user.          |
 |   |               |                    |                        |                        |                   |
 |   |               |                    |                        |                        |                   |
 |   |               |                    |                        |                        |                   |

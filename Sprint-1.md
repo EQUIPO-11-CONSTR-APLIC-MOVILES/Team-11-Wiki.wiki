@@ -158,7 +158,7 @@ The university area offers a wide range of food options, but students and staff 
 
 ## Solution Description
 
-We are developing a way to solve the problem of the lack of a centralized source of information regarding the restaurant offer near the university. We focus on students near the Uniandes area, with the purpose of reducing their time used on choosing restaurants, while introducing variety to their options. It is also important to us to help students take care of their budget, and to give new restaurants the chance to flourish, leading to fresh and more enjoyable meals.
+We are developing a way to solve the problem of the lack of a centralized source of information regarding the restaurant offer near the university. We focus on students and staff near the Uniandes area, with the purpose of reducing their time used on choosing restaurants, while introducing variety to their options. It is also important to us to help students take care of their budget, and to give new restaurants the chance to flourish, leading to fresh and more enjoyable meals.
 
 Our solution will compile the information of restaurants near the uniandes area and present their details, to aid in the restaurant picking process. This way the user will be able to easily check all the options and make a quick but informed decision. Also, it will give the user the whole scope of options and help them with certain tasks, such as finding the route to the restaurant or other relevant information (menu, reviews, schedules, contact information, etc.). This will lead to more satisfaction at the moment of going to the chosen restaurants, and avoid situations like going to a closed restaurant, not liking the food they sell and consequently, wasting time.
 

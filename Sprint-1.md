@@ -165,8 +165,10 @@ Our solution will compile the information of restaurants near the uniandes area 
 Among the restaurant details the user can check the menu to plan their budget, and choose what better fits their needs. The app will highlight new restaurants to help them grow by and inviting users to try them. The users will also be able to filter restaurants by certain criteria like: average price, seating arrangement, type of food or user ratings. Additionally, the user can use a randomizer to pick a restaurant for them, removing the burden of having to choose. On the other hand, the solution also allows users to interact with each other by sharing reviews and by displaying their favorite restaurants in their profile. Before visiting a restaurant, a user will be able to see their friends' thoughts about it and they will also be able to share their own reviews for their friends to see
 
 ### Revenue Model
+The revenue model for the solutions will be donations. In the app there will be a place where the user will be invited to support the project with a donations for keeping it going. If the projects scales  the team would need to pay for the backend services and their deployment and the donations would help with these costs.
 
 ### Value proposal
+
 
 # PAS Diagram (Problems-Alternatives-Solutions)
 

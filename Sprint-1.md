@@ -76,6 +76,12 @@
 * Development of Diego´s girlfriends empathy map
 * Collaboration in the development of persona 3
 * Revision and minor corrections of the solution's description.
+### MS4
+* Development of analytics persona
+* Development of two PAS
+* Collaboration in the context canvas' development
+* Development of two business questions
+* Collaboration in the VD Map's development
 
 ## Luis Felipe Torres's Contributions
 ### MS2

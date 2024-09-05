@@ -31,6 +31,14 @@
 * Participation in the making of the context canvas
 * Development of 3 questions (type 2, 3 and 5)
 * Design of 3 questions, visualizations and aggregation nodes in the VD map.
+### Sprint 1
+* Including the selected problem and solution.
+* Value proposal development.
+* Including and refining the PAS diagram.
+* Development of 2 functional scenarios.
+* Feedback on teammates' functional scenarios.
+* Development of 2 quality scenarios
+* 1 minute participation on the ethics component video
 
 ## Santiago Chamie Rey's Contributions
 ### MS2

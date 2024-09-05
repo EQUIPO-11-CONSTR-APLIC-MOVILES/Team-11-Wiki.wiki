@@ -285,6 +285,8 @@ As mentioned before, this kind of data could be object of selling to third parti
 
 
 # VD Map
+![VDMap drawio(1)](https://github.com/user-attachments/assets/106fca38-2298-4d52-b1b0-f90050eb0956)
+[Link to VD Map](https://drive.google.com/file/d/1UF3BXFm6MzlEEExTrLuki8deUfZ-GWin/view?usp=sharing)
 
 # Functional Scenarios
 

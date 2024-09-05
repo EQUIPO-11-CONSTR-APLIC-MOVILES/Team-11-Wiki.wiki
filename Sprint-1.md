@@ -65,6 +65,11 @@
 * Development of three business questions
 * Collaboration in the VD Map's development
 ### Sprint 1
+* Rephrasing the proposal value section
+* Including and refining the PAS diagram.
+* Development of 2 functional scenarios.
+* Development of 2 quality scenarios
+* 1 minute participation on the ethics component video
 
 ## Diego Ortiz's Contributions
 ### MS2

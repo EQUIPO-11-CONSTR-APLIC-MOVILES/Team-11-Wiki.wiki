@@ -1,1 +1,1 @@
-## [Link to the prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=428-500&t=tCNvQA88Zj1ArrgY-1)
+## [Link to the prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=0-1&t=tCNvQA88Zj1ArrgY-1)

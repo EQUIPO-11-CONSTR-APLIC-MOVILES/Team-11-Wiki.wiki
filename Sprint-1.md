@@ -231,7 +231,15 @@ Our solution solves all these problems, by providing a unified source of up-to-d
 
 ## Prospective Personas
 
+![persona1 drawio](https://github.com/user-attachments/assets/50de9179-09be-4a61-909c-b9a384bbf2ed)
+
+![Persona2](https://github.com/user-attachments/assets/02856b34-e935-49f9-a2d1-8f5b76d0a5dd)
+
+![persona angela](https://github.com/user-attachments/assets/d54e5353-d667-467b-bcac-9cdff7f6685e)
+
 ## Analytics Personas
+
+![analyticsPersona drawio(1)](https://github.com/user-attachments/assets/d18de89b-4d8b-471d-9edb-dd41500e301c)
 
 # Empathy Maps
 

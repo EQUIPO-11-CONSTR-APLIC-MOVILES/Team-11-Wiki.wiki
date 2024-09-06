@@ -148,7 +148,11 @@
 * Participation in the making of the context canvas
 * Development of 2 questions (type 2 and 3)
 * Design of 2 questions, visualizations and aggregation nodes in the VD map.
-
+### Sprint 1
+* Development of 2 functional scenarios.
+* Development of 2 quality scenarios
+* 1 minute participation on the ethics component video
+* Helped in the finalization of the VD Map
 
 ## Manuela Pacheco Malagón's Constributions
 ### MS2

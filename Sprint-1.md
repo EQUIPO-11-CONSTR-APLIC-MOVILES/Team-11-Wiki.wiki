@@ -178,6 +178,13 @@
 * Development of one Business Question Type 4
 * Fixing VD Map readability
 
+### Sprint 1
+* Including Business Questions
+* Including and refining the VD map
+* Development of 2 functional scenarios
+* Development of 2 quality scenarios
+* 1 minute participation on the ethics component video
+
 </details>
 
 # Problem and solution description

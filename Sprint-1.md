@@ -235,6 +235,9 @@ Our solution solves all these problems, by providing a unified source of up-to-d
 
 # Empathy Maps
 
+![Empatia map_2024-08-22_21-46-32](https://github.com/user-attachments/assets/d88e7316-6c96-4464-99f0-e18952192988)
+
+
 # Business Questions
 
 ## Type 1 Questions

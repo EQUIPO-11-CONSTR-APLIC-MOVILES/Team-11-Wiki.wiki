@@ -235,7 +235,17 @@ Our solution solves all these problems, by providing a unified source of up-to-d
 
 # Empathy Maps
 
+![Untitled_2024-08-22_00-24-38](https://github.com/user-attachments/assets/204d0a69-45ac-4375-bc89-a5c2d1b8f38c)
+
+![Untitled_2024-08-22_22-25-27](https://github.com/user-attachments/assets/9db67754-4a5c-4034-851e-688fd443084b)
+
 ![Empatia map_2024-08-22_21-46-32](https://github.com/user-attachments/assets/d88e7316-6c96-4464-99f0-e18952192988)
+
+![Empathy map - Luis Felipe Torres](https://github.com/user-attachments/assets/210fc30c-e007-4ef9-94b8-d63e64122e5c)
+
+![Empathy map Juan](https://github.com/user-attachments/assets/d0577420-05ab-4409-8498-017b0833bcb2)
+
+![Untitled_2024-08-21_04-54-35](https://github.com/user-attachments/assets/3caabe40-5b3a-4461-8ac9-4f9194242f1e)
 
 
 # Business Questions

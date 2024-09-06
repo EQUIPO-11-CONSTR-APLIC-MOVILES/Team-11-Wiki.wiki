@@ -25,6 +25,10 @@
 
 
 ## Manuela Pacheco Malagón's Constributions
+* Logo Design
+* Development of splash screen, sign up and sign in screens.
+* Minor design fixes
+* Selection of fonts
 
 
 </details>

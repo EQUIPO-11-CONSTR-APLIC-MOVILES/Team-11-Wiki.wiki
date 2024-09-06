@@ -113,6 +113,16 @@
 * Participation and voting in brainstorming for smart features.
 * Participation in the development of persona 3.
 * Revision and minor corrections of the solution's description.
+### MS4
+* Participation in the making of the analytics persona.
+* Development of 2 PAS
+* Development of 3 business questions (type 2, 3)
+* Design of 3 questions, visualizations and aggregation nodes in the VD map.
+### Sprint 1
+* Development of 2 functional scenarios.
+* Development of 2 quality scenarios
+* 1 minute participation on the ethics component video
+* Editing and upload of the ethics component video
 
 ## Samuel Goncalves Vergara's Contributions
 ### MS2

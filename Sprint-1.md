@@ -378,3 +378,4 @@ As mentioned before, this kind of data could be object of selling to third parti
 | 12 | App Handling Unexpected Downtime | Availability, Resilience | The backend services are temporarily down, preventing access to real-time restaurant data. | The user tries to fetch restaurant details or reviews but encounters errors due to the backend being offline. | The app should display a user-friendly message indicating the service is temporarily unavailable and offer offline access to previously cached data where possible. |
 
 # Ethics Video
+[Video Link](https://uniandes-my.sharepoint.com/:v:/g/personal/l_torresg_uniandes_edu_co/Edty3KN_khVFowo6DOzfGqQBXpv0KHItW8jENsaBW_DPEw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kZEhNy)

@@ -95,6 +95,13 @@
 * Collaboration in the context canvas' development
 * Development of two business questions
 * Collaboration in the VD Map's development
+* Collaboration in the VD Map's development
+
+### Sprint 1
+* Including and refining the empathy maps.
+* Development of 2 functional scenarios
+* Development of 2 quality scenarios
+* 1 minute participation on the ethics component video
 
 ## Luis Felipe Torres's Contributions
 ### MS2

@@ -1,1 +1,2 @@
 ## [Link to the prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=0-1&t=tCNvQA88Zj1ArrgY-1)
+It is a prototype for just a single platform (Android) given that both teams will be working on either flutter(cross-platform) or kotlin (native) and will be using the Material Design system as a base. This decision was approved by our instructor Vivian.

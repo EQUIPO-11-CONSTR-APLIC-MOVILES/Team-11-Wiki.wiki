@@ -12,6 +12,10 @@ Our solution solves all these problems, by providing a unified source of up-to-d
 # UI/UX Design
 ## Colour palette and its rationale
 
+We chose the following color palette as it evokes a feeling of hunger, as is usually associated with food. But, in contrast to the color palette common in fast food, ours has a pastel aesthetic that gives a warmer feeling. Additionally to the colors shown, we will also be using white and black.
+![WhatsApp Image 2024-09-02 at 9 23 57 AM](https://github.com/user-attachments/assets/027aedf8-667d-47a2-9211-df1cd43f1e86)
+
+
 ## Fonts
 
 ## Icons and images

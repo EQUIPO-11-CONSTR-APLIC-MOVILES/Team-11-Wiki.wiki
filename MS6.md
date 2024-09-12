@@ -2,6 +2,8 @@
 
 # Colour palette
 
+![{888B7951-8E22-4611-AB2A-1C783822EE03}](https://github.com/user-attachments/assets/8a6eda75-3afa-4d07-a8d9-511693940213)
+
 # Fonts
 The font used throughout the app is Poppins, chosen for its modern, clean, and geometric aesthetic, which aligns with the app's overall visual identity. Its versatility allows it to be used for both display and body text, creating a cohesive look across all components. Various font weights, from light to bold, are employed to establish a clear hierarchy, ensuring both readability and effective communication. Poppins also ensures a high level of legibility across different devices and screen sizes, with attention to proper contrast for accessibility.
 ![image](https://github.com/user-attachments/assets/a633a9b0-e048-424b-8f28-3b12e70d4352)

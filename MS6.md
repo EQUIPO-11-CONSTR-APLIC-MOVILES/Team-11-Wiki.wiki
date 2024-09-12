@@ -53,4 +53,6 @@ For images we decided to use the real images of the restaurants and dishes we wi
 
 # UI Prototype
 
+[Figma Prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=0-1&t=qcg4Gul6VZVMvIjG-1)
+
 # Navigational Patterns

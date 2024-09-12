@@ -4,6 +4,18 @@
 
 ![{888B7951-8E22-4611-AB2A-1C783822EE03}](https://github.com/user-attachments/assets/8a6eda75-3afa-4d07-a8d9-511693940213)
 
+#FFEEAD - A soft cream hue, excellent for backgrounds or elements that require a subtle, light touch. It provides a gentle contrast against darker and more vibrant colors, making it ideal for text or components on light interfaces.
+
+#D9534F - An intense red, vibrant and eye-catching. This color is ideal for app buttons, especially for call-to-action (CTA) buttons, alerts, or elements that need to stand out in the user interface. It offers excellent contrast when used against both light and dark backgrounds, ensuring visibility.
+
+#FFAD60 - A medium, vibrant orange, perfect for highlighting important information or for use in graphics that require prominence. It complements both the red and cream well, maintaining visual balance without overpowering.
+
+#FFFFFF - Pure white, essential for text and elements in interfaces where clarity and simplicity are sought. Acts as an excellent background color or for creating negative space that helps to highlight other design elements.
+
+#000000 - Black, provides the maximum possible contrast, which is crucial for the readability of text and for highlighting the most important elements in a design. It’s versatile and works well with any other color in the palette, commonly used for app text to ensure it stands out clearly.
+
+This palette works well due to the mix of warm tones and the inclusion of clear neutrals, both light and dark, allowing for a wide range of applications from texts and buttons to backgrounds and graphic elements. The contrast between the colors ensures that important elements can be easily highlighted, which is essential for the usability of the interface.
+
 # Fonts
 The font used throughout the app is Poppins, chosen for its modern, clean, and geometric aesthetic, which aligns with the app's overall visual identity. Its versatility allows it to be used for both display and body text, creating a cohesive look across all components. Various font weights, from light to bold, are employed to establish a clear hierarchy, ensuring both readability and effective communication. Poppins also ensures a high level of legibility across different devices and screen sizes, with attention to proper contrast for accessibility.
 ![image](https://github.com/user-attachments/assets/a633a9b0-e048-424b-8f28-3b12e70d4352)

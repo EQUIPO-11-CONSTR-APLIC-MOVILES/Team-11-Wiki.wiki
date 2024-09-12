@@ -6,7 +6,7 @@
 
 # Icons and Images
 ## Logo and Icons
-![imagen](https://github.com/user-attachments/assets/57fe292d-3a77-475c-ae82-d7c4e5023441)
+![imagen](https://github.com/user-attachments/assets/a9314c87-7a3e-43f0-a3b7-0db45509921b)
 
 In the previous image you will be able to see the logo of the application. This logo was conceived taking into account the primary color of the app and it's main functionalities, that's why the logo has a pin as shape (referring to the map capabilities) and inside, a fork and a spoon (To indicate the involvement of food/restaurants) joined by a U (for "University" indicating the target spaces and audiences). This is a simple logo that combines the lettermark (using letters) and pictoral (using icons: Pin, fork and spoon) types.
 

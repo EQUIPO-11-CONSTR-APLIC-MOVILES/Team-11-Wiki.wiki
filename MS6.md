@@ -57,7 +57,7 @@ The previous image shows the logo of the application. This logo was conceived ta
 For the icons (which are below the logo), due to our decision to follow the Material Design system for our UI model, we also decided to use the system's icons, which as you can see are very consistent with the android system and other apps, also they look pretty simple. Given that we maintained icon consistency across the app, we will be able to define a brand and generate familiarity and confort with users.
 
 ## Images
-![imagen](https://github.com/user-attachments/assets/166ff1d3-fa59-4707-ae4d-c72698d26b54)
+![imagen](https://github.com/user-attachments/assets/311f00b8-b063-4a55-aa80-b94453a08077)
 
 For images we decided to use the real images of the restaurants and dishes we will be showcasing to provide a visual aid to users for finding a restaurant and selecting the dish that is the most appealing to them. Additionally, we decided to give random pictures to users like in sites as github but using 3D avatars from the Material Desing system to maintain consistency and give the brand more personality.
 

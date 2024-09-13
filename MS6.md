@@ -99,7 +99,7 @@ All the screens that have filter buttons navigate to the filter screen which hav
 ![{B584C596-5415-4C20-BCD0-A8E352A0C94B}](https://github.com/user-attachments/assets/0fc57d80-e74b-472f-9701-db4f8090ddc2)
 ![{E9E00F2D-7AF8-4137-A614-8D1E0371A3DF}](https://github.com/user-attachments/assets/8edd9ef7-665a-4852-b8b6-6de978c6343a)
 
-Whe the user select the search button in the navbar, he navigate to the search screen. In this screen the user can search the restaurants.
+When the user select the search button in the navbar, he navigate to the search screen. In this screen the user can search the restaurants.
 
 ### Restaurant image to restaurant detail
 ![Restaurant to detail navigation](https://github.com/user-attachments/assets/1aae7f65-89c8-442e-9a18-202692daab08)

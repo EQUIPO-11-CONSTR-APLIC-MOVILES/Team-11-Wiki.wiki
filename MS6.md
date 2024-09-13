@@ -8,6 +8,10 @@ Our solution solves all these problems, by providing a unified source of up-to-d
 
 # Colour palette
 
+We chose the following color palette as it evokes a feeling of hunger, as is usually associated with food. But, in contrast to the color palette common in fast food, ours has a pastel aesthetic that gives a warmer feeling. Additionally to the colors shown, we will also be using white and black.
+
+![WhatsApp Image 2024-09-02 at 9 23 57 AM](https://github.com/user-attachments/assets/027aedf8-667d-47a2-9211-df1cd43f1e86)
+
 # Fonts
 The font used throughout the app is Poppins, chosen for its modern, clean, and geometric aesthetic, which aligns with the app's overall visual identity. Its versatility allows it to be used for both display and body text, creating a cohesive look across all components. Various font weights, from light to bold, are employed to establish a clear hierarchy, ensuring both readability and effective communication. Poppins also ensures a high level of legibility across different devices and screen sizes, with attention to proper contrast for accessibility.
 ![image](https://github.com/user-attachments/assets/a633a9b0-e048-424b-8f28-3b12e70d4352)

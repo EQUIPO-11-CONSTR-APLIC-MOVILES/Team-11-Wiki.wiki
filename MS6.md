@@ -72,7 +72,7 @@ In the following section we proceed to explain and show the navigational pattern
 
 ![{C92406F0-6B16-4074-80D7-F3607331ABE5}](https://github.com/user-attachments/assets/9610f7eb-1fce-428a-833d-0536016574aa)
 
-In this screen we can login into the app, in the case that the user doesn't have an account, he can navigate to the sign up screen and complete the form
+In this screen we can login into the app, in the case that the user doesn't have an account, he can navigate to the sign up screen and complete the form.
 
 ### Login or sign up to the preferences page
 
@@ -80,20 +80,26 @@ In this screen we can login into the app, in the case that the user doesn't have
 
 After the user login or register, he goes to the preferences screen in case that he is new in th app to select his preferences and in the other case the user navigate directly to the main screen.
 
-### AAA
+### Preferences to main screen
 
 ![{3447E47A-DD69-4D5D-9CC7-18C6B87B7C6E}](https://github.com/user-attachments/assets/78681668-1ec2-4647-82e4-72c547d7217d)
 
-### AAA
+After the user selects his preferences he navigate to the main screen of the app.
+
+### All filter buttons to filter screen
 
 ![{13463A34-F5CA-4C57-9234-B0895EA0E879}](https://github.com/user-attachments/assets/89a86897-f62d-4409-9ea7-b04e696228e4)
 ![{07D9EA74-F496-4919-A64E-4FD1BD1C7658}](https://github.com/user-attachments/assets/b1b3933f-b87c-4f64-9906-b91dff43ea63)
 ![{4AFAF064-CF41-4DCB-B8D4-09A9732DF3E6}](https://github.com/user-attachments/assets/431fba06-a89c-4512-a6c5-5cd434fbedb0)
 
-### AAAA
+All the screens that have filter buttons navigate to the filter screen which haves all the options to apply filters.
+
+### Search button in the navbar to the search screen
 
 ![{B584C596-5415-4C20-BCD0-A8E352A0C94B}](https://github.com/user-attachments/assets/0fc57d80-e74b-472f-9701-db4f8090ddc2)
 ![{E9E00F2D-7AF8-4137-A614-8D1E0371A3DF}](https://github.com/user-attachments/assets/8edd9ef7-665a-4852-b8b6-6de978c6343a)
+
+Whe the user select the search button in the navbar, he navigate to the search screen. In this screen the user can search the restaurants.
 
 ### Restaurant image to restaurant detail
 ![Restaurant to detail navigation](https://github.com/user-attachments/assets/1aae7f65-89c8-442e-9a18-202692daab08)

@@ -62,3 +62,23 @@ For images we decided to use the real images of the restaurants and dishes we wi
 [Figma Prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=0-1&t=qcg4Gul6VZVMvIjG-1)
 
 # Navigational Patterns
+In the following section we proceed to explain and show the navigational patterns of our app prototype. Obviously, the prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. 
+
+### Restaurant image to restaurant detail
+![Restaurant to detail navigation](https://github.com/user-attachments/assets/1aae7f65-89c8-442e-9a18-202692daab08)
+
+### Profile icon to profile screen
+![Profile navigation](https://github.com/user-attachments/assets/8e99c42f-e456-4bab-81e3-eeaa5bbc73d6)
+
+### Filter screen to map through the map icon
+![Filter screen to map navigation](https://github.com/user-attachments/assets/1c92fc83-feb0-4ed0-935b-7a78ace5e2b7)
+
+### Check out button to detal screen
+![checkou to detail screen navigationb](https://github.com/user-attachments/assets/848befa5-7aba-4cdd-b42c-6a6bbf6e15e1)
+
+### Detail item in the menu to the details of the item
+![detail item menu to menuTitem navigation](https://github.com/user-attachments/assets/fc39c96b-54b3-4b6f-aa61-a78621021678)
+
+### Rate and review to the section to do it
+![rate and review to write review navigation](https://github.com/user-attachments/assets/62efff35-290c-4af8-9554-47b4cfc4496e)
+

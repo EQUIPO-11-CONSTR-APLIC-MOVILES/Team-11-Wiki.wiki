@@ -6,14 +6,19 @@
 ## Daniel Escalante Perez's Contributions
 ### MS5
 * Including material design components
-* Development of main screen, liked screen, account screen and filter screen
-* Navigation across screens
-* Integration of styles and order
+* Prototype of main screen, liked screen, account screen and filter screen
+* Prototype navigation across screens
+* Prototype integration of styles and order
 * Detail caring
 
 
 ## Santiago Chamie Rey's Contributions
+### MS5
+* Prototype design of restaurant detail and schedule screen
+* Prototype navigation across screens
 
+### MS6
+* Description of color palette
 
 ## Diego Ortiz's Contributions
 

@@ -101,21 +101,21 @@ All the screens that have filter buttons navigate to the filter screen which hav
 
 When the user select the search button in the navbar, he navigate to the search screen. In this screen the user can search the restaurants.
 
-### Restaurant image to restaurant detail
+### From restaurant image to restaurant details
 ![Restaurant to detail navigation](https://github.com/user-attachments/assets/1aae7f65-89c8-442e-9a18-202692daab08)
 
-### Profile icon to profile screen
+### From profile icon to profile screen
 ![Profile navigation](https://github.com/user-attachments/assets/8e99c42f-e456-4bab-81e3-eeaa5bbc73d6)
 
-### Filter screen to map through the map icon
+### From filter preferences screen to the map screen
 ![Filter screen to map navigation](https://github.com/user-attachments/assets/1c92fc83-feb0-4ed0-935b-7a78ace5e2b7)
 
-### Check out button to detal screen
+### From check-out button to details screen
 ![checkou to detail screen navigationb](https://github.com/user-attachments/assets/848befa5-7aba-4cdd-b42c-6a6bbf6e15e1)
 
-### Detail item in the menu to the details of the item
+### From an item in the menu to the details of the item
 ![detail item menu to menuTitem navigation](https://github.com/user-attachments/assets/fc39c96b-54b3-4b6f-aa61-a78621021678)
 
-### Rate and review to the section to do it
+### From the rate and review screen to the section to do so
 ![rate and review to write review navigation](https://github.com/user-attachments/assets/62efff35-290c-4af8-9554-47b4cfc4496e)
 

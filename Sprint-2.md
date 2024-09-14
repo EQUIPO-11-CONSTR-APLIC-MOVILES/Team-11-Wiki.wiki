@@ -11,6 +11,8 @@
 * Prototype integration of styles and order
 * Detail caring
 
+### MS6
+* Description of the logo, images and icons and their rationale.
 
 ## Santiago Chamie Rey's Contributions
 ### MS5

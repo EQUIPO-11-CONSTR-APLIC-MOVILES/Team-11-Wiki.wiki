@@ -66,7 +66,7 @@ For images we decided to use the real images of the restaurants and dishes we wi
 [Figma Prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=0-1&t=qcg4Gul6VZVMvIjG-1)
 
 # Navigational Patterns
-In the following section we proceed to explain and show the navigational patterns of our app prototype. Obviously, the prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. 
+In the following section we proceed to explain and show the navigational patterns of our app prototype. The prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. 
 
 ### Login and Sign-Up Navigation
 
@@ -110,7 +110,7 @@ When the user selects the search button in the navbar, they are directed to the 
 ![Filter screen to map navigation](https://github.com/user-attachments/assets/1c92fc83-feb0-4ed0-935b-7a78ace5e2b7)
 
 ### From check-out button to details screen
-![checkou to detail screen navigationb](https://github.com/user-attachments/assets/848befa5-7aba-4cdd-b42c-6a6bbf6e15e1)
+![image](https://github.com/user-attachments/assets/eeb56e97-bd79-4458-bc00-9d15768c8714)
 
 ### From an item in the menu to the details of the item
 ![detail item menu to menuTitem navigation](https://github.com/user-attachments/assets/fc39c96b-54b3-4b6f-aa61-a78621021678)

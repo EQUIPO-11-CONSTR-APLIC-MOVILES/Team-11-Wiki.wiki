@@ -88,9 +88,7 @@ After selecting their preferences, the user is directed to the app's main screen
 
 ### All Filter Buttons to Filter Screen
 
-![{13463A34-F5CA-4C57-9234-B0895EA0E879}](https://github.com/user-attachments/assets/89a86897-f62d-4409-9ea7-b04e696228e4)
-![{07D9EA74-F496-4919-A64E-4FD1BD1C7658}](https://github.com/user-attachments/assets/b1b3933f-b87c-4f64-9906-b91dff43ea63)
-![{4AFAF064-CF41-4DCB-B8D4-09A9732DF3E6}](https://github.com/user-attachments/assets/431fba06-a89c-4512-a6c5-5cd434fbedb0)
+![{09684777-024E-4243-BF24-96451475A8AB}](https://github.com/user-attachments/assets/3b19208e-60cc-4fb1-85a8-fd0e8b1415b4)
 
 All screens with filter buttons navigate to the filter screen, where users can apply various filtering options.
 

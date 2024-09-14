@@ -96,8 +96,7 @@ All screens with filter buttons navigate to the filter screen, where users can a
 
 ### Search Button in the Navbar to the Search Screen
 
-![{B584C596-5415-4C20-BCD0-A8E352A0C94B}](https://github.com/user-attachments/assets/0fc57d80-e74b-472f-9701-db4f8090ddc2)
-![{E9E00F2D-7AF8-4137-A614-8D1E0371A3DF}](https://github.com/user-attachments/assets/8edd9ef7-665a-4852-b8b6-6de978c6343a)
+![{D08637CE-7155-4EED-9179-713B51089F25}](https://github.com/user-attachments/assets/42272105-3e6d-435a-b4c7-2463597c197b)
 
 When the user selects the search button in the navbar, they are directed to the search screen, where they can search for restaurants.
 

@@ -13,6 +13,7 @@
 
 ### MS6
 * Description of the logo, images and icons and their rationale.
+* Inclusion of the search screen in the prototype to comply with the class' requirements. 
 
 ## Santiago Chamie Rey's Contributions
 ### MS5

@@ -15,6 +15,9 @@
 * Description of the logo, images and icons and their rationale.
 * Inclusion of the search screen in the prototype to comply with the class' requirements. 
 
+### MS7
+* Enhancement of the value proposal.
+
 ## Santiago Chamie Rey's Contributions
 ### MS5
 * Prototype design of restaurant detail and schedule screen

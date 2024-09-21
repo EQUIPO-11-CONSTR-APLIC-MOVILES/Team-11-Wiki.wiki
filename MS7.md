@@ -9,9 +9,85 @@ In addition to the previously mentioned aspects, the solution will have context 
 
 # UI/UX
 ## Colour palette
+We chose the following color palette as it evokes a feeling of hunger, as is usually associated with food. But, in contrast to the color palette common in fast food, ours has a pastel aesthetic that gives a warmer feeling. Additionally to the colors shown, we will also be using white and black.
+
+![WhatsApp Image 2024-09-02 at 9 23 57 AM](https://github.com/user-attachments/assets/027aedf8-667d-47a2-9211-df1cd43f1e86)
+
 ## Fonts
+The font used throughout the app is Poppins, chosen for its modern, clean, and geometric aesthetic, which aligns with the app's overall visual identity. Its versatility allows it to be used for both display and body text, creating a cohesive look across all components. Various font weights, from light to bold, are employed to establish a clear hierarchy, ensuring both readability and effective communication. Poppins also ensures a high level of legibility across different devices and screen sizes, with attention to proper contrast for accessibility.
+
+![image](https://github.com/user-attachments/assets/a633a9b0-e048-424b-8f28-3b12e70d4352)
+
 ## Icons
+![imagen](https://github.com/user-attachments/assets/a9314c87-7a3e-43f0-a3b7-0db45509921b)
+
+The previous image shows the logo of the application. This logo was conceived taking into account the primary color of the app and it's main functionalities, that's why the logo has a pin as shape (referring to the map capabilities) and inside, a fork and a spoon (To indicate the involvement of food/restaurants) joined by a U (for "University" indicating the target spaces and audiences). This is a simple logo that combines the lettermark (using letters) and pictoral (using icons: Pin, fork and spoon) types.
+
+For the icons (which are below the logo), due to our decision to follow the Material Design system for our UI model, we also decided to use the system's icons, which as you can see are very consistent with the android system and other apps, also they look pretty simple. Given that we maintained icon consistency across the app, we will be able to define a brand and generate familiarity and confort with users.
+
+
 ## Images and Illustrations
+![imagen](https://github.com/user-attachments/assets/311f00b8-b063-4a55-aa80-b94453a08077)
+
+For images we decided to use the real images of the restaurants and dishes we will be showcasing to provide a visual aid to users for finding a restaurant and selecting the dish that is the most appealing to them. Additionally, we decided to give random pictures to users like in sites as github but using 3D avatars from the Material Desing system to maintain consistency and give the brand more personality.
+
+
 ## UI Prototype
+[Figma Prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=0-1&t=qcg4Gul6VZVMvIjG-1)
+
 ## Navigational Patterns
+In the following section we proceed to explain and show the navigational patterns of our app prototype. The prototype performs more navigational patterns than the displayed here, nevertheless, we will cover only the most relevant. 
+
+### Login and Sign-Up Navigation
+
+![{C92406F0-6B16-4074-80D7-F3607331ABE5}](https://github.com/user-attachments/assets/9610f7eb-1fce-428a-833d-0536016574aa)
+
+On this screen, users can log into the app. If they don't have an account, they can navigate to the sign-up screen to complete the registration form.
+
+### Login or Sign-Up to Preferences Page
+
+![{CAD565B8-0E20-4EC5-B439-F49923B16FAB}](https://github.com/user-attachments/assets/8097c250-6236-4a81-b95b-df44a2fbc560)
+
+After logging in or registering, new users are directed to the preferences screen to select their preferences. Returning users are taken directly to the main screen.
+
+### Preferences to Main Screen
+
+![{3447E47A-DD69-4D5D-9CC7-18C6B87B7C6E}](https://github.com/user-attachments/assets/78681668-1ec2-4647-82e4-72c547d7217d)
+
+After selecting their preferences, the user is directed to the app's main screen.
+
+### All Filter Buttons to Filter Screen
+
+![{09684777-024E-4243-BF24-96451475A8AB}](https://github.com/user-attachments/assets/3b19208e-60cc-4fb1-85a8-fd0e8b1415b4)
+![{E9565907-8617-4EAE-8E32-B94503EFC5CC}](https://github.com/user-attachments/assets/5155be96-bdb0-4ce9-8156-dfcbff583ea3)
+
+
+All screens with filter buttons navigate to the filter screen, where users can apply various filtering options.
+
+### Search Button in the Navbar to the Search Screen
+
+![{D08637CE-7155-4EED-9179-713B51089F25}](https://github.com/user-attachments/assets/42272105-3e6d-435a-b4c7-2463597c197b)
+
+When the user selects the search button in the navbar, they are directed to the search screen, where they can search for restaurants.
+
+### From restaurant image to restaurant details
+![Restaurant to detail navigation](https://github.com/user-attachments/assets/1aae7f65-89c8-442e-9a18-202692daab08)
+
+### From profile icon to profile screen
+![Profile navigation](https://github.com/user-attachments/assets/8e99c42f-e456-4bab-81e3-eeaa5bbc73d6)
+
+### From filter preferences screen to the map screen
+![Filter screen to map navigation](https://github.com/user-attachments/assets/1c92fc83-feb0-4ed0-935b-7a78ace5e2b7)
+
+### From check-out button to details screen
+![image](https://github.com/user-attachments/assets/eeb56e97-bd79-4458-bc00-9d15768c8714)
+
+### From an item in the menu to the details of the item
+![detail item menu to menuTitem navigation](https://github.com/user-attachments/assets/fc39c96b-54b3-4b6f-aa61-a78621021678)
+
+### From the rate and review screen to the section to do so
+![rate and review to write review navigation](https://github.com/user-attachments/assets/62efff35-290c-4af8-9554-47b4cfc4496e)
+
 ## Final Prototype
+
+TODO

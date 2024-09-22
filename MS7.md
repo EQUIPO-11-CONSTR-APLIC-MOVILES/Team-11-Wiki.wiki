@@ -88,6 +88,4 @@ When the user selects the search button in the navbar, they are directed to the 
 ### From the rate and review screen to the section to do so
 ![rate and review to write review navigation](https://github.com/user-attachments/assets/62efff35-290c-4af8-9554-47b4cfc4496e)
 
-## Final Prototype
-
-TODO
+## [Final Prototype](https://www.figma.com/proto/0KvJt4u3OrjhmesAN2bHPe/Mobile-app-UI-Template-(Community)?node-id=1-9&node-type=canvas&t=BP9jjD9JBzzwD84U-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=252%3A216)

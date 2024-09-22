@@ -26,6 +26,11 @@
 ### MS6
 * Description of color palette
 
+### MS7
+* Rewritting the value proposal enhancement
+
+### Sprint 2
+
 ## Diego Ortiz's Contributions
 
 

@@ -48,3 +48,13 @@
 
 
 </details>
+
+# Implemented business questions (BQs)
+
+# Analytics Pipeline Diagram (AP)
+
+# Architectural Design (AD)
+
+# Implemented features (IF)
+
+# Ethics Video

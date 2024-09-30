@@ -126,6 +126,12 @@ In general, this architecture was used to separate concerns and facilitate devel
 
 ## Patterns
 ### Kotlin
+#### Facade
+
+![image](https://github.com/user-attachments/assets/60aa9748-6319-4767-a316-4f06b39d3d16)
+
+In the app we used the facade pattern to provide a class with a method that hided a operation that involved the combination of 2 repositories (each with multiple operations) to make a specific operation with specific repository methods. It can be said it is a facade because it avoided having 2 use the repositories independently, having to make 2 separated use cases to use in the view model, and consequently, having to make manage these 2 use cases and the related operation in the view model. These previously mentioned process would have involved business logic in the view model which would have violated the proposed architecture. Also, it would have made the view model more coupled with the repositories. Now, with the facade pattern, only the necessary operation is shown. In this case, the GetUserObject would be the facade and the repositories the complex data subsystem classes.
+
 ### Flutter
 
 # Implemented features (IF)

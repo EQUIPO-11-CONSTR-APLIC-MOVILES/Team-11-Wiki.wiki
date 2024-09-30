@@ -94,6 +94,32 @@ Finally, for the presentation layer the information was presented in a PowerBI d
 
 # Architectural Design (AD)
 
+## Class Diagram
+### Domain Model
+![imagen](https://github.com/user-attachments/assets/cd0ad806-e7d6-46a0-8379-eedd307751f4)
+### Firebase Collections
+
+
+## Components Diagram
+
+### Kotlin
+
+In the previous diagram we can see the different components developed in the Kotlin app, here they are portrayed at a low level showing the interactions among the 5 principal developed elements (views, view models, use cases, repositories and data sources). Each of these components (except for views), exposed methods to be used by the upper layers. Repositories accesed data sources through APIs and provided the main functionalities for data access for use cases, which handled and encapsulated business logic and actions repeted by multiple view models. View models are in charge of managing view logic and maintain the UI's state (information managed by the visual elements of the app), also, they call the use cases business logic and with it perform changes on the model, which result on state updates. Finally, views bind themselves to view models through references to them and in an observer pattern-like way receive notifications of changes to update the views. Also, views use the view models methods to communicate user events to make changes on the application data (state and model).
+
+As it might be already obvious, the architectural pattern used is MVVM (Model, View, View Model) and we used the Google's "Modern App Architecture". Both the pattern and the architecture allowed to make the app scalable, which we noticed during development because, while including new features, previous elements were not affected and the app grew quickly. With both, we were also able to define (at different scopes) boundaries and specific concerns for each part of the app. 
+
+The modern app architecture proposes 3 layers UI layer, Domain layer and Model layer, compatible with MVVM. The UI layer are in charge of displaying data to the user and responding to changes in the context (user, network and others). This layer contains 2 of the MVVM components, view which represent the visual elements of the app and the user interface and the view model which act as the state holder which holds state, modifies it, shares it with the view and manages view logic. The next 2 layers would be equivalent of the MVVM model layer. The modern app architecture shows
+
+### Flutter
+
+## Deployment Diagram
+
+## Patterns
+
+### Kotlin
+
+### Flutter
+
 # Implemented features (IF)
 
 # Ethics Video

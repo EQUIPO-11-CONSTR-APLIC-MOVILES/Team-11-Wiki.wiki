@@ -75,6 +75,21 @@ As mentioned before, this kind of data could be object of selling to third parti
 >This is a type 2 questions because it concerns the direct user experience of using the different features of the app. By identifying the most popular features we could highlight them, improving the user experience, making it easier to browse the app. It is also a type 3 question because it regards the features with the purpose of understanding which features should be removed or updated to better increase the user's experience. These hybrid question tries to analize the effectivity of each implemented feature in terms of amount of usage and user satisfaction with it. 
 
 # Analytics Pipeline Diagram (AP)
+## Diagram
+## Description
+### Type 3: What are the screens where the users in average spend the least time weekly?
+For this question, the first layer was the app and the user's interactions with it. Here, raw data was present as the actions taken by the user of entering or leaving a screen. For ingesting this data and take it to processing, we detected lifecycle events in each screen where we acted upon on "Resume" and "Pause" events to react when a user entered or left the screen. With this events, we were able to find the time when the screen was opened and when it was closed and be able to find the time between. For the integration step, we made objects that had the fields determined to be stored in the firestore database to transport the data among the app's layers. Then, the object was passed to the firestore API which turned it into their JSON like format. The previous action also transfered the object to firestore (screen_time_events collection) which is our document-NoSQL storage layer. For the data computation layer we used a python analytics backend using FASTAPI and SQLAlchemy, and did the following steps.
+1. Gathering the "screen_time_events" collection for average calculations.
+2. Convert all the entries into python dictionaries.
+3. Make a pandas dataframe out of the dictionaries.
+4. Get the week and year of the event out of the date field and joining them in the following format "YYYY-W".
+5. Removing all columns except "screen", "user_id", "week" and "time_seconds".
+6. Group by "screen", "user_id" and "week" and add all the "time_seconds" values.
+7. Group by "screen" and "user_id" and find the mean of all the "time_seconds".
+8. Group by "screen" and find the mean of all the "time_seconds".
+9. Save the screen-time_seconds pairs in a local relational database for faster access in future queries.
+10. Expose data in an endpoint of the analytics backend.
+Finally, for the presentation layer the information was presented in a PowerBI dashboard with a bar graph portraying screens vs average weekly user time.
 
 # Architectural Design (AD)
 

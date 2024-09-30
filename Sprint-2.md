@@ -103,6 +103,7 @@ Here we can see the domain model with the principal concepts that were needed fo
 
 ### Firebase Collections
 
+![image](https://github.com/user-attachments/assets/a2fba862-4266-4499-be76-0b5a7c305cf6)
 
 In this schema we used the same concepts from the domain model but used the NoSQL ability of having special data types such as lists and maps to portray the information that consisted of multiple or complex relations. This can be seen in the schedules, which is now a map with an entry for every day, consisting of a map with the starting hour and the closing hour. Additionally, in restaurants, their categories are now portrayed as an array of strings, this can also be seen in the user's liked categories. Finally, in users, their liked restaurants are a list of restaurant ids. 
 

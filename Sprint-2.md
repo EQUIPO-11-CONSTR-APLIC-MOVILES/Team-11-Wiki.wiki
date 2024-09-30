@@ -97,6 +97,9 @@ Finally, for the presentation layer the information was presented in a PowerBI d
 ## Class Diagram
 ### Domain Model
 ![imagen](https://github.com/user-attachments/assets/cd0ad806-e7d6-46a0-8379-eedd307751f4)
+
+
+
 ### Firebase Collections
 
 
@@ -118,9 +121,7 @@ In general, this architecture was used to separate concerns and facilitate devel
 ## Deployment Diagram
 
 ## Patterns
-
 ### Kotlin
-
 ### Flutter
 
 # Implemented features (IF)

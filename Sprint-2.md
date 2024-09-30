@@ -78,7 +78,7 @@ As mentioned before, this kind of data could be object of selling to third parti
 ## Diagram
 ## Description
 ### Type 3: What are the screens where the users in average spend the least time weekly?
-For this question, the first layer was the app and the user's interactions with it. Here, raw data was present as the actions taken by the user of entering or leaving a screen. For ingesting this data and take it to processing, we detected lifecycle events in each screen where we acted upon on "Resume" and "Pause" events to react when a user entered or left the screen. With these events, we were able to find the time when the screen was opened and when it was closed and be able to find the time between. For the integration step, we made objects that had the fields determined to be stored in the firestore database to transport the data among the app's layers. Then, the object was passed to the firestore API which turned it into their JSON like format. The previous action also transfered the object to firestore (screen_time_events collection) which is our document-NoSQL storage layer. For the data computation layer we used a python analytics backend using FASTAPI and SQLAlchemy, and did the following steps.
+For this question, the first layer was the app and the user's interactions with it. Here, raw data was present as the actions taken by the user of entering or leaving a screen. For ingesting this data and take it to processing, we detected lifecycle events in each screen where we acted upon on "Resume" and "Pause" events to react when a user entered or left the screen. With these events, we were able to find the time when the screen was opened and when it was closed and be able to find the time between. For the integration step, we made objects that had the fields determined to be stored in the firestore database (date, screen, time in seconds, user id) to transport the data among the app's layers. Then, the object was passed to the firestore API which turned it into their JSON like format. The previous action also transfered the object to firestore (screen_time_events collection) which is our document-NoSQL storage layer. For the data computation layer we used a python analytics backend using FASTAPI and SQLAlchemy, and did the following steps.
 1. Gathering the "screen_time_events" collection for average calculations.
 2. Convert all the entries into python dictionaries.
 3. Make a pandas dataframe out of the dictionaries.
@@ -99,9 +99,12 @@ Finally, for the presentation layer the information was presented in a PowerBI d
 ![imagen](https://github.com/user-attachments/assets/cd0ad806-e7d6-46a0-8379-eedd307751f4)
 
 
+Here we can see the domain model with the principal concepts that were needed for the sprint. Here we got the main concept being a restaurant with it's name, a name to identify easily a location, an opening date, latitude, longitude, average rating and an image url. A restaurant has a schedule which consists of 7 days with a opening and closing hour. A restaurant has a set of categories which it belongs to and a user can like a set of categories. A user has an email, name and a profile picture url. A user has a set of liked restaurants. With this understanding of the context and the elements of it. The non relational document schema was made.
 
 ### Firebase Collections
 
+
+In this schema we used the same concepts from the domain model but used the NoSQL ability of having special data types such as lists and maps to portray the information that consisted of multiple or complex relations. This can be seen in the schedules, which is now a map with an entry for every day, consisting of a map with the starting hour and the closing hour. Additionally, in restaurants, their categories are now portrayed as an array of strings, this can also be seen in the user's liked categories. Finally, in users, their liked restaurants are a list of restaurant ids. 
 
 ## Components Diagram
 

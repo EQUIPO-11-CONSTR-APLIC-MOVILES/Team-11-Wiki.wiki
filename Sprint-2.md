@@ -121,7 +121,7 @@ The modern app architecture proposes 3 layers UI layer, Domain layer and Model l
 
 In general, this architecture was used to separate concerns and facilitate development, debugging, modularity and modifiability which benefitted the work pace throughout the sprint. Additionally, this architecture benefits the unidirectional data flow pattern which can be seen in the shown diagrams, where data flows from data sources to the UI and events go in the opposite direction. Unidirectional data flow maintains data consistency and facilitates debugging. The architecture also helped with maintaining single sources of truth which defined owners of data, and these exposed inmutable data and methods to modify it which protected data and centralized the access. This was done principally with view models and data sources along with repositories where VMs were the owners of the state and data sources the owners of data.
 
-
+[More Information and Source (Android Developers)](https://developer.android.com/topic/architecture)
 
 ### Flutter
 
@@ -134,6 +134,8 @@ In general, this architecture was used to separate concerns and facilitate devel
 ![image](https://github.com/user-attachments/assets/60aa9748-6319-4767-a316-4f06b39d3d16)
 
 In the app we used the facade pattern to provide a class with a method that hided a operation that involved the combination of 2 repositories (each with multiple operations) to make a specific operation with specific repository methods. It is a facade because it avoided having 2 use the repositories independently, having to make 2 separated use cases to use in the view model, and consequently, having to manage these 2 use cases objects and the related operation in the view model. These previously mentioned process would have involved business logic in the view model which would have violated the proposed architecture. Also, it would have made the view model more coupled with the use cases and repositories. Now, with the facade pattern, only the necessary operation is shown. In this case, the GetUserObject use case would be the facade and the repositories the complex data subsystem classes. This favors the separation of concerns, modularity, debugging and maintainability.
+
+[Source (Refactoring Guru)](https://refactoring.guru/design-patterns/facade)
 
 ### Flutter
 

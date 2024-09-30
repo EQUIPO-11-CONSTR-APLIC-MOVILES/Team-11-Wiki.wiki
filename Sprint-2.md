@@ -89,6 +89,7 @@ For this question, the first layer was the app and the user's interactions with 
 8. Group by "screen" and find the mean of all the "time_seconds".
 9. Save the screen-time_seconds pairs in a local relational database for faster access in future queries.
 10. Expose data in an endpoint of the analytics backend.
+
 Finally, for the presentation layer the information was presented in a PowerBI dashboard with a bar graph portraying screens vs average weekly user time.
 
 # Architectural Design (AD)

@@ -1,7 +1,7 @@
 <details close>
 <summary>
 
-# Contributions</summary>
+# Contributions (Click to open)</summary>
 
 ## Daniel Escalante Perez's Contributions
 ### MS5
@@ -17,6 +17,173 @@
 
 ### MS7
 * Enhancement of the value proposal.
+
+
+<details close>
+<summary> 
+
+### Sprint 2 (Click to open)
+</summary>
+
+* Project creation
+* Dependencies in the project
+* Configuration of DaggerHilt, including the creation of AppModule object and RestaUApplication class
+* Inclusion of font files and the fontfamily making on Type.kt
+* Color Palette inclusion
+* Shapes inclusions
+* Disabling Dynamic Coloring
+* Project structure (Data, Domain, Presentation, Utils)
+* Presentation submodules (common, navgraph)
+* Domain submodules (model, repository, usecases)
+* Data submodules (local, remote, repository)
+* Removed the original SplashScreen modifying themes and android manifest.
+* Fixed the use of colors in nav bar.
+* Added all the routes to the nav graph.
+* Added System Ui controller dependency for coloring the system bars in the navigator screen.
+* Designed SplashScreen according to figma
+* Removed SplashScreen route
+* Created files for Search, Random, Home, Liked and Map Screens.
+* Implemented the splash screen modifying NavigatorScreen.kt and NavigatorViewModel.kt to change the splash screen after a given time. 
+* Added the RestaU logo to the project.
+* Implemented the NavigatorEvent to communicate the NavigatorScreen with it's ViewModel.
+* Moved navigator screen, components and view model to it's own package
+* Creation of the navgraph, navbar, navigator screen, inclusion of nav bar icons, basic route definition. Modification of main activity with the navigator screen
+* Creation of RecentsRepository.kt with the implementation of preferences data store with a set of strings. 
+* Creation and implementation of the RestaurantsRepository which has one function for getting firestore's whole list of restaurants. 
+* Creation and implementation of the RecentsRepository with methods for retrieving and saving preferences, in this case, recent restaurants searched. 
+* Creation and implementation of the following: GetRestaurants.kt use case, SaveRecents.kt, GetRecents.kt
+* RestaurantUseCases and adding it to dependency injection. 
+* RecentsUseCases and adding it to dependency injection. 
+* Dependency injection of Recents and Restaurant repositories. 
+* Creation of the domain model for restaurant
+* Fixing the schedule attribute of a restaurant from Map<String, List<Double>> to Map<String, Map<String, Double>> to allow simpler queries to firebase.
+* Creation of the GetOpenRestaurants function in the restaurants repository and including it within it's interface. 
+* Making of the GetOpenRestaurants.kt use case and it's inclusion within the DI app module, RestaurantUseCases.kt.
+* Fixing a padding issue within the navigator screen.
+* Inclusion of multiple icons such as kid_star, map_filled, filled_lie. 
+* Creation of the HomeViewModel.kt
+* Implementation of the RestaurantCard.kt file.
+* Creation of the TopBarAction class decorated for managing top bar variations.
+* Development of the App's top bar.
+* Implementation of the HomeScreen.kt but with static values.
+* Creation of the DateTimeUseCases.kt which include GetCurrentDay and GetCurrentTime which are utilities to get the current day of the week and the time in HHmm format.
+* Inclusion of the new use cases in the DI App Module.
+* Creation of HomeEvent.kt to manage communication among the UI and the ViewModel.
+* Creation of the HomeState with the values displayed in the HomeScreen.
+* Implementation of state in the viewModel, the onEvent function to receive events from the UI and the getRestaurants methods to retrieve restaurants based on the filter.
+* Progress on the HomeScreen including the state and viewModel.
+* Fixing the lack of an image field in the model.
+* Including GetIsNewRestaurantArray in the DI App module.
+* Reducing the top bar height in DynamicTopBar.
+* Creation of the GetIsNewRestaurantArray to retrieve a list of boolean values indicating if a restaurant was opened within the past 30 days.
+* Changing the restaurant list lateral margins in HomeScreen.kt.
+* Inclusion of separation among cards of restaurants in HomeScreen.kt.
+* Inclusion of database data in the lazyColumn of HomeScreen.kt.
+* Including a circular progress indicator for the restaurant list in HomeScreen.kt.
+* Including the isNew attribute in HomeState.kt.
+* Emptying the restaurant list on filter pressing and using setting isNew state with the GetIsNewRestaurantArray useCase.
+* Simplifying navigation when pressing bottom bar items in NavigatorScreen.kt.
+* Inclusion of changing the selected bottom bar item when pressing the back button.
+* Elipsis on titles of RestaurantCard.kt
+* Ordering retrieved data by averageRating on RestaurantsRepositoryImpl.
+* Inclusion of the GetIsNewRestaurantArray useCase in the RestaurantUseCases.kt.
+* Making of the itemsMap to compare the screen route to an index in Route.kt.
+* Removal of DateTimeUseCases.kt, GetCurrentDay.kt and GetCurrentTime.kt and inclusion of their functionality to the GetOpenRestaurants.kt use case.
+* Removal of test logs.
+* Inclusion of the app icon image. 
+* Inclusion of the nothingOpen attribute in the HomeState.kt.
+* Refactoring getRestaurants function on the HomeViewModel.kt.
+* Inclusion of the nothingOpen functionality to show a message when no restaurants are open in HomeViewModel.kt
+* Simplification of the onEvent function in HomeViewModel.kt.
+* Refactoring and ordering the Circular progress indicator in a composable called LoadingCircle in HomeScreen.kt
+* Implementation of the NoRestaurantOpen composable function to show the message and icon for when no restaurants are open and implementing it's functionality using the nothingOpen attribute in HomeScreen.kt.
+* Clock icon added with clock.xml.
+* Inclusion of the google play location services library and the accompanist permissions in the build.gradle.kts file.
+* Inclusion of the location permissions in the android manifest.
+* Implementation of the LocationRepositoryImpl.kt
+* Creation of the LocationRepository interface.
+* Creation of the GetLoacation use case.
+* Inclusion of the LocationRepository and the GetLocation use case in the DI app module.
+* Creation of the PermissionGranted and Revoked in the MapEvent.kt file.
+* Implementation of permissions, map, camera location, restaurants pins and cards, radius circle with static size.
+* Creation and implementation of the MapState
+* Creation and implementation of the mapViewModel for getting restaurants, permissions and managing the circle's position.
+* Adding the radius circle color in the Color.kt file.
+* Implementation of the has location permission extension.
+* Creation of the StarRating.kt to show the rating as stars.
+* Inclusion of icons such as star.xml, no_permissions.xml,half_star.xml and empty_star.xml.
+* Creation of the SliderCard.kt which includes the radius picking slicer. 
+* Creation of the NoPermissionsSign.kt to indicate the denial of the location permission.
+* Implementation of the map, variable radius, restaurant pins and restaurant pin cards. This is reflected in MapViewModel.kt, MapState.kt, MapScreen.kt, CardMarker.kt and MapEvent.kt. 
+* Reduction of location query time in LocationRepositoryImpl.kt.
+* Creation of the LoadingCircle.kt component to indicate loading state.
+* Creation and implementation of image download functions in the ImageRepositoryImpl.kt, ImageRepository.kt, ImageDownloadUseCases.kt, DownloadSingleImage.kt and DownloadImages.kt.
+* Removal of repeated LoadingCircle function in HomeScreen.kt.
+* Implementation of GetRestaurantsInRadius.kt to get boolean list of restaurants in the current radius.
+* Implementation of related dependencies in the App Module of DI.
+* Inclusion of the accompanist permissions library to control permissions easier.
+* Inclusion of the GetRestaurantsInRadius use case in the RestaurantUseCases.kt, modification of this in App Module for DI. Fix this issue in MapViewModel.kt.
+* Creation of the LocationUseCases.kt to maintain a more consistent structure. Implementation and fixes of this in the App Module of DI and the MapViewModel.kt. 
+* Creating main.py in the analytics engine
+* Addition of the GetRestaurantsLiked in the RestaurantUseCases and the implementation in the DI app module.
+* Implementation of the GetRestaurantsLiked use case.
+* Implementation of the GetUserObject use case.
+* Creation of the SendLike event.
+* Implementation of likes in the HomeScreen and the HomeViewModel.
+* Creation of the SendLike use case.
+* Addition of the documentId attribute to the User model.
+* Creation of the UsersRepository and it's implementation.
+* Creation of the UserUseCases.
+* Inclusion specialpin.png for the highlighting of new restaurants that the user might like.
+* Implementation of the HasLikedCategoriesArray to find restaurants that the user would possibly like.
+* Implementation of the HasLikedCategoriesArray in the DI AppModule and the RestaurantUseCases.
+* Optimization of images retrieval.
+* Implementation of the highlighting of new restaurants that the user might like in the MapViewModel, HomeScreen, MapState, MapEvent.
+* Improvement of the CardMarker shape.
+* Inclusion of tag for turning off automatic screen tracking.
+* Inclusion of the analytics object in the AppModule for DI.
+* Inclusion of the Firebase Analytics dependency.
+* Creation of the ScreenOpened and ScreenClosed HomeEvent.
+* Calling of the new events in the HomeScreen for screen time tracking.
+* Inclusion of the timer methods in the HomeViewModel.
+* Creation of the AnalyticsUseCases file.
+* Creation of the ScreenTimeEventsRepository and the ScreenTimeEventsRepositoryImpl.
+* Creation of the SendScreenTimeEvent use case.
+* Improvement of the SearchScreen top bar and inclusion of the dynamic user photo.
+* Inclusion of new repository and use cases in the AppModule for DI.
+* Inclusion of lifecycle dependencies in the build.gradle.kts and libs.versions.toml.
+* Implementation of the screen time measuring in the SearchScreen, SearchViewModel and SearchEvent.
+* Implementation of screen time measuring in the MapScreen, MapViewModel and MapEvent.
+* Simplification of the time measuring in the HomeScreen and HomeViewModel.
+* Creation of the LikedEvent with the ScreenOpened and ScreenClosed events.
+* Inclusion of the lifecycle effects in the liked screen for screen time measuring.
+* Creation of the LikedViewModel for retrieving the current user and implementing the methods for measuring screen time.
+* Inclusion of the "/screentimes/clean" endpoint to clean the locally saved values of average screen time usage.
+* Inclusion of the "/screentimes" endpoint to get the average user weekly time in each screen.
+* Creation of the WeekScreenTime and LastVisit tables in the local database for fast access to information within the same week.
+* Configuration of basic aspects of the analytics repository
+* Removal of the RestaurantsLazyList function from HomeScreen and put in RestaurantsLazyList.kt file under the common folder for reuse.
+* Creation of the SendLike event in LikedEvent.kt
+* Creation of the LikedState.kt
+* Implementation of the liked restaurants list in LikedScreen.kt
+* Implementation of the liked restaurants list functionalities in LikedViewModel.kt.
+* Fixing the LikedViewModel problem when pressing back.
+* Fixed repetitive stack entries bug in navigator screen.
+* Removed screen rotation possibility in AndroidManifest.xml.
+* Added the average rating in StarRating.kt and size modifications to fit it in CardMarker.kt.
+* Fixed excess padding in SearchScreen.kt.
+* Removed bus top markers in MapScreen.kt using map_style.json
+* Creation of the ScreenLaunched event on HomeEvent.kt and LikedEvent.kt.
+* Reaction to the ScreenLaunched event in the LikedViewModel.kt and HomeViewModel.kt.
+* Inclusion of LaunchedEffect to launch the ScreenLaunched event and (re)retrieve data and maintain consistency of data.
+* Inclusion of the business questions to implement in the wiki.
+* Part of the analytics diagram and rationale corresponding to the "What are the screens where the users in average spend the least time weekly?" business question.
+* Making of the domain model and it's rationale.
+* Diagram of the firebase business collections and rationale
+* Contribution to the kotlin component diagram, architecture diagram and their rationale.
+* Diagram and rationale for the facade pattern
+
+</details>
 
 ## Santiago Chamie Rey's Contributions
 ### MS5

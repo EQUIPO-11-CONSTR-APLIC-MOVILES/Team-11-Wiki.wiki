@@ -365,4 +365,23 @@ Also through dependency injection using Dagger Hilt we can use the same instance
 
 # Implemented features (IF)
 
+## a. Functionality that uses at least one sensor in the phone
+In this sprint we implemented a functionality that uses the phone's microphone to listen the users voice to fill the search field with their words when searching for restaurants in the search screen.
+
+## b. Functionality that answers type 2 questions
+In the map screen we implemented a feature that responds to the "Is there a new restaurant nearby that matches the user's 'liked' cuisine types?" business question. The map shows with a special icon the location of a restaurant that is within a radius of the user if it is new, if the user hasn't liked it yet and if any of the restaurant's categories is within the user's liked categories.
+
+## c. Functionality that is context aware
+For the context aware functionality, we made a functionality that depending on the location of the user and the established search radius, it will automatically adapt and show the restaurants near the user. This will improve the user's experience by narrowing down the restaurant search space by showing only the restaurants the user is willing to reach/transport to. This will allow the user to find a restaurant within distances he/she feels comfortable with.
+
+## d. Functionality that is considered as a smart feature
+For the smart feature we made a section in the home screen that recommends the user restaurants he/she might like and improve their experience through the highlighting of restaurants that match their registered likings in the app. He/She will see this information by just pressing the "For you" button in the home screen.
+
+## e. Functionality that allows users authentication
+For this functionality, we made a login and register screen for the users to enter or create an account for registering liked categories, give restaurants "likes" and get recommendations based on their likings.
+
+## f. Functionality that uses external services
+For functionalities that use external services, we made multiple o them. One of them uses the google maps code API and the google play map services to show the user the locations of restaurants near them, in addition to their surroundings and points of interests that will help them understand where they are and find a restaurant they desire. Also, we used a firebase database for persisting the user's, information, restaurant's information, analytics events and information needed for the functioning of the application. This service is used to track the users likes, liked categories, list the restaurants, filter them and find their location. Finally, we used firebase storage to store image files for the images that belong to restaurants and the images that are assigned to represent the users. With this storage we have a permanent non-changing access to images that will attract users to a restaurant and help them recognize food services they are looking for.  
+
+
 # Ethics Video

@@ -358,7 +358,7 @@ Also through dependency injection using Dagger Hilt we can use the same instance
 
    In the project, the use of the Singleton pattern is justified to ensure that shared resources, such as the **FirebaseFirestore** instance and other Firebase services, remain consistent and efficient throughout the entire application. This is achieved through dependency injection using Dagger Hilt, where repositories depend on instances like **FirebaseFirestore** and **FirebaseAuth**. By declaring these dependencies as `@Singleton` in the **AppModule**, we ensure that the same instance of **FirebaseFirestore** is used across multiple repositories, such as **RestaurantsRepository**, **AuthRepository**, and **UsersRepository**, ensuring data access consistency and avoiding the unnecessary creation of multiple instances. This not only improves performance but also simplifies maintenance and guarantees a centralized and efficient management of shared resources across the application.
 
-[Source (Refactoring Guru)](https://refactoring.guru/design-patterns/facade)
+[Source (Refactoring Guru)](https://refactoring.guru/design-patterns/singleton)
 
 
 ### Flutter

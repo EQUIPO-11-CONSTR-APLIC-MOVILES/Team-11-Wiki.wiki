@@ -337,7 +337,7 @@ fun provideRestaurantsRepository(db: FirebaseFirestore): RestaurantsRepository {
     return RestaurantsRepositoryImpl(db)
 }
 ```
-Also through dependency injection using Dagger Hilt we can use the same instance of the `FirebaseFirestore` in the different repositories:
+Also through dependency injection using Dagger Hilt we can use the same instance of the `RestaurantsRepository` in different classes:
 
 ```kotlin
 class GetRestaurants(

@@ -308,9 +308,7 @@ class GetUserObject(
     private val authRepository: AuthRepository 
 ) {
     suspend operator fun invoke(): User {
-        Log.d("DONITEST", "INVOKE GET USER OBJECT")
         val user = authRepository.getCurrentUser()
-        Log.d("DONITEST", user?.email ?: "")
         val userObject =  usersRepository.getUser(user?.email ?: "")
         return userObject
     }

@@ -183,7 +183,7 @@
 * Contribution to the kotlin component diagram, architecture diagram and their rationale.
 * Diagram and rationale for the facade pattern
 * Participation on the ethics video
-
+* List of implemented features
 
 </details>
 
@@ -302,7 +302,7 @@ In general, this architecture was used to separate concerns and facilitate devel
 
 ![image](https://github.com/user-attachments/assets/60aa9748-6319-4767-a316-4f06b39d3d16)
 
-```
+```kotlin
 class GetUserObject( 
     private val usersRepository: UsersRepository, 
     private val authRepository: AuthRepository 

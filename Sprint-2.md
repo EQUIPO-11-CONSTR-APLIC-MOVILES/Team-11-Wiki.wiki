@@ -269,15 +269,16 @@ During the integration step, we created objects with fields designated for stora
 
 For the data processing layer, we utilized a Python analytics backend built with FASTAPI and SQLAlchemy, following these steps:
 
-Retrieve the features_interactions collection.
-Convert all entries into Python dictionaries.
-Create a Pandas DataFrame from the dictionaries.
-Ensure the DataFrame contains only the name_feature_interaction and user_id columns.
-Group by the name_feature_interaction field.
-Count the interactions for each feature.
-Add a new column reflecting the total interaction count for each feature.
-Save the interaction counts by feature name in a local relational database for faster future queries.
-Expose the data via an endpoint in the analytics backend.
+1. Retrieve the `features_interactions` collection.
+2. Convert all entries into Python dictionaries.
+3. Create a Pandas DataFrame from the dictionaries.
+4. Ensure the DataFrame contains only the `name_feature_interaction` and `user_id` columns.
+5. Group by the `name_feature_interaction` field.
+6. Count the interactions for each feature.
+7. Add a new column reflecting the total interaction count for each feature.
+8. Save the interaction counts by feature name in a local relational database for faster future queries.
+9. Expose the data via an endpoint in the analytics backend.
+
 Finally, for the presentation layer, the information was displayed in a PowerBI dashboard with a pie chart showing the usage of each feature in the app.
 
 # Architectural Design (AD)

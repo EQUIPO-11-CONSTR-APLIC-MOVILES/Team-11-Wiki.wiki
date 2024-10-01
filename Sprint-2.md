@@ -139,10 +139,36 @@ In the app we used the facade pattern to provide a class with a method that hide
 
 #### Singleton
 
-`    @Provides
+Here we create the unique instance (singleton) of `FirebaseFirestore`
+
+    @Provides
+
     @Singleton
+
     fun provideFirestore(): FirebaseFirestore = Firebase.firestore
-`
+
+Also through dependency injection using Dagger Hilt we can use the same instance of the `FirebaseFirestore` in the different repositories:
+
+    @Provides
+    @Singleton
+    fun provideRestaurantsRepository(db: FirebaseFirestore): RestaurantsRepository {
+        return RestaurantsRepositoryImpl(db)
+    }
+   
+    @Provides
+    @Singleton
+    fun provideUsersRepository(db: FirebaseFirestore): UsersRepository =
+        UsersRepositoryImpl(db)
+   
+    @Provides
+    @Singleton
+    fun provideAuthRepository(firebaseAuth: FirebaseAuth, db: FirebaseFirestore): AuthRepository {
+        return AuthRepositoryImpl(firebaseAuth, db)
+    }
+
+
+   In the project, the use of the Singleton pattern is justified to ensure that shared resources, such as the **FirebaseFirestore** instance and other Firebase services, remain consistent and efficient throughout the entire application. This is achieved through dependency injection using Dagger Hilt, where repositories depend on instances like **FirebaseFirestore** and **FirebaseAuth**. By declaring these dependencies as `@Singleton` in the **AppModule**, we ensure that the same instance of **FirebaseFirestore** is used across multiple repositories, such as **RestaurantsRepository**, **AuthRepository**, and **UsersRepository**, ensuring data access consistency and avoiding the unnecessary creation of multiple instances. This not only improves performance but also simplifies maintenance and guarantees a centralized and efficient management of shared resources across the application.
+
 
 ### Flutter
 

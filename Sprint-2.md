@@ -182,6 +182,8 @@
 * Diagram of the firebase business collections and rationale
 * Contribution to the kotlin component diagram, architecture diagram and their rationale.
 * Diagram and rationale for the facade pattern
+* Participation on the ethics video
+
 
 </details>
 

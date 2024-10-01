@@ -261,6 +261,25 @@ For this question, the first layer was the app and the user's interactions with 
 
 Finally, for the presentation layer the information was presented in a PowerBI dashboard with a bar graph portraying screens vs average weekly user time.
 
+### Type 5: Which of the app's features are the most used?
+
+To address this question, the first layer involves capturing user interactions within the app, where raw data is collected based on actions taken by the user, such as clicking buttons or interacting with key components of the features. To ingest and collect this data, we detect user interactions with buttons or main components of each feature to measure their usage, for example, tracking the number of times the voice recognition feature is used by counting interactions with the corresponding button.
+
+During the integration step, we created objects with fields designated for storage in the Firestore database (e.g., name_feature_interaction, user_id) to facilitate data transfer across the app's layers. These objects were then passed to the Firestore API, which transformed them into its JSON-like format. This process also stored the object in Firestore (specifically in the features_interactions collection), which functions as our document-based NoSQL storage layer.
+
+For the data processing layer, we utilized a Python analytics backend built with FASTAPI and SQLAlchemy, following these steps:
+
+Retrieve the features_interactions collection.
+Convert all entries into Python dictionaries.
+Create a Pandas DataFrame from the dictionaries.
+Ensure the DataFrame contains only the name_feature_interaction and user_id columns.
+Group by the name_feature_interaction field.
+Count the interactions for each feature.
+Add a new column reflecting the total interaction count for each feature.
+Save the interaction counts by feature name in a local relational database for faster future queries.
+Expose the data via an endpoint in the analytics backend.
+Finally, for the presentation layer, the information was displayed in a PowerBI dashboard with a pie chart showing the usage of each feature in the app.
+
 # Architectural Design (AD)
 
 ## Class Diagram

@@ -137,6 +137,13 @@ In the app we used the facade pattern to provide a class with a method that hide
 
 [Source (Refactoring Guru)](https://refactoring.guru/design-patterns/facade)
 
+#### Singleton
+
+`    @Provides
+    @Singleton
+    fun provideFirestore(): FirebaseFirestore = Firebase.firestore
+`
+
 ### Flutter
 
 # Implemented features (IF)

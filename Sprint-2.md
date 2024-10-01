@@ -133,6 +133,22 @@ In general, this architecture was used to separate concerns and facilitate devel
 
 ![image](https://github.com/user-attachments/assets/60aa9748-6319-4767-a316-4f06b39d3d16)
 
+```
+class GetUserObject( 
+    private val usersRepository: UsersRepository, 
+    private val authRepository: AuthRepository 
+) {
+    suspend operator fun invoke(): User {
+        Log.d("DONITEST", "INVOKE GET USER OBJECT")
+        val user = authRepository.getCurrentUser()
+        Log.d("DONITEST", user?.email ?: "")
+        val userObject =  usersRepository.getUser(user?.email ?: "")
+        return userObject
+    }
+}
+```
+
+
 In the app we used the facade pattern to provide a class with a method that hided a operation that involved the combination of 2 repositories (each with multiple operations) to make a specific operation with specific repository methods. It is a facade because it avoided having 2 use the repositories independently, having to make 2 separated use cases to use in the view model, and consequently, having to manage these 2 use cases objects and the related operation in the view model. These previously mentioned process would have involved business logic in the view model which would have violated the proposed architecture. Also, it would have made the view model more coupled with the use cases and repositories. Now, with the facade pattern, only the necessary operation is shown. In this case, the GetUserObject use case would be the facade and the repositories the complex data subsystem classes. This favors the separation of concerns, modularity, debugging and maintainability.
 
 [Source (Refactoring Guru)](https://refactoring.guru/design-patterns/facade)

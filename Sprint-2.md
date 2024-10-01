@@ -326,39 +326,36 @@ In the app we used the facade pattern to provide a class with a method that hide
 
 ![diagrama2 - Página 17](https://github.com/user-attachments/assets/eeed2f94-3b3f-4c40-8ea4-655910b14fa8)
 
-The diagram illustrates how **FirebaseFirestore** is managed as a Singleton and shared across multiple repositories, such as **RestaurantsRepository**, **UsersRepository**, and **AuthRepository**. The **FirebaseFirestore** instance is provided through the `provideFirestore()` method and injected into the repositories, ensuring consistent and centralized access to the database throughout the application. The arrows represent the dependency of the repositories on the single **FirebaseFirestore** instance.
+The use of the Singleton pattern for `RestaurantsRepository`, as shown in the diagram, is justified to ensure that the entire application accesses a single, centralized instance of this repository. This is crucial to avoid the creation of multiple instances that could lead to inconsistencies in handling restaurant data, such as duplicated database requests or unnecessary memory usage. By having a single `RestaurantsRepository`, all operations related to fetching restaurant data, such as the **GetRestaurants** and **GetOpenRestaurants** use cases, rely on the same data source, optimizing resources and making the code easier to maintain.
 
-Here we create the unique instance (singleton) of `FirebaseFirestore`
+Here we create the unique instance (singleton) of `RestaurantsRepository`
 
-    @Provides
-
-    @Singleton
-
-    fun provideFirestore(): FirebaseFirestore = Firebase.firestore
-
+```kotlin
+@Provides
+@Singleton
+fun provideRestaurantsRepository(db: FirebaseFirestore): RestaurantsRepository {
+    return RestaurantsRepositoryImpl(db)
+}
+```
 Also through dependency injection using Dagger Hilt we can use the same instance of the `FirebaseFirestore` in the different repositories:
 
-    @Provides
-    @Singleton
-    fun provideRestaurantsRepository(db: FirebaseFirestore): RestaurantsRepository {
-        return RestaurantsRepositoryImpl(db)
-    }
-   
-    @Provides
-    @Singleton
-    fun provideUsersRepository(db: FirebaseFirestore): UsersRepository =
-        UsersRepositoryImpl(db)
-   
-    @Provides
-    @Singleton
-    fun provideAuthRepository(firebaseAuth: FirebaseAuth, db: FirebaseFirestore): AuthRepository {
-        return AuthRepositoryImpl(firebaseAuth, db)
-    }
+```kotlin
+class GetRestaurants(
+private val restaurantsRepository: RestaurantsRepository
+) {
+```
+
+```kotlin
+class GetOpenRestaurants(
+private val restaurantsRepository: RestaurantsRepository
+) {
+```
 
 
    In the project, the use of the Singleton pattern is justified to ensure that shared resources, such as the **FirebaseFirestore** instance and other Firebase services, remain consistent and efficient throughout the entire application. This is achieved through dependency injection using Dagger Hilt, where repositories depend on instances like **FirebaseFirestore** and **FirebaseAuth**. By declaring these dependencies as `@Singleton` in the **AppModule**, we ensure that the same instance of **FirebaseFirestore** is used across multiple repositories, such as **RestaurantsRepository**, **AuthRepository**, and **UsersRepository**, ensuring data access consistency and avoiding the unnecessary creation of multiple instances. This not only improves performance but also simplifies maintenance and guarantees a centralized and efficient management of shared resources across the application.
 
 [Source (Refactoring Guru)](https://refactoring.guru/design-patterns/singleton)
+
 
 
 ### Flutter

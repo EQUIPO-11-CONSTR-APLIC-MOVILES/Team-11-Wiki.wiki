@@ -322,7 +322,7 @@ In the app we used the facade pattern to provide a class with a method that hide
 
 #### Singleton
 
-![diagrama2 - Página 17](https://github.com/user-attachments/assets/eeed2f94-3b3f-4c40-8ea4-655910b14fa8)
+![diagrama2 - Página 17 (1)](https://github.com/user-attachments/assets/0c753c21-3e1b-4a4f-bc96-624a73243cc0)
 
 The use of the Singleton pattern for `RestaurantsRepository`, as shown in the diagram, is justified to ensure that the entire application accesses a single, centralized instance of this repository. This is crucial to avoid the creation of multiple instances that could lead to inconsistencies in handling restaurant data, such as duplicated database requests or unnecessary memory usage. By having a single `RestaurantsRepository`, all operations related to fetching restaurant data, such as the **GetRestaurants** and **GetOpenRestaurants** use cases, rely on the same data source, optimizing resources and making the code easier to maintain.
 

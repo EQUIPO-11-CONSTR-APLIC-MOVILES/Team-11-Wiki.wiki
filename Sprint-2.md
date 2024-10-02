@@ -393,7 +393,7 @@ In general, this architecture was used to separate concerns and facilitate devel
 ### Flutter
 ![diagrama2 - Página 17](https://github.com/user-attachments/assets/99b9bc83-e3ee-4bfe-8060-8145e3bba193)
 
-![diagrama2 - Página 17(1)](https://github.com/user-attachments/assets/6336aa64-d0cb-4c31-b812-3e8f8d98da40)
+<img src="https://github.com/user-attachments/assets/6336aa64-d0cb-4c31-b812-3e8f8d98da40" width="50%" />
 
 ## Patterns
 ### Kotlin

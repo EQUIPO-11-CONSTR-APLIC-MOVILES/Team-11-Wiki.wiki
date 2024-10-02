@@ -185,6 +185,9 @@
 * Participation on the ethics video
 * List of implemented features
 * Editing the ethics video
+* Added shades to the RestaurantCard and SliderCard.
+* Removed unnecessary variable in HomeViewModel.
+* Participation in the deployment diagram.
 
 </details>
 

@@ -382,6 +382,30 @@ The Factory Pattern is a creational design pattern that provides a way to create
 
 ![diagrama2 - Página 17 (1)](https://github.com/user-attachments/assets/a5e05ba6-a40d-4ec9-9ff7-84fce734d7b5)
 
+The _Product class_ is represented by `Restaurant`,that the factory function (`castToRestaurantList`) creates. This class defines what attributes a restaurant has, such as `name`, `schedule`, and `averageRating`. The _Factory function_ is represented by `castToRestaurantList`, this is the factory that creates `Restaurant` objects. It takes a list of raw data (`List<Map<String, dynamic>>`) as input, processes it, and returns a list of Restaurant objects. 
+
+---dart
+List<Restaurant> castToRestaurantList(
+    List<Map<String, dynamic>> snapshotData) {
+  return snapshotData.map((restaurantData) {
+    return Restaurant(
+      averageRating: restaurantData['averageRating'],
+      categories: List<String>.from(restaurantData['categories']),
+      imageUrl: restaurantData['imageUrl'],
+      latitude: restaurantData['latitude'],
+      longitude: restaurantData['longitude'],
+      name: restaurantData['name'],
+      openingDate: restaurantData['openingDate'],
+      placeName: restaurantData['placeName'],
+      schedule: Map<String, Map<String, dynamic>>.from(restaurantData['schedule']),
+    );
+  }).toList();
+}
+
+
+---
+
+
 
 # Implemented features (IF)
 

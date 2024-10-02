@@ -250,6 +250,18 @@ As mentioned before, this kind of data could be object of selling to third parti
 # Analytics Pipeline Diagram (AP)
 ## Diagram
 ## Description
+
+### Type 1: What features are causing the app to crash unexpectedly?
+
+To answer thisquestion we first need to rely on Firebase Crashlytics to automatically collect crash reports. These reports include details such as stack traces, device information, and app version, which help identify the root cause of crashes. By integrating Firebase Crashlytics custom logging (e.g., using `setCustomKey`), we can tag specific features or screens, linking crashes directly to user actions or app features. This allows us to track which feature was in use when the app crashed and gather more specific insights into the areas of the app causing issues.
+
+After gathering the data, we process it by grouping crashes by feature, calculating the number of affected users and crash frequency. This can be done by exporting data from Crashlytics, converting it into a structured format like a pandas dataframe, and performing statistical analysis to identify patterns. Finally, we visualize the results, such as in a dashboard, showing the features most prone to causing crashes, helping prioritize fixes based on impact and frequency. Now we can summarize the process in the following steps:
+
+1. Use Firebase Crashlytics to collect crash logs automatically.
+2. Integrate custom logs using `setCustomKey` to tag features or screens during user interactions.
+3. Export and process crash data by grouping crashes by feature and calculating frequency and user impact.
+4. Use a dashboard or reporting tool to visualize and analyze crash trends by feature.
+5. Use the analysis to prioritize fixes for the most impactful or frequent crash-causing features.
 ### Type 3: What are the screens where the users in average spend the least time weekly?
 For this question, the first layer was the app and the user's interactions with it. Here, raw data was present as the actions taken by the user of entering or leaving a screen. For ingesting this data and take it to processing, we detected lifecycle events in each screen where we acted upon on "Resume" and "Pause" events to react when a user entered or left the screen. With these events, we were able to find the time when the screen was opened and when it was closed and be able to find the time between. For the integration step, we made objects that had the fields determined to be stored in the firestore database (date, screen, time in seconds, user id) to transport the data among the app's layers. Then, the object was passed to the firestore API which turned it into their JSON like format. The previous action also transfered the object to firestore (screen_time_events collection) which is our document-NoSQL storage layer. For the data computation layer we used a python analytics backend using FASTAPI and SQLAlchemy, and did the following steps.
 1. Gathering the "screen_time_events" collection for average calculations.

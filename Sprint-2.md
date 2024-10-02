@@ -331,6 +331,14 @@ The tree allows us to store and track all possible paths in a consolidated struc
 
 For visualizing the results, we used PowerBI, where the data was displayed using a Sankey diagram. The diagram represented the most common paths, showing screen transitions as flows between nodes (screens) and the number of users following each transition.
 
+##Type 4: What are the most searched cuisines or types of food by the users?
+To respond to this business question effectively the first thing that needs to be done is collect the necessary information from the app. For this purpose, each time a restaurant is searched and selected in the search screen of the app, the data concerning the type of restaurant needs to be stored. This occurs in the 'restaurant_search_types' collection in the app's Firestore, where each search group of types is stored in each Database entry.
+
+This information is gathered by out API, which converts it into a map with keys for each restaurant Type, and values that count the amount of times that restaurant type was searched in total.
+
+With this map it will be easy to evaluate the most searched for restaurants, as it will be possible to compare directly the amount of times each type was searched for using the RestaU App. 
+
+The resulting converted information will be displayed using a bar graph in Power BI, where each bar will represent a type of restaurant, and the y-axis will show the amount of times it was searched for.
 
 # Architectural Design (AD)
 

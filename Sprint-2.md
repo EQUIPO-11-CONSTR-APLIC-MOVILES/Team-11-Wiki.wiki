@@ -450,8 +450,50 @@ class RestaurantRepository{
 
 3. Data access layer: The `FirestoreService` directly handles Firestore queries and returns raw data. It’s entirely encapsulated, meaning the rest of the app doesn't know it's using Firestore.
 
+#### Adapter
 
+![adapter](https://github.com/user-attachments/assets/5261520f-e66b-46f8-a2dd-113e87fa889b)
 
+The **Adapter pattern** is used in the project to allow the `Restaurant` model to be transformed into a `Marker` that can be displayed on Google Maps within the Flutter app. This transformation is necessary because Google Maps requires a specific format (i.e., the `Marker` object), while the `Restaurant` class contains the data that we want to represent on the map. Instead of changing the `Restaurant` model or creating redundant logic elsewhere, the adapter provides a clean, isolated solution.
+
+In this case, the `RestaurantMarkerAdapter` acts as the adapter, taking in a `Restaurant` object and converting it into a Google Maps `Marker`. It encapsulates the logic necessary to manage the mapping of restaurant data to markers, including defining how the marker icon should appear and what happens when the marker is tapped.
+
+Here's the code where the adapter is applied:
+
+```dart
+class RestaurantMarkerAdapter {
+  final Restaurant restaurant;
+  final BuildContext context;
+
+  RestaurantMarkerAdapter({required this.restaurant, required this.context});
+
+  Marker toMarker() {
+    return Marker(
+      markerId: MarkerId(restaurant.name),
+      position: LatLng(restaurant.latitude, restaurant.longitude),
+      icon: _selectIcon(restaurant),
+      onTap: () {
+        showDialog(
+          context: context,
+          builder: (BuildContext context) {
+            return AlertDialog(
+              content: CustomInfoWindow(restaurant: restaurant),
+            );
+          },
+        );
+      },
+    );
+  }
+
+  BitmapDescriptor _selectIcon(Restaurant restaurant) {
+    // Logic to select the icon based on the restaurant
+    return BitmapDescriptor.defaultMarker;
+  }
+}
+```
+By using the Adapter pattern, the `RestaurantMarkerAdapter` isolates the transformation logic, making the code easier to maintain and scale. Any changes to how the Marker is generated or displayed can be made within this adapter class, without affecting other parts of the system. This promotes separation of concerns and modularity.
+
+[Source (Refactoring Guru)](https://refactoring.guru/design-patterns/adapter)
 
 # Implemented features (IF)
 

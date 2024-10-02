@@ -376,6 +376,11 @@ The use of the Singleton pattern in the project is evident through the implement
 
 ### Flutter
 
+### Factory
+
+The Factory Pattern is a creational design pattern that provides a way to create objects without specifying the exact class of the object that will be created. Instead of calling the constructor of a class directly, the factory method delegates this responsibility to another part of the system. The client code doesn't need to know which specific class to instantiate; it just knows it needs an object and lets the factory handle the rest. In the app, the Factory Pattern is implemented through the castToRestaurantList function in the HomeScreen class, which acts as a factory for creating Restaurant objects from a list of raw data fetched from FireBase (represented as List<Map<String, dynamic>>). The goal of this factory function is to transform each map (which contains the restaurant's data) into an instance of the Restaurant class.
+
+
 # Implemented features (IF)
 
 ## a. Functionality that uses at least one sensor in the phone

@@ -301,6 +301,9 @@ Here we can see the domain model with the principal concepts that were needed fo
 
 In this schema we used the same concepts from the domain model but used the NoSQL ability of having special data types such as lists and maps to portray the information that consisted of multiple or complex relations. This can be seen in the schedules, which is now a map with an entry for every day, consisting of a map with the starting hour and the closing hour. Additionally, in restaurants, their categories are now portrayed as an array of strings, this can also be seen in the user's liked categories. Finally, in users, their liked restaurants are a list of restaurant ids. 
 
+## Deployment Diagram
+![deployment](https://github.com/user-attachments/assets/d4429121-8a8d-432d-af6c-0fb7a3f8b93b)
+
 ## Components Diagram
 
 ### Kotlin
@@ -317,9 +320,6 @@ In general, this architecture was used to separate concerns and facilitate devel
 [More Information and Source (Android Developers)](https://developer.android.com/topic/architecture)
 
 ### Flutter
-
-## Deployment Diagram
-![deployment](https://github.com/user-attachments/assets/d4429121-8a8d-432d-af6c-0fb7a3f8b93b)
 
 acá va descripción fachera
 ## Patterns

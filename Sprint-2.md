@@ -394,6 +394,10 @@ In general, this architecture was used to separate concerns and facilitate devel
 [More Information and Source (Android Developers)](https://developer.android.com/topic/architecture)
 
 ### Flutter
+
+In the following diagram we can asses the the **MVVM (Model-View-ViewModel)** architecture followed by the Flutter implementation that organizes the application into three main layers: View, ViewModel, and Model. The **View** layer includes user interface screens such as `RegisterScreen`, `LogInScreen`, and `MapScreen`, which interact with their respective ViewModels. The **ViewModel** layer manages the business logic, processing data from the Model and updating the View. Each ViewModel, such as `AuthViewModel` or `SearchViewModel`, connects to repositories like `AuthRepository` or `RestaurantRepository` to handle authentication, restaurant data, and navigation.
+
+The **Model** layer is responsible for data management and interacts with external sources like Firebase and local sensors. This separation of concerns allows for better maintainability, scalability, and testability of the app. The ViewModel serves as an intermediary, ensuring data flows seamlessly from the Model to the View while keeping the business logic and UI independent.
 ![diagrama2 - Página 17](https://github.com/user-attachments/assets/99b9bc83-e3ee-4bfe-8060-8145e3bba193)
 
 <img src="https://github.com/user-attachments/assets/6336aa64-d0cb-4c31-b812-3e8f8d98da40" width="50%" />

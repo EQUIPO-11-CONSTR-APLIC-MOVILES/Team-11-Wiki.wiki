@@ -310,7 +310,6 @@ As it might be already obvious, the architectural pattern used is MVVM (Model, V
 
 ![image](https://github.com/user-attachments/assets/b9b4d35a-7c30-4284-a4e9-fe0b01ad9216)
 
-
 The modern app architecture proposes 3 layers UI layer, Domain layer and Model layer, compatible with MVVM. The UI layer is in charge of displaying data to the user and responding to changes in the context (user, network and others). This layer contains 2 of the MVVM components, view which represents the visual elements and the user interface of the app and hears the view model for state changes. The view model which acts as the state holder which holds state, modifies it, shares it with the view and manages view logic. The next 2 layers would be equivalent to the MVVM’s model layer. The modern app architecture shows the domain layer which consists of invokable business logic classes which have methods that could be used in multiple view models and make the project's components more reusable. In this layer we find our model and classes called use cases, each use case is responsible of doing a single action/operation. The last layer it's the data layer which is where the app creates and modifies data. This layer is made up of repositories which connect with our data sources (firestore, location services, preferences and others).
 
 In general, this architecture was used to separate concerns and facilitate development, debugging, modularity and modifiability which benefitted the work pace throughout the sprint. Additionally, this architecture benefits the unidirectional data flow pattern which can be seen in the shown diagrams, where data flows from data sources to the UI and events go in the opposite direction. Unidirectional data flow maintains data consistency and facilitates debugging. The architecture also helped with maintaining single sources of truth which defined owners of data, and these exposed inmutable data and methods to modify it which protected data and centralized the access. This was done principally with view models and data sources along with repositories where VMs were the owners of the state and data sources the owners of data.
@@ -320,9 +319,13 @@ In general, this architecture was used to separate concerns and facilitate devel
 ### Flutter
 
 ## Deployment Diagram
+![deployment](https://github.com/user-attachments/assets/d4429121-8a8d-432d-af6c-0fb7a3f8b93b)
 
+acá va descripción fachera
 ## Patterns
 ### Kotlin
+
+
 #### Facade
 
 ![image](https://github.com/user-attachments/assets/60aa9748-6319-4767-a316-4f06b39d3d16)

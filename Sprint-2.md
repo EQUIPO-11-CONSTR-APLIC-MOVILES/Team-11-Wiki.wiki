@@ -22,7 +22,7 @@
 <details close>
 <summary> 
 
-### Sprint 2 (Click to open)
+### Sprint 2 (Commit comments which showcase all of the changes/creation of files and constributions made even if minimal) (Click to open)
 </summary>
 
 * Project creation

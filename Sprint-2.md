@@ -402,11 +402,14 @@ List<Restaurant> castToRestaurantList(
     );
   }).toList();
 }
-
-
 ```
 
+This method acts as a factory because it centralizes the creation of `Restaurant` objects from raw data, meaning any part of the app that needs a `Restaurant` can rely on this function instead of manually creating it. The _client_ in this case is the `HomeScreen` widget, which displays the list of restaurants to the user. The client doesn't create the `Restaurant` objects directly; instead, it calls the factory function (`castToRestaurantList`), which returns a list of `Restaurant` objects.
 
+```dart
+final _registeredRestaurants = castToRestaurantList(restaurants);
+
+```
 
 # Implemented features (IF)
 

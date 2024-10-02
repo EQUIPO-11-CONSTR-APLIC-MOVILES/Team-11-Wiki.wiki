@@ -413,6 +413,24 @@ class _HomeScreenState extends State<HomeScreen> {
 
 2. Repository layer. The `RestaurantRepository` manages interactions between the business logic and the data source (`FirestoreService`). It contains the function `getAllRestaurants` that fetchs the restaurants in the `FirestoreService`.
 
+```dart
+
+class RestaurantRepository{
+  final FirebaseFirestore _db = FirebaseFirestore.instance;
+
+  // Fetch all restaurants
+  Future<List<Map<String, dynamic>>> getAllRestaurants() async {
+    try {
+      QuerySnapshot querySnapshot = await _db.collection('restaurants').get();
+      return querySnapshot.docs.map((doc) => doc.data() as Map<String, dynamic>).toList();
+    } catch (e) {
+      print(e.toString());
+      return [];
+    }
+  }
+}
+```
+
 3. Data access layer: The `FirestoreService` directly handles Firestore queries and returns raw data. It’s entirely encapsulated, meaning the rest of the app doesn't know it's using Firestore.
 
 

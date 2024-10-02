@@ -208,6 +208,25 @@
 
 
 ## Luis Felipe Torres's Contributions
+### MS5
+* Prototype of map screen
+
+### MS6
+* Review of team's repository with small corrections
+
+### MS7
+* Logo Design
+* Selection of fonts
+
+### Sprint 2
+* Screen files created
+* Navigation bar implemented
+* Map Screen implemented
+* Firestore service implemented
+* Inclusion of the "/navigation-paths" endpoint to get the most common navigation paths used by the users
+* Participation on the ethics video
+* Editing the ethics video
+* Diagram and rationale for the adapter pattern
 
 
 ## Samuel Goncalves Vergara's Contributions

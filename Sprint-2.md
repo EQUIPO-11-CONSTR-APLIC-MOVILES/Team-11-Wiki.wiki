@@ -380,7 +380,9 @@ The use of the Singleton pattern in the project is evident through the implement
 #### Repository
 ![diagrama2 - Página 17](https://github.com/user-attachments/assets/b3b7bb33-f54f-4de5-9ba6-278a698fbe27)
 
-The repository pattern is used in the app to provide an intermediary layer between an application’s business logic and data storage. 
+The project adopts the Repository Pattern to create a clear separation between the data access layer and the business logic. In this case, the `RestaurantsRepository` interface defines the contract for retrieving restaurant data through methods like `getAllRestaurants()` and `getOpenRestaurants(day: String, time: Int)`. This ensures that the business logic can interact with the repository without needing to know the underlying details of how the data is stored or fetched. The concrete implementation, `RestaurantsRepositoryImpl`, handles the specifics of interacting with `FirebaseFirestore`, abstracting away the complexities of querying the database and maintaining a consistent data interface throughout the application.
+
+This pattern brings several benefits to the project. By abstracting the data access logic into a repository, the system is more modular and flexible, for example if the data source needs to be changed (for instance, moving from `FirebaseFirestore` to another database), only the implementation needs to be updated, leaving the business logic untouched. It also improves maintainability by centralizing the data access logic in one layer, reducing duplication and improving the ease of managing future data-related changes.
 
 ### Flutter
 

@@ -436,11 +436,6 @@ class RestaurantRepository{
 
 
 
-```dart
-final _registeredRestaurants = castToRestaurantList(restaurants);
-
-```
-
 # Implemented features (IF)
 
 ## a. Functionality that uses at least one sensor in the phone

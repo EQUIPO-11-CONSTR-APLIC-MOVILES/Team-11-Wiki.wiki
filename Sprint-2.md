@@ -284,7 +284,19 @@ Finally, for the presentation layer, the information was displayed in a PowerBI 
 
 ### Type 3: What are the most common navigation paths users take within the app?
 
-To answer this question, the app recollects the navigation path a user took in a session, by identifying when the user changes screens. This navigation path is saved in firestore as a string under the `navigation_paths` collection. Then, in the API, the strings are fetched from the database and are converted to lists of screens for easier handling. These lists are then put inside a tree, where each node is a screen and has a value of how many users have reached that screen in a specific path, as well as how many users have ended their navigation in that screen. With this tree, all the paths can be stored in a single structure, which is then consulted to get the most common paths. These paths are then converted to a special format (source, target, and users), which indicate the source and target screens and how many users made that action. This is done so that in Power Bi, the information can be visualized in a sankey diagram, which would show a tree of the most common navigation paths.
+To answer this question, we collected user navigation paths by tracking the sequence of screen transitions during a user session. Each path consists of the screens visited by the user in order. The raw data was stored in the `navigation_paths` collection within Firestore, where each path was saved as a string format like `"Home > Search > Product"`. 
+
+For processing, these strings were retrieved by our API and converted into structured lists of screen names. To efficiently analyze the paths, these lists were used to build a tree data structure. In this tree, each node represents a screen, and each branch indicates a transition to the next screen in the path. Each node holds two important values: the number of users who have reached that screen along a particular path and how many users ended their navigation on that screen.
+
+The tree allows us to store and track all possible paths in a consolidated structure. From this tree, we performed the following steps:
+
+1. **Tree Construction:** Each user's navigation path was parsed and added as a branch in the tree, incrementing counts at each screen transition.
+2. **Path Collection:** Paths of at least 3 screens were collected from the tree, along with the number of users who followed each path.
+3. **Top Paths Extraction:** The collected paths were sorted by the number of users who followed them, and we extracted the top N most common paths.
+4. **Data Transformation for Visualization:** The top paths were then converted into source-target pairs for each transition, along with the count of users making that transition.
+
+For visualizing the results, we used PowerBI, where the data was displayed using a Sankey diagram. The diagram represented the most common paths, showing screen transitions as flows between nodes (screens) and the number of users following each transition.
+
 
 # Architectural Design (AD)
 

@@ -341,7 +341,7 @@ class GetUserObject(
 ```
 
 
-In the app we used the facade pattern to provide a class with a method that hided a operation that involved the combination of 2 repositories (each with multiple operations) to make a specific operation with specific repository methods. It is a facade because it avoided having 2 use the repositories independently, having to make 2 separated use cases to use in the view model, and consequently, having to manage these 2 use cases objects and the related operation in the view model. These previously mentioned process would have involved business logic in the view model which would have violated the proposed architecture. Also, it would have made the view model more coupled with the use cases and repositories. Now, with the facade pattern, only the necessary operation is shown. In this case, the GetUserObject use case would be the facade and the repositories the complex data subsystem classes. This favors the separation of concerns, modularity, debugging and maintainability.
+In the app we used the facade pattern to provide a class with a method that hides an operation that involved the combination of 2 repositories (each with multiple operations) to make a specific operation with specific repository methods. It is a facade because it avoided having 2 use the repositories independently, having to make 2 separated use cases to use in the view model, and consequently, having to manage these 2 use cases objects and the related operation in the view model. These previously mentioned process would have involved business logic in the view model which would have violated the proposed architecture. Also, it would have made the view model more coupled with the use cases and repositories. Now, with the facade pattern, only the necessary operation is shown. In this case, the GetUserObject use case would be the facade and the repositories the complex data subsystem classes. This favors the separation of concerns, modularity, debugging and maintainability.
 
 [Source (Refactoring Guru)](https://refactoring.guru/design-patterns/facade)
 
@@ -377,7 +377,10 @@ The use of the Singleton pattern in the project is evident through the implement
 
 [Source (Refactoring Guru)](https://refactoring.guru/design-patterns/singleton)
 
+#### Repository
+![diagrama2 - Página 17](https://github.com/user-attachments/assets/b3b7bb33-f54f-4de5-9ba6-278a698fbe27)
 
+The repository pattern is used in the app to provide an intermediary layer between an application’s business logic and data storage. 
 
 ### Flutter
 

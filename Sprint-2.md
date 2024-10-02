@@ -464,3 +464,4 @@ In this sprint we also implemented a list of currently opened restaurants that u
 
 
 # Ethics Video
+[Video Link](https://uniandes-my.sharepoint.com/:v:/g/personal/l_torresg_uniandes_edu_co/EYCJqTspMTpMic_W1PkjmHsBWJcfTUwb5Pj8ottXMDd6WA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0JnXrf)

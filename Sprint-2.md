@@ -376,14 +376,17 @@ The use of the Singleton pattern in the project is evident through the implement
 
 ### Flutter
 
-### Factory
+#### Factory
 
-The Factory Pattern is a creational design pattern that provides a way to create objects without specifying the exact class of the object that will be created. Instead of calling the constructor of a class directly, the factory method delegates this responsibility to another part of the system. The client code doesn't need to know which specific class to instantiate; it just knows it needs an object and lets the factory handle the rest. In the app, the Factory Pattern is implemented through the castToRestaurantList function in the HomeScreen class, which acts as a factory for creating Restaurant objects from a list of raw data fetched from FireBase (represented as List<Map<String, dynamic>>). The goal of this factory function is to transform each map (which contains the restaurant's data) into an instance of the Restaurant class.
+The Factory Pattern is a creational design pattern that provides a way to create objects without specifying the exact class of the object that will be created. Instead of calling the constructor of a class directly, the factory method delegates this responsibility to another part of the system. The client code doesn't need to know which specific class to instantiate; it just knows it needs an object and lets the factory handle the rest. In the app, the Factory Pattern is implemented through the `castToRestaurantList` function in the `HomeScreen` class, which acts as a factory for creating `Restaurant` objects from a list of raw data fetched from FireBase (represented as `List<Map<String, dynamic>>`). The goal of this factory function is to transform each map (which contains the restaurant's data) into an instance of the `Restaurant` class. Rather than having multiple places in the app where `Restaurant` objects are instantiated, we have this centralized function responsible for the object creation process.
+
+![diagrama2 - Página 17 (1)](https://github.com/user-attachments/assets/a5e05ba6-a40d-4ec9-9ff7-84fce734d7b5)
 
 
 # Implemented features (IF)
 
 ## a. Functionality that uses at least one sensor in the phone
+
 In this sprint we implemented a functionality that uses the phone's microphone to listen the users voice to fill the search field with their words when searching for restaurants in the search screen.
 
 ## b. Functionality that answers type 2 questions

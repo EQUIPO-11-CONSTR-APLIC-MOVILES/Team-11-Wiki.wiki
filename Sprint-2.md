@@ -276,6 +276,9 @@ As mentioned before, this kind of data could be object of selling to third parti
 
 # Analytics Pipeline Diagram (AP)
 ## Diagram
+
+![diagrama2 - Página 17(4)](https://github.com/user-attachments/assets/961a6f5a-a5f0-41cc-8c18-ad6d32c03e79)
+
 ## Description
 
 ### Type 1: What features are causing the app to crash unexpectedly?

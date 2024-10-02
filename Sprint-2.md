@@ -383,32 +383,6 @@ The use of the Singleton pattern in the project is evident through the implement
 
 #### Factory
 
-The Factory Pattern is a creational design pattern that provides a way to create objects without specifying the exact class of the object that will be created. Instead of calling the constructor of a class directly, the factory method delegates this responsibility to another part of the system. The client code doesn't need to know which specific class to instantiate; it just knows it needs an object and lets the factory handle the rest. In the app, the Factory Pattern is implemented through the `castToRestaurantList` function in the `HomeScreen` class, which acts as a factory for creating `Restaurant` objects from a list of raw data fetched from FireBase (represented as `List<Map<String, dynamic>>`). The goal of this factory function is to transform each map (which contains the restaurant's data) into an instance of the `Restaurant` class. Rather than having multiple places in the app where `Restaurant` objects are instantiated, we have this centralized function responsible for the object creation process.
-
-![diagrama2 - Página 17 (1)](https://github.com/user-attachments/assets/a5e05ba6-a40d-4ec9-9ff7-84fce734d7b5)
-
-The _Product class_ is represented by `Restaurant`,that the factory function (`castToRestaurantList`) creates. This class defines what attributes a restaurant has, such as `name`, `schedule`, and `averageRating`. The _Factory function_ is represented by `castToRestaurantList`, this is the factory that creates `Restaurant` objects. It takes a list of raw data (`List<Map<String, dynamic>>`) as input, processes it, and returns a list of Restaurant objects. 
-
-```dart
-List<Restaurant> castToRestaurantList(
-    List<Map<String, dynamic>> snapshotData) {
-  return snapshotData.map((restaurantData) {
-    return Restaurant(
-      averageRating: restaurantData['averageRating'],
-      categories: List<String>.from(restaurantData['categories']),
-      imageUrl: restaurantData['imageUrl'],
-      latitude: restaurantData['latitude'],
-      longitude: restaurantData['longitude'],
-      name: restaurantData['name'],
-      openingDate: restaurantData['openingDate'],
-      placeName: restaurantData['placeName'],
-      schedule: Map<String, Map<String, dynamic>>.from(restaurantData['schedule']),
-    );
-  }).toList();
-}
-```
-
-This method acts as a factory because it centralizes the creation of `Restaurant` objects from raw data, meaning any part of the app that needs a `Restaurant` can rely on this function instead of manually creating it. The _client_ in this case is the `HomeScreen` widget, which displays the list of restaurants to the user. The client doesn't create the `Restaurant` objects directly; instead, it calls the factory function (`castToRestaurantList`), which returns a list of `Restaurant` objects.
 
 ```dart
 final _registeredRestaurants = castToRestaurantList(restaurants);

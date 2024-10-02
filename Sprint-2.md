@@ -381,7 +381,38 @@ The use of the Singleton pattern in the project is evident through the implement
 
 ### Flutter
 
-#### Factory
+#### Repository
+![diagrama2 - Página 17 (2)](https://github.com/user-attachments/assets/4e220520-0b83-469f-83e2-0f9e2df3f9ec)
+
+The Repository Pattern is a design pattern used to abstract the data access layer of an application, allowing it to separate business logic from the code that accesses data from various sources (such as databases, web services, or APIs). This pattern is composed of three key layers: 
+
+1. Bussines logic layer. This place is hold by the HomeScreen, that doesn't care where the restaurant data is coming from. It calls the `RestaurantRepository` to get the list of restaurants.
+
+```dart
+
+class _HomeScreenState extends State<HomeScreen> {
+  final FirestoreService firestoreService = FirestoreService();
+ ...
+
+@override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Home screen"),
+      ),
+      body: FutureBuilder<List<Map<String, dynamic>>?>(
+        future: firestoreService.getAllRestaurants(),
+
+...
+ }
+}
+```
+
+2. Repository layer. The `RestaurantRepository` manages interactions between the business logic and the data source (`FirestoreService`). It contains the function `getAllRestaurants` that fetchs the restaurants in the `FirestoreService`.
+
+3. Data access layer: The `FirestoreService` directly handles Firestore queries and returns raw data. It’s entirely encapsulated, meaning the rest of the app doesn't know it's using Firestore.
+
+
 
 
 ```dart

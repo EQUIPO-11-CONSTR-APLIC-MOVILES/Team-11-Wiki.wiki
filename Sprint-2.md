@@ -398,8 +398,12 @@ In general, this architecture was used to separate concerns and facilitate devel
 In the following diagram we can asses the the **MVVM (Model-View-ViewModel)** architecture followed by the Flutter implementation that organizes the application into three main layers: View, ViewModel, and Model. The **View** layer includes user interface screens such as `RegisterScreen`, `LogInScreen`, and `MapScreen`, which interact with their respective ViewModels. The **ViewModel** layer manages the business logic, processing data from the Model and updating the View. Each ViewModel, such as `AuthViewModel` or `SearchViewModel`, connects to repositories like `AuthRepository` or `RestaurantRepository` to handle authentication, restaurant data, and navigation.
 
 The **Model** layer is responsible for data management and interacts with external sources like Firebase and local sensors. This separation of concerns allows for better maintainability, scalability, and testability of the app. The ViewModel serves as an intermediary, ensuring data flows seamlessly from the Model to the View while keeping the business logic and UI independent.
+
 ![diagrama2 - Página 17](https://github.com/user-attachments/assets/99b9bc83-e3ee-4bfe-8060-8145e3bba193)
 
+In the next diagram we illustrate again the **MVVM (Model-View-ViewModel)** architecture, showing the interaction between the **UI Layer**, **ViewModel Layer**, and **Data Layer**. The **UI Layer** contains the user interface elements (View) which display the UI state and capture user events. These events are passed to the **State holders (ViewModel)**, which handle business logic and manage the state of the UI. 
+
+The **Data Layer (Model)** consists of repositories and data sources. Repositories are responsible for invoking the appropriate data sources (such as a database or API) based on the ViewModel's requests. The data sources then return the necessary data, which is passed back through the repositories to the ViewModel and, ultimately, the UI layer. This separation of concerns ensures clean, maintainable code and a clear flow of data throughout the application.
 <img src="https://github.com/user-attachments/assets/6336aa64-d0cb-4c31-b812-3e8f8d98da40" width="50%" />
 
 ## Patterns

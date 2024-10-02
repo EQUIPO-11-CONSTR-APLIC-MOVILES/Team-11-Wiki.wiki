@@ -184,6 +184,7 @@
 * Diagram and rationale for the facade pattern
 * Participation on the ethics video
 * List of implemented features
+* Editing the ethics video
 
 </details>
 

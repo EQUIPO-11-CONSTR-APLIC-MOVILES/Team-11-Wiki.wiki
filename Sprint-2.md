@@ -295,6 +295,17 @@ As mentioned before, this kind of data could be object of selling to third parti
 
 ![diagrama2 - Página 17(4)](https://github.com/user-attachments/assets/961a6f5a-a5f0-41cc-8c18-ad6d32c03e79)
 
+The following diagram represents a structured process for collecting, analyzing, and presenting app data, primarily focused on answering the bussines questions detailed in the last section. Tha artifact is composed by the following parts:
+
+1. **Data Source**: This layer gathers unstructured data from user interactions within the app. It focuses on key questions like which screens users spend the least time on, the most popular features, navigation paths, and the root causes of app crashes. This raw data forms the foundation for deeper analysis of user behavior, app performance, and user preferences. 
+2. **Ingestion**: The data ingestion process detects and logs user activity, such as lifecycle events, button presses, and navigation within the app, using Kotlin or Dart. This stage measures which app features are being used, identifies errors leading to crashes, and monitors user searches and location data when they interact with restaurant features.
+3. **Integration**: Collected data is mapped to Firebase collections by aligning app interactions with structured fields. This is then sent as JSON-formatted data to an API for further processing, ensuring consistent and structured storage of the app’s interaction data.
+4. **Storage**: Firebase Firestore (NoSQL) stores various data types, including screen-time events, feature interactions, restaurant searches, user preferences, and navigation paths. Firebase Crashlytics also logs app crashes to track and analyze stability issues, helping diagnose and prevent unexpected crashes.
+5. **Data Computation**: Using Python, Pandas, and FastAPI, the data is processed to extract insights, such as trends in restaurant searches, the frequency of crashes, and the most common navigation paths. This computation provides valuable information to refine app performance and enhance the user experience.
+6. **Presentation**: Power BI is used to present the insights through various visualizations, such as bar graphs for user time spent on screens, pie charts for feature usage, Sankey diagrams for navigation paths, and notifications for relevant restaurant matches. These visual aids allow the team to quickly interpret the data and act on the insights, improving app performance and personalization for users.
+
+This pipeline offers a detailed understanding of how users interact with RestaU app, identifies pain points like crashes, and delivers tailored insights to improve both user experience and app stability.
+
 ## Description
 
 ### Type 1: What features are causing the app to crash unexpectedly?

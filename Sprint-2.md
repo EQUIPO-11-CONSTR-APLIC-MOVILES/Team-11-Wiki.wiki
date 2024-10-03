@@ -213,7 +213,23 @@
 * Description of singleton design pattern and rationale
 
 ## Diego Ortiz's Contributions
+### MS5
+* Prototype design of restaurant menu and detail.
 
+### MS6
+* Description of navigational patterns.
+
+### MS7
+* Check the value proposal enhancement.
+
+### Sprint 2
+* Rationale of the componentes diagram for Flutter.
+* Development of own business question in pipeline diagram and API
+* Development of Flutter Home scscreen and functionality
+* Development of Flutter Search screen and functionality
+* Development of Flutter Liked screen and functionality
+* Participation in ethics video
+* Description of repository design pattern and rationale
 
 ## Luis Felipe Torres's Contributions
 ### MS5

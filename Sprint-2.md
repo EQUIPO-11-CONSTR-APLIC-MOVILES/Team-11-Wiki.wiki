@@ -326,11 +326,11 @@ This feature improves the user's dining experience by using their personal prefe
 To address this, the following steps are taken:
 
 1. When the user opens the app, their location and ID are sent to the analytics API.
-2. The app retrieves the user's preferred cuisines from the database.
+2. The pipeline retrieves the user's preferred cuisines from the database.
 3. It gathers data on nearby restaurants and their cuisine types.
 4. Convert all entries into Python dictionaries
-5. The app checks for restaurants within 1 km that match the user's preferred cuisines.
-6. If a match is found, the user gets a notification.
+5. It checks for restaurants within 1 km that match the user's preferred cuisines.
+6. If a match is found, the app gets the info to show the user a notification.
 
 This simple process helps users discover new restaurants that fit their tastes, making the app more useful and personalized.
 

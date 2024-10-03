@@ -284,11 +284,28 @@
 
 
 ## Manuela Pacheco Malagón's Constributions
+### MS5
 * Logo Design
-* Development of splash screen, sign up and sign in screens.
+* Development of splash screen, sign up and sign in screens mockups
 * Minor design fixes
 * Selection of fonts
 
+### MS6
+* Definition of fonts on the wiki
+* Added preferences screen to the mockup
+* Redesign of detail screen , detail open, reviews and write reviews screens
+
+### Sprint 2
+
+* Populated Restaurant database
+* Implemented Sign In Screen and User Authentication
+* Implemented Sign Up Screen and User Registration
+* Implemented Preferences Screen and its register on Firebase
+* Description of Repository design pattern in the Kotlin app and rationale
+* Participation on the ethics video
+* Contribution to the kotlin component diagram
+* Analytics for type 2 BQ
+* Contribution to App Report 2
 
 </details>
 

@@ -234,13 +234,12 @@
 ## Luis Felipe Torres's Contributions
 ### MS5
 * Prototype of map screen
+* Logo Design
+* Selection of fonts
 
 ### MS6
 * Review of team's repository with small corrections
 
-### MS7
-* Logo Design
-* Selection of fonts
 
 ### Sprint 2
 * Screen files created

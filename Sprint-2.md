@@ -320,6 +320,20 @@ After gathering the data, we process it by grouping crashes by feature, calculat
 4. Use a dashboard or reporting tool to visualize and analyze crash trends by feature.
 5. Use the analysis to prioritize fixes for the most impactful or frequent crash-causing features.
 
+### Type 2: Is there a new restaurant nearby that matches the user's 'liked' cuisine types?
+
+This feature improves the user's dining experience by using their personal preferences to suggest new restaurants. The app looks for nearby restaurants that match the types of cuisine the user likes, giving personalized recommendations. This helps users try new places while staying within their preferred tastes. The app uses the user's location and past data to send timely notifications, making it easier to find appealing options.
+To address this, the following steps are taken:
+
+1. When the user opens the app, their location and ID are sent to the analytics API.
+2. The app retrieves the user's preferred cuisines from the database.
+3. It gathers data on nearby restaurants and their cuisine types.
+4. Convert all entries into Python dictionaries
+5. The app checks for restaurants within 1 km that match the user's preferred cuisines.
+6. If a match is found, the user gets a notification.
+
+This simple process helps users discover new restaurants that fit their tastes, making the app more useful and personalized.
+
 ### Type 3: What are the screens where the users in average spend the least time weekly?
 For this question, the first layer was the app and the user's interactions with it. Here, raw data was present as the actions taken by the user of entering or leaving a screen. For ingesting this data and take it to processing, we detected lifecycle events in each screen where we acted upon on `Resume` and `Pause` events to react when a user entered or left the screen. With these events, we were able to find the time when the screen was opened and when it was closed and be able to find the time between. For the integration step, we made objects that had the fields determined to be stored in the firestore database `(date, screen, time in seconds, user id)` to transport the data among the app's layers. Then, the object was passed to the firestore API which turned it into their JSON like format. The previous action also transfered the object to firestore (`screen_time_events collection`) which is our document-NoSQL storage layer. For the data computation layer we used a python analytics backend using FASTAPI and SQLAlchemy, and did the following steps.
 1. Gathering the `screen_time_events` collection for average calculations.

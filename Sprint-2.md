@@ -566,6 +566,23 @@ By using the Adapter pattern, the `RestaurantMarkerAdapter` isolates the transfo
 
 [Source (Refactoring Guru)](https://refactoring.guru/design-patterns/adapter)
 
+
+#### Singleton
+![imagen](https://github.com/user-attachments/assets/d5361959-7bef-49ce-9fde-7458d718319f)
+
+The singleton pattern is used for the `UserViewModel`, which also makes `UserRepository` a singleton. This pattern is appropriate in this instance because it garantees the properties regarding the user can only be accessed using the `NavigationScreen`. With this, only one instance of a `User` can exist, therefore their related services are restrained to a single point and can be accessed easily. As the information regarding a `User` can be sensitive, it is better the information can only be accessed through a singleton.
+
+Here is the code of the `NavigationScreen`, that creates a unique instance of `UserViewModel`:
+```
+class NavigatorScreenState extends State<NavigatorScreen> {
+  
+  UserViewModel activeUser = UserViewModel();
+  LogInViewmodel livm = LogInViewmodel();
+  // ...
+}
+```
+By limiting access to the user instance to only the NavigationScreen, all other screens that require user data are forced to reference the same instance, reinforcing data integrity and secure access throughout the application.
+ 
 # Implemented features (IF)
 
 ## a. Functionality that uses at least one sensor in the phone

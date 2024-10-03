@@ -255,6 +255,33 @@
 
 ## Samuel Goncalves Vergara's Contributions
 
+### MS5 
+
+* Prototype of the review screen and write review screen
+* Prototype navigation across screens
+* Add to the prototype the color palette and font styling
+
+### MS6
+
+* Adding the UI prototype to the wiki
+* Add an explanation of half of the Navigational Patterns.
+
+### MS7
+
+* Enhancement of the Navigational Patterns
+
+### Sprint 2
+
+* Help in the development of components diagram.
+* Development in Kotlin of the search screen with all the functions.
+* Development in Kotlin of the voice recognition feature.
+* Development of the for you (recommendations) screen in the HomeScreen.
+* Participation in ethics video.
+* Description of singleton design pattern in the Kotlin app and rationale.
+* Design of own business (Which of the app's features are the most used?) question in pipeline diagram and API.
+* Implementation of all the data collection functions for feature interactions across the app to address the BQ.
+* Implementation of an endpoint in FastAPI to retrieve and process data for feature interactions.
+
 
 ## Manuela Pacheco Malagón's Constributions
 * Logo Design

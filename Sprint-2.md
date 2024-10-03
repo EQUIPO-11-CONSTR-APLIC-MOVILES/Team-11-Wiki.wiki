@@ -278,7 +278,7 @@
 * Development of the for you (recommendations) screen in the HomeScreen.
 * Participation in ethics video.
 * Description of singleton design pattern in the Kotlin app and rationale.
-* Design of own business (Which of the app's features are the most used?) question in pipeline diagram and API.
+* Design of own business question (Which of the app's features are the most used?) in pipeline diagram and API.
 * Implementation of all the data collection functions for feature interactions across the app to address the BQ.
 * Implementation of an endpoint in FastAPI to retrieve and process data for feature interactions.
 

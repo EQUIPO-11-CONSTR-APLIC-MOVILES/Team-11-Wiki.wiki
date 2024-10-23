@@ -1,4 +1,5 @@
 <details close>
+
 <summary>
 # Contributions (Click to open)</summary>
 
@@ -8,6 +9,7 @@
 ## Samuel Goncalves
 ## Manuela Pacheco Malagón
 ## Diego Fernando Ortiz
+
 </details>
 
 # Implemented features

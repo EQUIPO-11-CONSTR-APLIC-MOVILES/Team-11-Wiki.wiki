@@ -80,15 +80,15 @@
 
 ## Flutter
 
-The Flutter application uses Futures as their multi-threading/concurrency strategy. Futures allow the app to continue its main process while another process happens simultaneaously. 
+The Flutter application uses Futures as its multithreading/concurrency strategy. Futures allow the app to continue its main process while another process happens simultaneously.
 
 ![imagen](https://github.com/user-attachments/assets/0915714d-1d0a-4ccc-a21b-02b11ae66e9f)
 
-In the example above we use the FutureBuilder to build the list of all restaurants. As these are fetched from Firebase and this process takes time, the use of Futures allows the page to be loaded as the restaurants are being retrieved and display them as soon as they are available.
+In the example above, we use the FutureBuilder to build the list of all restaurants. As these are fetched from Firebase and this process takes time, the use of Futures allows the page to load while the restaurants are being retrieved, displaying them as soon as they become available.
 
 ![imagen](https://github.com/user-attachments/assets/1f56c49e-16a1-4250-853e-8c213894e797)
 
-The function for getting all restaurants returns a Future list of restaurants, that will be used to load the list.
+The function for retrieving all restaurants returns a Future list of restaurants, which will be used to load the list.
 
 
 # Caching strategy

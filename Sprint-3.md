@@ -16,7 +16,7 @@
 
 # Implemented features
 
-## Sprint 2
+### Sprint 2
 
 1. Use the phone's microphone to listen the users voice to fill the search field with their words when searching for restaurants in the search screen.
 
@@ -42,13 +42,15 @@
 
 12. List of liked restaurants by the user.
 
-13. **Specialized restaurant screen that displays the restaurant's details**
+### Sprint 3
 
-14. **Review list for each restarant that shows a score and description left other users**
+1. **Specialized restaurant screen that displays the restaurant's details**
 
-15. **The option to write a review for a restaurant, leaving a description and a star rating**
+2. **Review list for each restarant that shows a score and description left other users**
 
-16. **A random restaurant screen, that displays the details of one of the restaurants in the database**
+3. **The option to write a review for a restaurant, leaving a description and a star rating**
+
+4. **A random restaurant screen, that displays the details of one of the restaurants in the database**
 
 # Implemented Business Questions (BQ)
 

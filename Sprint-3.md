@@ -40,13 +40,13 @@
 
 12. List of liked restaurants by the user.
 
-**13. Specialized restaurant screen that displays the restaurant's details**
+13. **Specialized restaurant screen that displays the restaurant's details**
 
-**14. Review list for each restarant that shows a score and description left other users**
+14. **Review list for each restarant that shows a score and description left other users**
 
-**15. The option to write a review for a restaurant, leaving a description and a star rating**
+15. **The option to write a review for a restaurant, leaving a description and a star rating**
 
-**16. A random restaurant screen, that displays the details of one of the restaurants in the database**
+16. **A random restaurant screen, that displays the details of one of the restaurants in the database**
 
 # Implemented Business Questions (BQ)
 

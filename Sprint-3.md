@@ -5,6 +5,8 @@
 
 ## Daniel Escalante Perez
 ## Santiago Chamie Rey
+* Implemented write review screen
+* Implemented eventual connectivity strategies for Log In and Register Screen
 ## Luis Felipe Torres
 ## Samuel Goncalves
 ## Manuela Pacheco Malagón

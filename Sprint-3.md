@@ -58,7 +58,7 @@
 
 **Type 2: What restaurant(s) have been the most liked or positively reviewed this week?**
 
-**Type 2: What percentage of the restaurant's in an area has the user left a review in?**
+**Type 2: What percentage of the restaurant's has the user left a review in?**
 
 **Type 3: How often does a user leave a review after using the "randomize restaurant" feature?**
 

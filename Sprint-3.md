@@ -97,3 +97,5 @@ The function for retrieving all restaurants returns a Future list of restaurants
 
 ## Kotlin
 ## Flutter
+
+# Ethics Video

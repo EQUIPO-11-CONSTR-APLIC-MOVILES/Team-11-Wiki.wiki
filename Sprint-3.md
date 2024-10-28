@@ -255,8 +255,8 @@
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will show a message indicating that to send a review they need to connect to the internet.              |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
-| Caching + Retrieving Strategy | ni idea |
-| Storage Type      | ni idea                                   |
+| Caching + Retrieving Strategy | #2 Network only |
+| Storage Type      | ni idea                                  |
 | Stored Data Type  | Review Document                                             |
 
 ### Search Screen
@@ -266,7 +266,7 @@
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will show a message indicating that to log in they must connect to the internet.              |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
-| Caching + Retrieving Strategy | ni idea |
+| Caching + Retrieving Strategy | #2 Network only |
 | Storage Type      | ni idea                                   |
 | Stored Data Type  | User Document                                             |
 
@@ -276,7 +276,7 @@
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will show a message indicating that to register they must connect to the internet.              |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
-| Caching + Retrieving Strategy | ni idea |
+| Caching + Retrieving Strategy | #2 Network only  |
 | Storage Type      | ni idea                                   |
 | Stored Data Type  | User Document                                             |
 

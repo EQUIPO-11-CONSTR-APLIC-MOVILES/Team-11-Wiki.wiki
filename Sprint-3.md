@@ -200,12 +200,21 @@
 
 ## Kotlin
 
+The kotlin app uses 2 concurrency strategies, **multithreading** and **coroutines**. **Coroutines** are blocks of code that run concurrently, which avoids blocking the main thread. However, they are also not bound to any thread, which allows developers to delegate them or parts of them to other threads and take advantage of the benefits of multithreading. Android/Kotlin has 3 threads where coroutines can be delegated, the ´Main´ thread which is in charge of painting the UI and managing user and external events, the ´IO´ thread which is optimized for actions such as network calls or retrieving information from the disk, and the ´Default´ thread which is a heavy thread for long running tasks. We can change coroutines from threads by using the ´Dispatchers´ class in the coroutine creator ´launch´ function. By using all this previously mentioned concepts, we can improve performance significantly and develop tasks concurrently. 
+
+In the following image, the ´sendEvent´ function creates a coroutine in the IO thread.
+
 ![imagen](https://github.com/user-attachments/assets/6af6d2b4-a1f7-4cdb-9015-aab96ad4a663)
+
+In the ´changeCircleRadius´ function, the method creates a coroutine in the Default thread.
 
 ![imagen](https://github.com/user-attachments/assets/10733b8c-f912-4820-85e0-9b3d1159f9e3)
 
+In the following image, the ´launch´ function is changed for the ´async´ method. The async method is a coroutine that returns a defered object, that will adquire a success or failure value in a point forward in time like promises in javascript. 
+
 ![imagen](https://github.com/user-attachments/assets/4a485d5f-e11c-469b-82ea-3d18ef49be4b)
 
+In all the examples, it can be seen the ´viewModelScope´ object which ties all the coroutines to the view model's lifecycle.
 
 ## Flutter
 

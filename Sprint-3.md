@@ -69,6 +69,126 @@
 # Eventual connectivity strategies
 
 ## Kotlin
+
+| Event Description | The user wants to see the restaurant lists in the homescreen but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the restaurant lists but using old locally saved data.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                   |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                              |
+
+---
+
+| Event Description | The user wants to see the restaurant lists in the homescreen for the first time but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| Possible Antipatterns | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message                                        |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                                |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
+| Stored Data Type  | Strings and XML                                                                                                |
+
+---
+
+| Event Description | The user wants to see the restaurant lists in the homescreen for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will reload the screen when detecting connectivity.                                                                         |
+| Possible Antipatterns | #7 Unavailable functionality after connection recovery                                                                            |
+| Caching + Retrieving Strategy | #2 Network only                                                                                                           |
+| Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
+
+---
+
+| Event Description | The user wants to see a random restaurant with no connection.                                       |
+|-------------------|-----------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show a random restaurant but using old locally saved data.                    |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                             |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                         |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                                    |
+
+---
+
+| Event Description | The user opens the app for the first time and wants to see a random restaurant with no connection.  |
+|-------------------|-----------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a generic fallback to notify the solution to the problem                       |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                             |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                    |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                      |
+| Stored Data Type  | Strings and XML                                                                                    |
+
+---
+
+| Event Description | The user wants to see the liked restaurants list but has no internet connection.                   |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the liked list but using old locally saved data.                        |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                             |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache                                         |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                                   |
+
+---
+
+| Event Description | The user wants to see the liked restaurants list when opening the app for the first time but has no internet connection. |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a generic fallback indicating that the user should connect to the internet to see the content        |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                                                   |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                                          |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                            |
+| Stored Data Type  | Strings and XML                                                                                                          |
+
+---
+
+| Event Description | The user wants to see the reviews of a restaurant but has no internet connection.                 |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the reviews but using old locally saved data.                          |
+| Possible Antipatterns | #3 Non-informative message                                                                   |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                       |
+| Stored Data Type  | Review Document, Image files                                                                      |
+
+---
+
+| Event Description | The user wants to like a restaurant but has no internet connection.                               |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| System Response   | The system will like the restaurants through the modification of the cached values. When recovering connectivity, it will commit and pull changes. |
+| Possible Antipatterns | #4 Lost content (Lost functionality)                                                          |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                       |
+| Storage Type      | 1.e. Firestore cache                                                                              |
+| Stored Data Type  | Restaurant Documents, User Document                                                               |
+
+---
+
+| Event Description | The user is in the map screen but has no internet connection.                                      |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the map and restaurants but using old locally saved data.               |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar                                                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                        |
+| Storage Type      | 1.e. Firestore cache, Google Maps cache, 1.d. Image files                                         |
+| Stored Data Type  | Map file, Restaurant Documents, Image files                                                       |
+
+---
+
+| Event Description | The user wants to see the map but has the phone's location feature unavailable.                    |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a generic fallback mentioning that the user needs to have the location feature available to work properly. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar                                                        |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                   |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                     |
+| Stored Data Type  | Strings and XML                                                                                   |
+
+---
+
+| Event Description | The user wants to see the map but has no internet connection.                                      |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| Possible Antipatterns | #4 Lost content                                                                                |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                    |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                     |
+| Stored Data Type  | Strings and XML                                                                                   |
+
+
 ## Flutter
 
 # Local storage strategy

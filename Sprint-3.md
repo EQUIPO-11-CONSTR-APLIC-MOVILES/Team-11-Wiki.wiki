@@ -70,6 +70,8 @@
 
 ## Kotlin
 
+### Home Screen
+
 | Event Description | The user wants to see the restaurant lists in the homescreen but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will still show the restaurant lists but using old locally saved data.              |
@@ -99,6 +101,8 @@
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
 
 ---
+
+### Random Screen
 
 | Event Description | The user wants to see a random restaurant with no connection.                                       |
 |-------------------|-----------------------------------------------------------------------------------------------------|
@@ -130,6 +134,8 @@
 
 ---
 
+### Liked Screen
+
 | Event Description | The user wants to see the liked restaurants list but has no internet connection.                   |
 |-------------------|----------------------------------------------------------------------------------------------------|
 | System Response   | The system will still show the liked list but using old locally saved data.                        |
@@ -159,6 +165,8 @@
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
 
 ---
+
+### Review Screen
 
 | Event Description | The user wants to see the reviews of a restaurant but has no internet connection.                 |
 |-------------------|---------------------------------------------------------------------------------------------------|
@@ -190,6 +198,8 @@
 
 ---
 
+### Restaurant Detail
+
 | Event Description | The user wants to like a restaurant but has no internet connection.                               |
 |-------------------|---------------------------------------------------------------------------------------------------|
 | System Response   | The system will like the restaurants through the modification of the cached values. When recovering connectivity, it will commit and pull changes. |
@@ -199,6 +209,8 @@
 | Stored Data Type  | Restaurant Documents, User Document                                                               |
 
 ---
+
+### Map Screen
 
 | Event Description | The user is in the map screen but has no internet connection.                                      |
 |-------------------|----------------------------------------------------------------------------------------------------|
@@ -230,6 +242,17 @@
 
 
 ## Flutter
+
+### Home Screen
+### Random Screen
+### Liked Screen
+### Review Screen
+### Restaurant Detail
+### Map Screen
+### Write Review Screen
+### Search Screen
+### Log In Screen
+### Register Screen
 
 # Local storage strategy
 

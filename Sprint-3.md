@@ -64,7 +64,7 @@
 
 **Type 4: What common qualities are shared by the restaurants most frequently added to users' favorites?**
 
-**Type 5: In what area are the restaurants that are the most liked and positively reviewed?**
+**Type 5: In what area are the restaurants that are the most liked?**
 
 # Eventual connectivity strategies
 

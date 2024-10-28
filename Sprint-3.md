@@ -120,6 +120,16 @@
 
 ---
 
+| Event Description | The user wants to see a random restaurant for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|-------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will reload the screen when detecting connectivity.                                                                         |
+| Possible Antipatterns | #7 Unavailable functionality after connection recovery                                                                            |
+| Caching + Retrieving Strategy | #2 Network only                                                                                                           |
+| Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
+
+---
+
 | Event Description | The user wants to see the liked restaurants list but has no internet connection.                   |
 |-------------------|----------------------------------------------------------------------------------------------------|
 | System Response   | The system will still show the liked list but using old locally saved data.                        |
@@ -140,6 +150,16 @@
 
 ---
 
+| Event Description | The user wants to see the liked restaurant list for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|-------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will reload the screen when detecting connectivity.                                                                         |
+| Possible Antipatterns | #7 Unavailable functionality after connection recovery                                                                            |
+| Caching + Retrieving Strategy | #2 Network only                                                                                                           |
+| Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
+
+---
+
 | Event Description | The user wants to see the reviews of a restaurant but has no internet connection.                 |
 |-------------------|---------------------------------------------------------------------------------------------------|
 | System Response   | The system will still show the reviews but using old locally saved data.                          |
@@ -147,6 +167,26 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
 | Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                       |
 | Stored Data Type  | Review Document, Image files                                                                      |
+
+---
+
+| Event Description | The user wants to see the reviews list of a restaurant for the first time but has no internet connection. |
+|-------------------|-----------------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a generic fallback indicating that the user should connect to the internet to see the content |
+| Possible Antipatterns | #3 Non-informative message                                                                           |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                          |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                            |
+| Stored Data Type  | Strings and XML                                                                                          |
+
+---
+
+| Event Description | The user wants to see the review list of a restaurant for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|-------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will reload the screen when detecting connectivity.                                                                         |
+| Possible Antipatterns | #7 Unavailable functionality after connection recovery                                                                            |
+| Caching + Retrieving Strategy | #2 Network only                                                                                                           |
+| Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
+| Stored Data Type  | Review Document, Image files                                                                                                          |
 
 ---
 

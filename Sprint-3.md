@@ -200,6 +200,9 @@
 
 ## Kotlin
 
+![imagen](https://github.com/user-attachments/assets/6af6d2b4-a1f7-4cdb-9015-aab96ad4a663)
+
+
 ## Flutter
 
 The Flutter application uses Futures as its multithreading/concurrency strategy. Futures allow the app to continue its main process while another process happens simultaneously.

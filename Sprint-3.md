@@ -10,7 +10,7 @@
 ## Luis Felipe Torres
 ## Samuel Goncalves
 ## Manuela Pacheco Malagón
-## Diego Fernando Ortiz
+## Diego Ortiz
 
 </details>
 

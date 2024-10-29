@@ -253,7 +253,7 @@
 
 | Event Description | The user wants to send a review but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|
-| System Response   | The system will show a message indicating that to send a review they need to connect to the internet.              |
+| System Response   | The system will save the review in cache and send it once it establishes an internet connection             |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
 | Caching + Retrieving Strategy | #2 Network only |
 | Storage Type      | ni idea                                  |

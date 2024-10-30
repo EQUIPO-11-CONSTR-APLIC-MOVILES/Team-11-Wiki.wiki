@@ -289,7 +289,16 @@ In the Flutter implementation of RestaU the local storage strategy is applied th
 
 The main application of this strategy is in the Search feature for saving the recent searches for restaurants of the user. To do so, the search_viewmodel class define a couple of functions that manage this local storing mechanism. The first one this saveLastSearchResults() that after loading and parsing the [SharedPreferences] for the app from disk. Saves a list of strings, represented a list of each id from the lasSearched restaurants by the user to persistent storage in the background. We can appreciate the implementation as following:
 
-``
+```dart
+Future<void> _saveLastSearchResults() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    List<String> idList = _lastSearchResults.map((restaurant) {
+      return restaurant.id.toString();
+    }).toList();
+    await prefs.setStringList('lastSearchResults', idList);
+  }
+
+```
 
 # Multi-threading/concurrency strategy
 

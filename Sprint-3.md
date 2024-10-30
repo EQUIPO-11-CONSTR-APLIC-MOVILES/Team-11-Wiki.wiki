@@ -94,6 +94,7 @@
 | Caching + Retrieving Strategy | #6 Generic fallback                                                                                |
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
 | Stored Data Type  | Strings and XML                                                                                                |
+| Rationale | In this case, a message will be shown to the user given that there is no locally saved data, which makes it impossible to show content, however, a friendly message with a solution will be showcased. |
 
 ---
 
@@ -104,6 +105,7 @@
 | Caching + Retrieving Strategy | #2 Network only                                                                                                           |
 | Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
+| Rationale | When the device recovers connection, the screen reloaded because the user already solved the problem, so the information should be shown, else, the user will think there are more problems and that the app isn't properly handling them. |
 
 ---
 
@@ -116,6 +118,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
 | Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                         |
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                    |
+| Rationale | As with the homescreen, given that there is locally saved data and that restaurant's information rarely expires or changes, it will be valid to show locally saved information to allow the user to have an offline experience. |
 
 ---
 
@@ -126,6 +129,7 @@
 | Caching + Retrieving Strategy | #6 Generic fallback                                                                    |
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                      |
 | Stored Data Type  | Strings and XML                                                                                    |
+| Rationale | Given that there is no locally saved information because it is the first time opening the app, a friendly message will shown with the solution to the problem. There is no way of showing the user the desired content in this point. |
 
 ---
 

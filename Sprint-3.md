@@ -140,7 +140,7 @@
 | Caching + Retrieving Strategy | #2 Network only                                                                                                           |
 | Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
-
+| Rationale | The system needs to recover the functionality after the network is recovered, else it will seem like the suggestion we gave the user in the fallback was invalid. |
 ---
 
 ### Liked Screen
@@ -152,7 +152,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
 | Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache                                         |
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                   |
-
+| Rationale | The liked list is shown without connection given that, when there is no connection, there is a cache of data, so any changes to the list (additions or deletions) will be reflected in cache and then synchronized with the remote firestore server. |
 ---
 
 | Event Description | The user wants to see the liked restaurants list when opening the app for the first time but has no internet connection. |
@@ -162,6 +162,7 @@
 | Caching + Retrieving Strategy | #6 Generic fallback                                                                                          |
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                                            |
 | Stored Data Type  | Strings and XML                                                                                                          |
+| Rationale | At this point, data has not been retrieved, so there is no way to show the user content, that's why a helpful message with the solution is shown. |
 
 ---
 
@@ -172,7 +173,7 @@
 | Caching + Retrieving Strategy | #2 Network only                                                                                                           |
 | Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
-
+| Rationale | Even without closing the app, it needs to show the liked restaurants list when recovering connectivity, else it will seem like the app gave a wrong solution to the problem. |
 ---
 
 ### Review Screen
@@ -184,7 +185,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
 | Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                       |
 | Stored Data Type  | Review Document, Image files                                                                      |
-
+| Rationale | If a user has previously seen a reviews restaurant, he will be able to see them offline due to the cached data, this will let the user still gain insight of the restaurants' quality even when offline. |
 ---
 
 | Event Description | The user wants to see the reviews list of a restaurant for the first time but has no internet connection. |
@@ -194,7 +195,7 @@
 | Caching + Retrieving Strategy | #6 Generic fallback                                                                          |
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                            |
 | Stored Data Type  | Strings and XML                                                                                          |
-
+| Rationale | There is no other solution other than telling the problem with internet connection to the user when there is no saved data and the user is currently offline. |
 ---
 
 | Event Description | The user wants to see the review list of a restaurant for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
@@ -204,6 +205,7 @@
 | Caching + Retrieving Strategy | #2 Network only                                                                                                           |
 | Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
 | Stored Data Type  | Review Document, Image files                                                                                                          |
+| Rationale | When the user solves the connectivity issue, the user should get the desired service, else the app would no be complying with it's purpose. |
 
 ---
 
@@ -228,7 +230,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                        |
 | Storage Type      | 1.e. Firestore cache, Google Maps cache, 1.d. Image files                                         |
 | Stored Data Type  | Map file, Restaurant Documents, Image files                                                       |
-
+| Rationale | If the user is currently in the map, the map information is displayed along with the location of the user, the restaurants and the images the user visited previously. It's logical to keep the information and let the user still use it even though he/she can't load more images or change the location. He/She will be able to use the functionality with the last known location. |
 ---
 
 | Event Description | The user wants to see the map but has the phone's location feature unavailable.                    |
@@ -238,7 +240,7 @@
 | Caching + Retrieving Strategy | #6 Generic fallback                                                                   |
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                     |
 | Stored Data Type  | Strings and XML                                                                                   |
-
+| Rationale | If the user hasn't entered the map, there will be no location loaded. Consequently, the map won't be able to set the information on the nearby restaurants, the functionality would loose it's purpose, that's why a message is shown to the user with a solution. |
 ---
 
 | Event Description | The user wants to see the map but has no internet connection.                                      |
@@ -248,7 +250,7 @@
 | Caching + Retrieving Strategy | #6 Generic fallback                                                                    |
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                     |
 | Stored Data Type  | Strings and XML                                                                                   |
-
+| Rationale | If the user wants to see the map but has no connection, he won't be able to see it because internet is needed for loading the map. If there is no connectivity, the map would be blank and fall on the lost content (map) antipattern, that's why a message with a solution to the problem will be shown. |
 
 ## Flutter
 

@@ -279,6 +279,8 @@ This strategy is appropriate because it allows the user to write and send a revi
 
 This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services.
 
+---
+
 ### Register Screen
 
 | Event Description | The user wants to register but has no internet connection. |

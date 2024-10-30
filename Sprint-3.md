@@ -7,6 +7,10 @@
 ## Santiago Chamie Rey
 * Implemented write review screen
 * Implemented eventual connectivity strategies for Log In and Register Screen
+* Implemented reviewed percentage business question
+* Implemented featured restaurants business question
+* Documented multi-threading strategy for flutter
+* Documented eventual connectivity scenarios for Log In Screen, Register Screen, and Write Review Screen
 ## Luis Felipe Torres
 ## Samuel Goncalves
 ## Manuela Pacheco Malagón
@@ -243,9 +247,8 @@
 
 ## Flutter
 
-### Home Screen
+### Restaurant List
 ### Random Screen
-### Liked Screen
 ### Review Screen
 ### Restaurant Detail
 ### Map Screen

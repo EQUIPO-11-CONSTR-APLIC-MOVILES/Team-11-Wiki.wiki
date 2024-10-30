@@ -259,6 +259,8 @@
 | Storage Type      | 3.e Firebase cache                                  |
 | Stored Data Type  | Review Document                                             |
 
+This strategy is appropriate because it allows the user to write and send a review while offline.
+---
 ### Search Screen
 ### Log In Screen
 
@@ -270,6 +272,8 @@
 | Storage Type      | N/A                                   |
 | Stored Data Type  | User Document                                             |
 
+This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services.
+
 ### Register Screen
 
 | Event Description | The user wants to register but has no internet connection. |
@@ -280,6 +284,9 @@
 | Storage Type      | N/A                                   |
 | Stored Data Type  | User Document                                             |
 
+This strategy is appropriate because a user shouldn't be able to register without accessing the authentication services.
+---
+
 | Event Description | The user registers email and password, loses connection and registers preferences |
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will store the preferences in cache and send them once the device regains connection, the user will be transported to the log in screen.              |
@@ -287,6 +294,9 @@
 | Caching + Retrieving Strategy | #3 Network falling back on cache  |
 | Storage Type      | 3.e Firebase cache                                   |
 | Stored Data Type  | User Document                                             |
+
+This strategy is appropriate because if the regitry credentials have already been checked as valid, the user should be able to continue the register process even if offline.
+---
 
 # Local storage strategy
 

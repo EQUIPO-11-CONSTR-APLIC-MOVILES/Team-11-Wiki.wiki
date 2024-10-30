@@ -263,7 +263,9 @@
 | Stored Data Type  | Review Document                                             |
 
 This strategy is appropriate because it allows the user to write and send a review while offline.
+
 ---
+
 ### Search Screen
 ### Log In Screen
 
@@ -288,6 +290,7 @@ This strategy is appropriate because a user shouldn't be able to log in without 
 | Stored Data Type  | User Document                                             |
 
 This strategy is appropriate because a user shouldn't be able to register without accessing the authentication services.
+
 ---
 
 | Event Description | The user registers email and password, loses connection and registers preferences |
@@ -299,6 +302,7 @@ This strategy is appropriate because a user shouldn't be able to register withou
 | Stored Data Type  | User Document                                             |
 
 This strategy is appropriate because if the regitry credentials have already been checked as valid, the user should be able to continue the register process even if offline.
+
 ---
 
 # Local storage strategy

@@ -83,6 +83,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
 | Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                   |
 | Stored Data Type  | Restaurant Documents, User Document, Image files                                              |
+| Rationale | Given that the restaurant list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the user when there is no connectivity. |
 
 ---
 

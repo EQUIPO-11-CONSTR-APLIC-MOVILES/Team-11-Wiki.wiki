@@ -285,6 +285,12 @@
 ## Kotlin
 ## Flutter
 
+In the Flutter implementation of RestaU the local storage strategy is applied through the shared preferences APIS. SharedPreferences is a simple key-value storage for saving small amounts of data locally on the user's device. It's commonly used for storing user preferences, settings, and other small pieces of persistent data that should be retained across app sessions.
+
+The main application of this strategy is in the Search feature for saving the recent searches for restaurants of the user. To do so, the search_viewmodel class define a couple of functions that manage this local storing mechanism. The first one this saveLastSearchResults() that after loading and parsing the [SharedPreferences] for the app from disk. Saves a list of strings, represented a list of each id from the lasSearched restaurants by the user to persistent storage in the background. We can appreciate the implementation as following:
+
+``
+
 # Multi-threading/concurrency strategy
 
 ## Kotlin

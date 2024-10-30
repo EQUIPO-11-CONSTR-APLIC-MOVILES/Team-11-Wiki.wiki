@@ -256,7 +256,7 @@
 | System Response   | The system will save the review in cache and send it once it establishes an internet connection             |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
 | Caching + Retrieving Strategy | #3 Network falling back on cache |
-| Storage Type      | 1.e Firebase cache                                  |
+| Storage Type      | 3.e Firebase cache                                  |
 | Stored Data Type  | Review Document                                             |
 
 ### Search Screen
@@ -285,7 +285,7 @@
 | System Response   | The system will store the preferences in cache and send them once the device regains connection, the user will be transported to the log in screen.              |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
 | Caching + Retrieving Strategy | #3 Network falling back on cache  |
-| Storage Type      | N/A                                   |
+| Storage Type      | 3.e Firebase cache                                   |
 | Stored Data Type  | User Document                                             |
 
 # Local storage strategy

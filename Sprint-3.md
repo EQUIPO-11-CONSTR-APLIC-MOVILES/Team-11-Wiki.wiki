@@ -255,8 +255,8 @@
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will save the review in cache and send it once it establishes an internet connection             |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
-| Caching + Retrieving Strategy | #2 Network only |
-| Storage Type      | ni idea                                  |
+| Caching + Retrieving Strategy | #3 Network falling back on cache |
+| Storage Type      | 1.e Firebase cache                                  |
 | Stored Data Type  | Review Document                                             |
 
 ### Search Screen
@@ -267,7 +267,7 @@
 | System Response   | The system will show a message indicating that to log in they must connect to the internet.              |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
 | Caching + Retrieving Strategy | #2 Network only |
-| Storage Type      | ni idea                                   |
+| Storage Type      | N/A                                   |
 | Stored Data Type  | User Document                                             |
 
 ### Register Screen
@@ -277,7 +277,15 @@
 | System Response   | The system will show a message indicating that to register they must connect to the internet.              |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
 | Caching + Retrieving Strategy | #2 Network only  |
-| Storage Type      | ni idea                                   |
+| Storage Type      | N/A                                   |
+| Stored Data Type  | User Document                                             |
+
+| Event Description | The user registers email and password, loses connection and registers preferences |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will store the preferences in cache and send them once the device regains connection, the user will be transported to the log in screen.              |
+| Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
+| Caching + Retrieving Strategy | #3 Network falling back on cache  |
+| Storage Type      | N/A                                   |
 | Stored Data Type  | User Document                                             |
 
 # Local storage strategy

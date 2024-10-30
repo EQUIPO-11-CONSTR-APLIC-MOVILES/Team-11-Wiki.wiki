@@ -299,7 +299,28 @@ Future<void> _saveLastSearchResults() async {
   }
 
 ```
+The second function is the related to loading the last search results from the persistent storage, this instruction retrieves a list of ids belonging to the last searched restaurants and then passed as argument to the function that fetch a restaurant by its id to retrieve a Restaurant object. 
 
+```dart
+
+// Cargar resultados recientes desde SharedPreferences
+Future<void> _loadLastSearchResults() async {
+  SharedPreferences prefs = await SharedPreferences.getInstance();
+  List<String>? idList = prefs.getStringList('lastSearchResults');
+  
+  if (idList != null) {
+    // Assuming you have a method to fetch restaurant by id
+    _lastSearchResults = await Future.wait(idList.map((id) async {
+      return await fetchRestaurantById(id);
+    }).toList());
+  } else {
+    _lastSearchResults = [];
+  }
+  
+  notifyListeners();
+}
+
+```
 # Multi-threading/concurrency strategy
 
 ## Kotlin

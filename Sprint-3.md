@@ -3,7 +3,78 @@
 
 # Contributions (Click to open)</summary>
 
-## Daniel Escalante Perez
+<details close>
+<summary>
+
+## Daniel Escalante Perez (Commit comments including every modification in detail, click to see them)</summary>
+
+* Implementation of the SendSearchedCategoriesEvent use case.
+* Inclusion of the SendSearchedCategoriesEvent use case in SearchViewModel.
+* Implementation of the SearchedCategoriesEvent in the SearchScreen.
+* Creation of the SearchedCategoriesEvent in the SearchEvent.
+* Creation of the SearchedCategoriesRepository and it's implementation.
+* Inclusion of new elements in the DI app module.
+* Re organizing use cases.
+* Creation of the LikeDateRestaurantRepository interface and implementation. 
+* Creation of the SendLikeDateRestaurantEvent and its inclusion in the AnalyticsUseCases.
+* Modification of HomeViewModel, HomeScreen, HomeEvent for measuring like events to a restaurant in a date.
+* Inclusion of the new elements in the DI app module.
+* Creation of the review list screen files ReviewListState, ReviewListViewModel, ReviewListScreen and ReviewListEvent.
+* Creation of the ReviewsRepository interface and implementation.
+* Creation of the GetRestaurantsReviews use case and the ReviewsUseCases class.
+* Inclusion in the AppModule for DI.
+* Implementation of StarPicker, ReviewListViewModel, ReviewListEvent, ReviewListScreen, ReviewListEvent.
+* Modification of NoAction for the DynamicTopBar in reviews.
+* Modification of restaurantCard for acting with its id and making of the necessary changes in HomeScreen, LikedScreen, RestaurantsLazyList and SearchScreen
+* Generalization of Star and StarRating for reusabilitiy and modification of the CardMarker as a consequence.
+* Addition of the ReviewListScreen route and include it in the NavGraph.
+* Addition of the restaurantId, authorPFP and date field in the Review model class.
+* Implementation of time spent on the ReviewListScreen
+* Added loading circle and no reviews sign implementation in the ReviewListScreen, ReviewListState and ReviewListViewModel files.
+* Fixing the star selector in ReviewListEvent, ReviewListScreen, ReviewListState and ReviewListViewModel. 
+* Uncommenting of the screen time measurement.
+* Setting the option of defining colors for the stars in the StarRating composable.
+* Merge with develop with the detail screen.
+* Slight visual changes in starRating.
+* Fixing visuals ReviewListScreen.
+* Visual fixes in the map cards and redirection to detail.
+* Configuration of the RandomScreen in the NavGraph.
+* Creation of the RandomEvents
+* Implementation of the RandomScreen and the RandomViewModel.
+* Implementation of the time measurements in the detail screen.
+* Implementation of the Connectivity State functions in NetworkState.kt.
+* Added the HomeScreen generic fallback on connectivity failure.
+* Inclusion of the connectivity logic in the HomeViewModel
+* Factorization of the NoConnection item from HomeScreen.
+* Simplification of the HomeViewModel
+* Implementation of the eventual connectivity in the LikedScreen and LikedViewModel.
+* Simplification of the LikedViewModel connectivity solution.
+* Implementation of eventual connectivity in the ReviewListScreen, ReviewListViewModel and ReviewListState.
+* Modifications to the CardMarker to show a default icon in case of no connectivity.
+* Implementation of eventual connectivity in the MapScreen and MapViewModel.
+* Fix of NetworkState bug on the MapScreen.
+* Slight modification to the RestaurantCard, RestaurantsLazyList, HomeScreen, LikedScreen, HomeViewModel and LikedViewModel to reload images on network connectivity which was missing in previous commits.
+* Inclusion of the retrofit library
+* Creation of the AnalyticsAPI, AnalyticsRepository, AnalyticsRepositoryImpl. 
+* Respective modifications in the DI app module.
+* Creation of the GetLikeReviewWeek
+* Creation of GetFeaturedArray
+* Inclusion of GetFeaturedArray in the RestaurantUseCases
+* Inclusion of GetLikeReviewWeek in the AnalyticsUseCases.
+* Modification of the HomeScreen, HomeState, HomeViewModel and RestaurantCard, RestaurantsLazyList for implementing the BQ's visualization.
+* Creation of the RestaurantData DTO for the BQ's information.
+* Addition of the percentage completion business question in the AnalyticsAPI, AnalyticsRepository, AnalyticsRepositoryImpl
+* Creation of the GetPercentageCompletion and inclusion in the AnalyticsUseCases.
+* Corresponding changes in the AppModule.
+* Creation of the completion percentage in the HomeScreen, HomeViewModel and RestaurantsLazyList.
+* Writing of eventual connectivity scenarios
+* Writing of the kotlin concurrency strategy
+* Writing of the kotlin cache strategy
+* Changes in MapScreen, MapViewModel and NavGraph to create a shared viewmodel across all map screen stack entries.
+* Participation in the ethics video.
+
+</details>
+
 ## Santiago Chamie Rey
 * Implemented write review screen
 * Implemented eventual connectivity strategies for Log In and Register Screen

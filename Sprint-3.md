@@ -339,8 +339,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back on cache |
 | Storage Type      | 3.e Firebase cache                                  |
 | Stored Data Type  | Review Document                                             |
-
-This strategy is appropriate because it allows the user to write and send a review while offline.
+| Rationale |This strategy is appropriate because it allows the user to write and send a review while offline.|
 
 ---
 
@@ -354,8 +353,7 @@ This strategy is appropriate because it allows the user to write and send a revi
 | Caching + Retrieving Strategy | #2 Network only |
 | Storage Type      | N/A                                   |
 | Stored Data Type  | User Document                                             |
-
-This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services.
+| Rationale |This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services.|
 
 ---
 
@@ -368,8 +366,7 @@ This strategy is appropriate because a user shouldn't be able to log in without 
 | Caching + Retrieving Strategy | #2 Network only  |
 | Storage Type      | N/A                                   |
 | Stored Data Type  | User Document                                             |
-
-This strategy is appropriate because a user shouldn't be able to register without accessing the authentication services.
+| Rationale |This strategy is appropriate because a user shouldn't be able to register without accessing the authentication services.|
 
 ---
 
@@ -380,8 +377,7 @@ This strategy is appropriate because a user shouldn't be able to register withou
 | Caching + Retrieving Strategy | #3 Network falling back on cache  |
 | Storage Type      | 3.e Firebase cache                                   |
 | Stored Data Type  | User Document                                             |
-
-This strategy is appropriate because if the regitry credentials have already been checked as valid, the user should be able to continue the register process even if offline.
+| Rationale |This strategy is appropriate because if the regitry credentials have already been checked as valid, the user should be able to continue the register process even if offline. |
 
 ---
 

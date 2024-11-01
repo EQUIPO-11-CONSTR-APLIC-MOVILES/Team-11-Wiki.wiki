@@ -82,6 +82,7 @@
 * Implemented featured restaurants business question
 * Documented multi-threading strategy for flutter
 * Documented eventual connectivity scenarios for Log In Screen, Register Screen, and Write Review Screen
+* Implemented caching strategy for loading images in flutter
 ## Luis Felipe Torres
 * Implemented review list screen
 * Implemented eventual connectivity strategies for Map Screen

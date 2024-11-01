@@ -345,7 +345,16 @@
 | Stored Data Type  | N/A                                                                                    |
 | Rationale | Since the map functionality requires real-time connectivity to retrieve restaurants, the system will avoid showing an incomplete or non-functional map by displaying a clear message to the user. This avoids the lost content antipattern by informing the user that the map is not usable offline. |
 
+### Review List Screen
 
+| Event Description | The user wants to see the list of reviews but has no internet connection. |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will display a screen stating "Internet connection is required to see reviews" to inform the user of the connectivity need. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar                                                         |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                    |
+| Storage Type      | N/A                                                       |
+| Stored Data Type  | N/A                                                                                    |
+| Rationale | Since the review list functionality requires connectivity to retrieve reviews, the system will avoid showing an incomplete or non-functional list by displaying a clear message to the user. This avoids the lost content antipattern by informing the user that the review list is not usable offline. |
 
 ### Write Review Screen
 

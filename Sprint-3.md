@@ -84,9 +84,11 @@
 * Documented eventual connectivity scenarios for Log In Screen, Register Screen, and Write Review Screen
 * Implemented caching strategy for loading images in flutter
 ## Luis Felipe Torres
+* Implemented random restaurant screen
 * Implemented review list screen
 * Implemented eventual connectivity strategies for Map Screen
 * Fixed restaurant-cuisined based recomendations business question
+* Connected the map screen with the restaurant detail screen
 * Documented caching strategy for flutter
 * Documented eventual connectivity scenarios for Map Screen and Review List Screen
 ## Samuel Goncalves

@@ -90,7 +90,7 @@
 * Fixed restaurant-cuisined based recomendations business question
 * Connected the map screen with the restaurant detail screen
 * Documented caching strategy for flutter
-* Documented eventual connectivity scenarios for Map Screen and Review List Screen
+* Documented eventual connectivity scenarios for Map Screen, Review List Screen, Random restaurant Screen
 ## Samuel Goncalves
 ## Manuela Pacheco Malagón
 ## Diego Ortiz
@@ -335,6 +335,16 @@
 
 ### Restaurant List
 ### Random Screen
+
+| Event Description | The user wants to see a random restaurant but has no internet connection. |
+|-------------------|---------------------------------------------------------------------------|
+| System Response   | The system will show a message indicating that internet connection is required to view the random restaurant. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message, #5 Unavailable Functionality after Connection Recovery |
+| Caching + Retrieving Strategy | #6 Generic fallback |
+| Storage Type      | N/A |
+| Stored Data Type  | N/A |
+| Rationale | Since the random restaurant functionality requires connectivity to retrieve a restaurant, the system will avoid showing an incomplete or non-functional screen by displaying a clear message to the user. This avoids the lost content antipattern by informing the user that the random restaurant is not usable offline. |
+
 ### Review Screen
 ### Restaurant Detail
 ### Map Screen

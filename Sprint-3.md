@@ -330,6 +330,18 @@
 ### Review Screen
 ### Restaurant Detail
 ### Map Screen
+
+| Event Description | The user is on the map screen but has no internet connection. |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will display a screen stating "Internet connection is required to use the map" to inform the user of the connectivity need. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar                                                         |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                    |
+| Storage Type      | N/A                                                       |
+| Stored Data Type  | N/A                                                                                    |
+| Rationale | Since the map functionality requires real-time connectivity to retrieve restaurants, the system will avoid showing an incomplete or non-functional map by displaying a clear message to the user. This avoids the lost content antipattern by informing the user that the map is not usable offline. |
+
+
+
 ### Write Review Screen
 
 | Event Description | The user wants to send a review but has no internet connection. |

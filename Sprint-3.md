@@ -360,7 +360,7 @@
 
 | Event Description | The user wants to send a review but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|
-| System Response   | The system will save the review in cache and send it once it establishes an internet connection             |
+| System Response   | The system will save the review in cache and send it once it establishes an internet connection, a message will be shown indicating that the review was saved and will be sent when internet access is regained.         |
 | Possible Antipatterns | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery                |
 | Caching + Retrieving Strategy | #3 Network falling back on cache |
 | Storage Type      | 3.e Firebase cache                                  |

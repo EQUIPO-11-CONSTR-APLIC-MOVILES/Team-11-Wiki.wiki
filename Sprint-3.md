@@ -493,4 +493,34 @@ The previous image illustrates the process where in line 194, the cache is check
 
 ## Flutter
 
+The caching strategy involves saving images of restaurants using the `cached_network_image` package, which leverages local storage to keep downloaded images accessible offline. When an image is requested, it checks for a local copy of the restaurant image; if available, it serves the cached version, reducing redundant network calls and enhancing load speeds. If a cached copy does not exist, the image is downloaded, displayed, and stored in cache for future use. This setup is optimized for offline accessibility and efficient loading, reducing network usage for frequently requested restaurant images.
+
+This can be seen in the following code:
+
+```dart
+class CustomCacheManager extends BaseCacheManager {
+  static const key = "customCache";
+
+  CustomCacheManager()
+      : super(
+          key,
+          maxAgeCacheObject: Duration(days: 7), 
+          maxNrOfCacheObjects: 100,
+        );
+}
+```
+This class creates a cache manager that will store up to 100 images for a maximum of 7 days.
+```dart
+CachedNetworkImage(
+  imageUrl: restaurant['imageUrl'],
+  cacheManager: CustomCacheManager(),
+  placeholder: (context, url) => CircularProgressIndicator(),
+  errorWidget: (context, url, error) => Icon(Icons.error),
+)
+```
+This code snippet displays the image, first checking if it’s in cache; if not, it retrieves the image from `imageUrl` or shows a circular progress indicator while loading.
+
+This approach significantly improves restaurant image loading times, allowing the app to handle high-frequency image requests with reduced latency and less network dependency.
+
+
 # Ethics Video

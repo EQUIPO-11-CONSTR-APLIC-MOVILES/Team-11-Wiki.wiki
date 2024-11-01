@@ -83,6 +83,11 @@
 * Documented multi-threading strategy for flutter
 * Documented eventual connectivity scenarios for Log In Screen, Register Screen, and Write Review Screen
 ## Luis Felipe Torres
+* Implemented review list screen
+* Implemented eventual connectivity strategies for Map Screen
+* Fixed restaurant-cuisined based recomendations business question
+* Documented caching strategy for flutter
+* Documented eventual connectivity scenarios for Map Screen and Review List Screen
 ## Samuel Goncalves
 ## Manuela Pacheco Malagón
 ## Diego Ortiz

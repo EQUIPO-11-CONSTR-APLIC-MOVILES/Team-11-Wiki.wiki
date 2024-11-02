@@ -357,7 +357,6 @@
 | Stored Data Type  | Restaurant Documents, User Document
 | Rationale | Since the likes are saved in the user document and this is stored in the Firestore, that requieres connection to retrieve data, to avoid the loss of content we save the liked restaurant in the cache record and then, when connection is restored, we commit it to the backlog store.|                                                               |
 
-
 | Event Description | The user wants to access the restaurant location but lacks internet connection.                               |
 |-------------------|---------------------------------------------------------------------------------------------------|
 | System Response   | The system will notify the users that the device is not connected to internet so they shall try later.  |
@@ -402,6 +401,16 @@
 ---
 
 ### Search Screen
+
+| Event Description | The user wants to search a restaurant but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the restaurant that match the search query but using old locally saved data.              |
+| Possible Antipatterns | #4 Lost content,  #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache.                                   |
+| Stored Data Type  | Restaurant Documents                                              |
+| Rationale | The search procedure will be executed over the restaurants list saved in the cache storage. |
+
 ### Log In Screen
 
 | Event Description | The user wants to log in but has no internet connection. |

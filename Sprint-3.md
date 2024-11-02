@@ -348,13 +348,21 @@
 ### Review Screen
 ### Restaurant Detail
 
+| Event Description | The user liked a restaurant but lacks internet connection.                               |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| System Response   | The system will update restaurant preferences by modifying cached values, as soon as connectivity is restored, it will synchronize the changes. |
+| Possible Antipatterns | #4 Lost content                                                          |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                       |
+| Storage Type      | 1.e. Firestore cache                                                                              |
+| Stored Data Type  | Restaurant Documents, User Document
+| Rationale | Since the likes are saved in the user document and this is stored in the Firestore, that requieres connection to retrieve data, to avoid the loss of content we save the liked restaurant in the cache record and then, when connection is restored, we commit it to the backlog store.|                                                               |
 
 
-| Event Description | The user wants to like a acces the restaurant location but lacks internet connection.                               |
+| Event Description | The user wants to access the restaurant location but lacks internet connection.                               |
 |-------------------|---------------------------------------------------------------------------------------------------|
 | System Response   | The system will notify the users that the device is not connected to internet so they shall try later.  |
 | Possible Antipatterns | #6 Redirection without connectivity check                                                          |
-| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                       |
+| Caching + Retrieving Strategy | #2 Network only                     |
 | Storage Type      | N/A                                                                              |
 | Stored Data Type  | N/A                                                               |
 | Rationale | Since the location is feature managed by the Google Maps application, it needs full time connection in order to fetch and retrieve the location by the coordinates passed by parameter. To avoid redirection without connectivity we deny the access to the user to this feature and suggest him to get connected to internet. |

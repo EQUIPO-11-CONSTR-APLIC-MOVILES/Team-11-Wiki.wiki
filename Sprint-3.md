@@ -347,6 +347,17 @@
 
 ### Review Screen
 ### Restaurant Detail
+
+
+
+| Event Description | The user wants to like a acces the restaurant location but lacks internet connection.                               |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| System Response   | The system will notify the users that the device is not connected to internet so they shall try later.  |
+| Possible Antipatterns | #6 Redirection without connectivity check                                                          |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                       |
+| Storage Type      | N/A                                                                              |
+| Stored Data Type  | N/A                                                               |
+| Rationale | Since the location is feature managed by the Google Maps application, it needs full time connection in order to fetch and retrieve the location by the coordinates passed by parameter. To avoid redirection without connectivity we deny the access to the user to this feature and suggest him to get connected to internet. |
 ### Map Screen
 
 | Event Description | The user is on the map screen but has no internet connection. |

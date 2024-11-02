@@ -334,6 +334,16 @@
 ## Flutter
 
 ### Restaurant List
+
+| Event Description | The user wants to see the restaurant lists in the homescreen but lacks internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the restaurant listsusing the last locally saved data.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache.                                   |
+| Stored Data Type  | Restaurant Documents                                            |
+| Rationale |Since the restaurant list is unlikely to change frequently and the data rarely expires, it makes sense to display this publicly stored local data to the user when there is no connectivity. |
+
 ### Random Screen
 
 | Event Description | The user wants to see a random restaurant but has no internet connection. |

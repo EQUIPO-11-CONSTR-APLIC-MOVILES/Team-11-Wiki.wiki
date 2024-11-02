@@ -137,7 +137,7 @@
 
 # Implemented Business Questions (BQ)
 
-**Type 1: What is the number of Android downloads of our app in the last week? (CAMBIAR)**
+**Type 1: What is the number of users per device model?**
 
 **Type 2: What restaurant(s) have been the most liked or positively reviewed this week?**
 
@@ -536,7 +536,7 @@ The function for retrieving all restaurants returns a Future list of restaurants
 
 ## Kotlin
 
-As a cache strategy, we decided to use a hashmap to store the bitmaps that were retrieved from the network when showing a restaurant's card when clicking a pin in the map. When pressing a pin, if an image is not in the hashmap contained in the state, it is retrieved from the remote firebase storage, if it is, it is simply shown to the user. With this bitmap hashmap, the user will experience less delays when opening a card and observing the related image and resources for making network requests saved, instead of making constant calls to the remote server. This cache is persistent per session given that it is memory cache stored in the map's view model (scoped in the `NavGraph`, which is disposed when the app is closed), when the viewmodel is disposed, this cache will be cleared. 
+As a cache strategy, we decided to use a hashmap to store the bitmaps that were retrieved from the network when showing a restaurant's card when clicking a pin in the map. When pressing a pin, if an image is not in the hashmap contained in the state, it is retrieved from the remote firebase storage, if it is, it is simply shown to the user. With this bitmap hashmap, the user will experience less delays when opening a card and observing the related image and resources for making network requests saved, instead of making constant calls to the remote server. This cache is persistent per session given that it is a memory cache stored in the map's view model, when the viewmodel is disposed, this cache will be cleared. 
 
 ![imagen](https://github.com/user-attachments/assets/47f6eb42-00d7-471a-b2a6-95c7bc6c08fb)
 

@@ -487,6 +487,45 @@
 ![imagen](https://github.com/user-attachments/assets/11bcaa35-6fd1-44a0-a37c-ff356cdc2fd7)
 
 ## Kotlin
+
+In RestaU, DataStore is used as a local storage strategy to save recently visited restaurants. DataStore is ideal for handling small datasets asynchronously and securely, improving concurrency and access compared to alternatives like SharedPreferences.
+
+<img src="https://github.com/user-attachments/assets/87c66f94-e2cd-410e-8040-64f928cf52f3" alt="restaurecent" width="300">
+
+The implementation centers around the RecentsRepository interface, which defines two main methods: saveRecentsEntry, to store a set of restaurants, and readRecentsEntry, which returns a reactive data flow (Flow) of these entries. Since DataStore only supports key-value pairs, the Restaurant objects are serialized to JSON with Gson before storing and deserialized when reading. This approach efficiently manages complex objects like Restaurant.
+
+```kotlin
+override suspend fun saveRecentsEntry(recents: Set<Restaurant>) {
+    val json = gson.toJson(recents)
+    context.datastore.edit { settings ->
+        settings[PreferenceKeys.RECENTS_ENTRY] = json
+    }
+}
+```
+```kotlin
+override fun readRecentsEntry(): Flow<Set<Restaurant>> {
+        return context.datastore.data.map { preferences ->
+            val json = preferences[PreferenceKeys.RECENTS_ENTRY] ?: ""
+            if (json.isNotEmpty()) {
+                val type = object : TypeToken<Set<Restaurant>>() {}.type
+                gson.fromJson(json, type)
+            } else {
+                emptySet()
+            }
+        }
+    }
+```
+
+A unique key (RECENTS_ENTRY) is defined in PreferenceKeys to identify recent restaurant data. This key ensures unique storage in DataStore, avoiding access conflicts. The Context.datastore extension enables DataStore to be accessible throughout the app via context, standardizing usage and simplifying data management.
+
+```kotlin
+private object PreferenceKeys {
+    val RECENTS_ENTRY = stringPreferencesKey(Constants.RECENTS_ENTRY)
+}
+```
+
+DataStore was chosen over a local database like Room due to its lightweight nature and efficiency for handling small, key-value-based datasets, such as recently visited restaurants. Unlike Room, which is better suited for more complex, relational data structures, DataStore offers simpler setup and faster access for small data without the need for complex querying. Additionally, DataStore integrates seamlessly with Kotlin coroutines and flows, making it ideal for reactive and asynchronous data handling, which enhances performance and responsiveness in the app's user experience.
+
 ## Flutter
 
 In the Flutter implementation of RestaU the local storage strategy is applied through the shared preferences APIS. SharedPreferences is a simple key-value storage for saving small amounts of data locally on the user's device. It's commonly used for storing user preferences, settings, and other small pieces of persistent data that should be retained across app sessions.

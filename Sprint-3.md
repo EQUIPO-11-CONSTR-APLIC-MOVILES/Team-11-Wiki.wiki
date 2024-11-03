@@ -154,7 +154,7 @@
 ## Kotlin
 
 ### Sign In Screen
-| Event Description | The user wants to sign up but has no internet connection. |
+| Event Description | The user wants to sign in but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|
 | System Response   | The system will notify the user to sign-in later with connection.              |
 | Possible Antipatterns | #1 Blocked Application, #3 Non-informative message                        |

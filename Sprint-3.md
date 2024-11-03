@@ -460,6 +460,8 @@
 
 # Local storage strategy
 
+![imagen](https://github.com/user-attachments/assets/11bcaa35-6fd1-44a0-a37c-ff356cdc2fd7)
+
 ## Kotlin
 ## Flutter
 

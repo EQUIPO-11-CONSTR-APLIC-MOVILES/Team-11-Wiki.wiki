@@ -257,6 +257,41 @@
 | Rationale | The system needs to recover the functionality after the network is recovered, else it will seem like the suggestion we gave the user in the fallback was invalid. |
 ---
 
+### Search Screen
+
+| Event Description | The user wants to search for a restaurant by name or category in the Search Screen but does not have an internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the filter restaurants when the users type in the input but using old locally saved data.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                   |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                              |
+| Rationale | Given that the restaurant list (to filter, all the restaurant list is needed) is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the user when there is no connectivity. |
+
+---
+
+| Event Description | The user wants to search for a restaurant by name or category in the Search Screen for the first time but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| Possible Antipatterns | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message                                        |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                                |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
+| Stored Data Type  | Strings and XML                                                                                                |
+| Rationale | In this case, a message will be shown to the user given that there is no locally saved data, which makes it impossible to show content, however, a friendly message with a solution will be showcased. |
+
+---
+
+| Event Description | The user wants to search for a restaurant by name or category in the Search Screen for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will reload the screen when detecting connectivity.                                                                         |
+| Possible Antipatterns | #7 Unavailable functionality after connection recovery                                                                            |
+| Caching + Retrieving Strategy | #2 Network only                                                                                                           |
+| Storage Type      | 1.e. Firestore NoSQL Document DB, Firebase Storage file system                                                                        |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                                                                      |
+| Rationale | When the device recovers connection, the screen reloaded because the user already solved the problem, so the information should be shown, else, the user will think there are more problems and that the app isn't properly handling them. |
+
+---
+
 ### Liked Screen
 
 | Event Description | The user wants to see the liked restaurants list but has no internet connection.                   |

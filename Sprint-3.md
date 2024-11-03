@@ -165,6 +165,17 @@
 
 ---
 
+| Event Description | The user wants to sign in and looses connectivity while the app is checking their credentials. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will notify the user there was an error connecting to the server.         |
+| Possible Antipatterns | #1 Blocked Application, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | N/A |
+| Storage Type      | N/A                                |
+| Stored Data Type  | N/A                                            |
+| Rationale | Since sign-in relies on live server access to verify credentials, a sudden loss of connectivity prevents the app from completing the authentication. By clearly notifying the user of the connectivity issue, the app avoids confusion and sets expectations for retrying the action. This approach improves the user experience by providing specific information about the error and reducing the frustration of unclear or stalled processes. |
+
+---
+
 ### Sign Up Screen
 | Event Description | The user wants to sign up but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|

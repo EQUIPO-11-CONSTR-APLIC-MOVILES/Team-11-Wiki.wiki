@@ -152,6 +152,19 @@
 # Eventual connectivity strategies
 
 ## Kotlin
+
+### Sign In Screen
+| Event Description | The user wants to sign up but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will notify the user to sign-in later with connection.              |
+| Possible Antipatterns | #1 Blocked Application, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | N/A |
+| Storage Type      | N/A                                |
+| Stored Data Type  | N/A                                            |
+| Rationale | Signing in requires real-time server authentication to validate user credentials, making an internet connection essential. To prevent user frustration from unsuccessful attempts, the system promptly informs the user to try again when online. This clear messaging reduces confusion and ensures data security, as caching sign-in credentials without connectivity could risk incomplete authentication and user privacy. |
+
+---
+
 ### Sign Up Screen
 | Event Description | The user wants to sign up but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|

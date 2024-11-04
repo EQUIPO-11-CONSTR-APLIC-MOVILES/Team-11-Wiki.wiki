@@ -87,6 +87,7 @@
 * Implemented random restaurant screen
 * Implemented review list screen
 * Implemented eventual connectivity strategies for Map Screen
+* Implemented business question: How often does a user leave a review after using the "randomize restaurant" feature?
 * Fixed restaurant-cuisined based recomendations business question
 * Connected the map screen with the restaurant detail screen
 * Documented caching strategy for flutter
@@ -474,14 +475,23 @@
 
 | Event Description | The user wants to see a random restaurant but has no internet connection. |
 |-------------------|---------------------------------------------------------------------------|
-| System Response   | The system will show a message indicating that internet connection is required to view the random restaurant. |
-| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message, #5 Unavailable Functionality after Connection Recovery |
-| Caching + Retrieving Strategy | #6 Generic fallback |
-| Storage Type      | N/A |
-| Stored Data Type  | N/A |
-| Rationale | Since the random restaurant functionality requires connectivity to retrieve a restaurant, the system will avoid showing an incomplete or non-functional screen by displaying a clear message to the user. This avoids the lost content antipattern by informing the user that the random restaurant is not usable offline. |
+| System Response   | If restaurants have been previously loaded, the system will show a random restaurant using the last locally saved data. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache.                                   |
+| Stored Data Type  | Restaurant Documents                                            |
+| Rationale | Since the restaurant list is unlikely to change frequently and the data rarely expires, it makes sense to display this publicly stored local data to the user when there is no connectivity. |
 
 ### Review Screen
+
+| Event Description | The user wants to see the reviews of a restaurant but lacks internet connection. |
+|-------------------|---------------------------------------------------------------------------|
+| System Response   | The system will still show the reviews using the last locally saved data. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache.                                   |
+| Stored Data Type  | Review Documents                                            |
+| Rationale | Since the reviews are unlikely to change frequently and the data rarely expires, it makes sense to display this publicly stored local data to the user when there is no connectivity. |
 ### Restaurant Detail
 
 | Event Description | The user liked a restaurant but lacks internet connection.                               |

@@ -358,6 +358,30 @@
 
 ---
 
+### Review Creation Screen
+
+| Event Description | The user wants to create a Review but does not have an internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will display a message and save the review in the Firebase cache so the user does not lose the review they wrote. The review will be saved automatically once the internet connection is restored.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache.                                   |
+| Stored Data Type  | Reviews Documents, User Document, Image files                                              |
+| Rationale | For the user, it would be very frustrating if, after writing the review, it wasn’t saved due to an internet issue. This is why this strategy is used. Additionally, a clear and friendly message is displayed to inform the user that there is no connection, but their review will be saved and sent once the connection is restored. |
+
+---
+
+| Event Description | The user wants to create a Review but does not have an internet connection and closes the app. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will display a message and save the review in the Firebase cache so the user does not lose the review they wrote. The review will be saved automatically once the internet connection is restored, even if they close the app. |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network                                                                                |
+| Storage Type      | 1.e. Firestore cache.                                                                  |
+| Stored Data Type  | Reviews Documents, User Document, Image files                                                                  |
+| Rationale | When the user, after writing the review and seeing the message that there is no internet and that their review will be sent once the connection is restored, regains connection, they might close the app. Therefore, the review cannot be lost under any circumstances. By using the Firebase cache, even if the app is closed, the review will be stored in the cache and will be sent once the connection is restored. |
+
+---
+
 ### Restaurant Detail
 
 | Event Description | The user wants to like a restaurant but has no internet connection.                               |

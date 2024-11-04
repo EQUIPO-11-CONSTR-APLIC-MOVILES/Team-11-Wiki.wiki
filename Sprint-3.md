@@ -579,7 +579,7 @@
 | Caching + Retrieving Strategy | #3 Network falling back on cache  |
 | Storage Type      | 3.e Firebase cache                                   |
 | Stored Data Type  | User Document                                             |
-| Rationale |This strategy is appropriate because if the regitry credentials have already been checked as valid, the user should be able to continue the register process even if offline. |
+| Rationale |This strategy is appropriate because if the registry credentials have already been checked as valid, the user should be able to continue the register process even if offline. |
 
 ---
 

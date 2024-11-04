@@ -522,6 +522,15 @@
 | Stored Data Type  | N/A                                                                                    |
 | Rationale | Since the map functionality requires real-time connectivity to retrieve restaurants, the system will avoid showing an incomplete or non-functional map by displaying a clear message to the user. This avoids the lost content antipattern by informing the user that the map is not usable offline. |
 
+| Event Description | The user is on the map screen, had no internet connection, but later got connection. |
+|-------------------|----------------------------------------------------------------------------------------------------|
+| System Response   | The system will reload the map and display the restaurants once the connection is restored. |
+| Possible Antipatterns | #7 Unavailable functionality after connection recovery                                        |
+| Caching + Retrieving Strategy | #2 Network only                                                                      |
+| Storage Type      | N/A                                                                                               |
+| Stored Data Type  | N/A                                                                                               |
+| Rationale | When the device regains connectivity, the map should reload to show the updated information, ensuring the user gets the desired service. |
+
 ### Write Review Screen
 
 | Event Description | The user wants to send a review but has no internet connection. |

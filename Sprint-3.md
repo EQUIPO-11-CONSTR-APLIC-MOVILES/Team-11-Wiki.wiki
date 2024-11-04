@@ -741,4 +741,4 @@ This code snippet displays the image, first checking if it’s in cache; if not,
 This approach significantly improves restaurant image loading times, allowing the app to handle high-frequency image requests with reduced latency and less network dependency.
 
 
-# Ethics Video
+# [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/s_chamie_uniandes_edu_co/EXFZyxAApXZPp2NNgN68iRcBmOO7bjuyAAa2UsjvqtUiVg?e=xZ1EkP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)

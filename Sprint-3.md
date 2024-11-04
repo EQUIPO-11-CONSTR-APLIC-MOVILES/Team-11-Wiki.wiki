@@ -392,8 +392,17 @@
 | Rationale | When the user, after writing the review and seeing the message that there is no internet and that their review will be sent once the connection is restored, regains connection, they might close the app. Therefore, the review cannot be lost under any circumstances. By using the Firebase cache, even if the app is closed, the review will be stored in the cache and will be sent once the connection is restored. |
 
 ---
-
 ### Restaurant Detail
+| Event Description | The user wants to see a restaurant detail but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the restaurant detail but using old locally saved data.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response, #1 Cache falling back to network |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                   |
+| Stored Data Type  | Restaurant Documents, User Document, Image files                                              |
+| Rationale | Given that the restaurant detail is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the user when there is no connectivity. |
+
+---
 
 | Event Description | The user wants to like a restaurant but has no internet connection.                               |
 |-------------------|---------------------------------------------------------------------------------------------------|
@@ -402,6 +411,18 @@
 | Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                       |
 | Storage Type      | 1.e. Firestore cache                                                                              |
 | Stored Data Type  | Restaurant Documents, User Document                                                               |
+
+---
+
+| Event Description | The user wants to see the restaurant location on google maps but has no connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show a toast message explaining the user cannot be redirected due to no connection.             |
+| Possible Antipatterns | #6 Redirection without connectivity check                     |
+| Caching + Retrieving Strategy | N/A |
+| Storage Type      | N/A                                  |
+| Stored Data Type  | N/A                                          |
+| Rationale | Displaying a clear message about the lack of connectivity ensures that the user understands why they cannot access the map. Without this message, the user might assume a technical issue rather than a connectivity problem. This approach improves user experience by preventing failed redirection attempts and providing feedback that explains the need for internet access to view location details on Google Maps. |
+
 
 ---
 

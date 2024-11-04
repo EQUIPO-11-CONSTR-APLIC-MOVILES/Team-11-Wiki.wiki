@@ -188,6 +188,17 @@
 
 ---
 
+### Preferences Screen
+
+| Event Description | The user signed up successfully but looses internet access in the preferences screen                             |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| System Response   | The system will set the preferences through the modification of the cached values. When recovering connectivity, it will commit and pull changes. |
+| Possible Antipatterns | #4 Lost content (Lost functionality)                                                          |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response                       |
+| Storage Type      | 1.e. Firestore cache                                                                              |
+| Stored Data Type  | User Document                                                               |
+
+---
 ### Home Screen
 
 | Event Description | The user wants to see the restaurant lists in the homescreen but has no internet connection. |

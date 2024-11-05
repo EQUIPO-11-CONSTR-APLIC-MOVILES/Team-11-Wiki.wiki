@@ -105,6 +105,10 @@
 * Help in the implementation of the BQ: What is the number of users per device model?
 ## Manuela Pacheco Malagón
 ## Diego Ortiz
+* Restaurant detail screen
+* Eventual connectivity for restaurant list, search screen and restaurant detail 
+* Ethics video section
+* Local storage strategy implementation in flutter 
 
 </details>
 

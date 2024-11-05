@@ -93,6 +93,16 @@
 * Documented caching strategy for flutter
 * Documented eventual connectivity scenarios for Map Screen, Review List Screen, Random restaurant Screen
 ## Samuel Goncalves
+* Implemented write review screen in Kotlin
+* Implemented eventual connectivity strategies for Search Screen
+* Implemented eventual connectivity strategies for Random Restaurant Screen
+* Implemented eventual connectivity strategies for Write Review Screen
+* Implemented local storage strategy for recent restaurants in Kotlin
+* Documented local storage strategy for Kotlin
+* Documented eventual connectivity scenarios for Write review Screen and Search Screen
+* Implemented the BQ: In what area are the restaurants that are the most liked?
+* Creation of the graphs in the dashboard for the BQ about the area with the most liked restaurants.
+* Help in the implementation of the BQ: What is the number of users per device model?
 ## Manuela Pacheco Malagón
 ## Diego Ortiz
 

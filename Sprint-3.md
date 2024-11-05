@@ -104,6 +104,14 @@
 * Creation of the graphs in the dashboard for the BQ about the area with the most liked restaurants.
 * Help in the implementation of the BQ: What is the number of users per device model?
 ## Manuela Pacheco Malagón
+* Restaurant detail screen
+* Schedule pop up
+* Eventual Connectivity Strategies for Sign In, Sign Up and Restaurant Detail
+* Ethics video participation
+* Documented eventual connectivity scenarios for Sign In, Sign Up and Restaurant Detail
+* Implemented changes in kotlin for business question: How often does a user leave a review after using the "randomize restaurant" feature?
+* Implemented business question: "What common qualities are shared by the restaurants most frequently added to users' favorites?"
+
 ## Diego Ortiz
 * Restaurant detail screen
 * Eventual connectivity for restaurant list, search screen and restaurant detail 

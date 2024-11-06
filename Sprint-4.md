@@ -1,4 +1,4 @@
-Business questions:
+## Business questions
 
 Type 1: What are the most frequently occurring events within the app?
 

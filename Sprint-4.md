@@ -138,7 +138,31 @@ Type 3: How many times was the Google Maps redirection button cliked in the deta
 
 Type 4: What are the most popular categories according to users?
 
-#  Eventual connectivity strategies
+# Eventual connectivity strategies
+
+## Menu list
+
+| Event Description | The user wants to see the menu list of a restaurant but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the menu list but using old locally saved data.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response |
+| Storage Type      | 1.e. Firestore cache, Coil library's memory and disk cache.                                   |
+| Stored Data Type  | Menu Items Documents, User Document, Image files                                              |
+| Rationale | The menu list isn't going to change and expire frequently, so this public data will be shown from the saved information when there is no connectivity. |
+
+---
+
+| Event Description | The user wants to see a menu list for the first time but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| Possible Antipatterns | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message                                        |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                                |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
+| Stored Data Type  | Strings and XML                                                                                                |
+| Rationale | A message will be shown to the user telling them that there is no connectivity because there is no saved information and the user needs to connect to fetch the desired data. |
+
+---
 
 # Local storage strategies
 

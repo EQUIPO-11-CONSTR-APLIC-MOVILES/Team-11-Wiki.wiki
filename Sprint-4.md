@@ -8,6 +8,24 @@
 
 ## Daniel Escalante Perez (Commit comments including every modification in detail, click to see them)</summary>
 
+* Creation of the MenuItemsRepository, MenuItemsRepositoryImpl, MenuItem, GetRestaurantMenu, MenuItemsUseCases and modification of the AppModule for DI.
+* Implementation of the menu list in the MenuItemsScreen along with the supporting elements: MenuItemCard, MenuItemsEvent, MenuItemsState, MenuItemsViewmodel.
+* Modification of the NavGraph, RestaurantScreen and Route for navigation.
+* Modification of the RestaurantsRepositoryImpl and the UserRepositoryImpl to improve loading times when needing cached information.
+* Modification of the NavigatorViewModel.kt to load restaurants during the splashcreen.
+* Creation of the MapSearchTimesRepository.kt, MapSearchTimesRepositoryImpl.kt, SendMapSearchTimes.kt for sending the event for recording the usage of the pin button in the restaurant detail screen.
+* Modification of the AnalyticsUseCases.kt to include the SendMapSearchTimes use case.
+* Modification of the RestaurantViewModel to call the new use case. Modification of the AnalyticsUseCases file to include the use case.
+* Corresponding modifications to the AppModule.kt.
+* Modification of MapViewModel, MapScreen and MapState to use LRUCache to optimize the image cache in the map.
+* Documentation and analysis of one microoptimization.
+* Implementation and inclusion in the wiki of the eventual connectivity strategy of the menu item list.
+* Implementation and inclusion in the wiki of the caching strategy of the menu list.
+* Implementation of the favorite categories business question.
+* Participation in the ethics video.
+
+
+
 </details>
 
 ## Santiago Chamie Rey

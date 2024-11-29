@@ -169,3 +169,42 @@ Type 4: What are the most popular categories according to users?
 # Multi-threading strategies
 
 # Caching strategies
+
+For the caching strategy of this sprint we included the caching of the menu items that the user has seen. We see that in the `MenuItemsRepositoryImpl`, when a restaurant's menu items are retrieved in the `getMenuItems` method using the `get` method in line 13, firebase calls a `get` that takes a `Source` type parameter which is an enumeration that defines where the information will be retrieved from (`DEFAULT`, `SERVER`, `CACHE`). Since we are not specifying a source in line 13, firebase uses `DEFAULT` in which firebase tries to retrieve the information from the server but fallback on cache. When server returns information successfully, data is saved in cache.
+
+``` kotlin
+
+class MenuItemsRepositoryImpl(
+    private val db: FirebaseFirestore
+): MenuItemsRepository {
+
+    private val TAG = "FIREBASE_MENUITEMS"
+
+    override suspend fun getMenuItems(restaurantId: String): List<MenuItem> {
+        val menuItems = mutableListOf<MenuItem>()
+        try {
+            val snapshot = db
+                .collection("menu_items")
+                .whereEqualTo("restaurantId", restaurantId)
+                .get()
+                .await()
+            for (document in snapshot.documents) {
+                document.toObject<MenuItem>()?.let {
+                    menuItems.add(
+                        it.copy(documentId = document.id)
+                    )
+                }
+            }
+        } catch (e: Exception) {
+            Log.w(TAG, e.toString())
+        }
+        return menuItems
+    }
+}
+
+```
+
+![imagen](https://github.com/user-attachments/assets/ff06c745-3f14-4d32-9499-fffcc8afa1c1)
+
+![imagen](https://github.com/user-attachments/assets/a367b0f8-797b-4c11-a306-8fe419971d29)
+

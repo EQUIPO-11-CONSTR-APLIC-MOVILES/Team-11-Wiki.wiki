@@ -1,3 +1,98 @@
+## Micro optimizations
+### Kotlin
+
+When looking for micro-optimization opportunities we came across our custom cache for the images of the restaurants portrayed in the map. In the map, when pressing a pin, a picture of the restaurant, it’s name and review are shown. The restaurants’ pictures aren’t saved in the coil library’s cache due to it’s incompatibility with the Google Maps library, the images are saved in a list with bitmaps in the view model. This can be optimized because every single image visited is saved rather than the most recent ones. This can be improved by changing the list with an LRU cache structure that keeps the 3 most recent images saved with strong references and the others can be collected by the garbage collector. 
+
+To evaluate the effectiveness of the micro-optimization we profiled memory before implementing the change, more specifically we defined a scenario where the user would enter the search page, then the map in the Uniandes area, trigger a garbage collection event and click on about 6 pins to load the images in memory, return to the search page and then trigger another garbage collection event. With this sequence of events, we could evaluate  how much memory was used under the original and optimized case.
+
+In the `MapState` data class it is seen how the images are saved in a list (line 6) that then it is initialized with the size of the restaurants list. In the `downloadImage` method from the `MapViewModel`, it can be seen how it is checked if the image is already saved (line 2), if it’s not, the image is retrieved via the corresponding use case (line 4), the list is copied into a mutable list to make the modification (lines 5 and 6) and then the state is updated (line 7). This implementation has a lot of problems, first, the images are never dropped within the session and accumulate in the list, additionally, a new list is created whenever a new image is retrieved.
+
+``` kotlin
+
+data class MapState(
+    val restaurants: List<Restaurant> = emptyList(),
+    val startLocation: LatLng = LatLng(4.603096177609384, -74.06584744436493),
+    val isLoading: Boolean = true,
+    val permission: Boolean = true,
+    val images: List<ImageBitmap?> = emptyList(),
+    val idIndexMap: Map<String, Int> = emptyMap(),
+)
+```
+
+``` kotlin
+
+private fun downloadImage(restaurants: List<Restaurant>, index: Int, onGather: suspend () -> Unit) {
+    if (state.images[index] == null) {
+        viewModelScope.launch(Dispatchers.IO) {
+            val bitmap = imageDownloadUseCases.downloadSingleImage(restaurants[index].imageUrl)
+            val images = state.images.toMutableList()
+            images[index] = bitmap
+            state = state.copy(
+                images = images,
+            )
+            withContext(Dispatchers.Main) {
+                onGather()
+            }
+        }
+    }
+}
+
+```
+
+When testing the first version, we analyzed the final amount of native memory (where bitmaps are stored) after executing the scenario. We see how it has an amount of 160 MB.
+
+We analyzed the Shallow Size of the `byte[]` objects which are related to the Bitmap object. We see we get a shallow size of 3,884,271 bytes.
+
+![imagen](https://github.com/user-attachments/assets/fb761a1d-66e3-4504-b3ae-2b9733cf4d7c)
+
+
+Now, the implementation of the micro optimization can be seen. It is highlighted that instead of the list of `ImageBitmap` we see a `LruCache` with integers as keys and `ImageBitmap` as the value (line 6). The `downloadImage` method’s implementation changes slightly, we see how the implementation is drastically shortened because, instead of having to copy the array, save the item and update the state, we just simply insert the image in the LruCache (lines 5-7).
+
+``` kotlin
+
+data class MapState(
+    val restaurants: List<Restaurant> = emptyList(),
+    val startLocation: LatLng = LatLng(4.603096177609384, -74.06584744436493),
+    val isLoading: Boolean = true,
+    val permission: Boolean = true,
+    val images2: LruCache<Int, ImageBitmap> = LruCache(3),
+    val idIndexMap: Map<String, Int> = emptyMap(),
+)
+
+```
+
+``` kotlin
+
+private fun downloadImage(restaurants: List<Restaurant>, index: Int, onGather: suspend () -> Unit) {
+    if (state.images2[index] == null) {
+        viewModelScope.launch(Dispatchers.IO) {
+            val bitmap = imageDownloadUseCases.downloadSingleImage(restaurants[index].imageUrl)
+            if (bitmap != null) {
+                state.images2.put(index, bitmap)
+            }
+            withContext(Dispatchers.Main) {
+                onGather()
+            }
+        }
+    }
+}
+
+```
+
+When studying the used native memory, we see that at the end of the scenario, using the micro optimization, we see that 153.1 MB of memory was used. We see that the difference was 6.9 MB less than the previous case.
+
+We see the `byte[]` objects occupying 3,768,243 bytes which is 116,028 bytes (116 K bytes) less than the test without the implementation. This makes sense because the image files used are most of them below 50K bytes.
+
+![imagen](https://github.com/user-attachments/assets/ae083fe0-2aef-4261-a31d-507122d1416c)
+
+In conclusion, we can say that this micro-optimization improves the use of memory avoiding the constant copying of lists and saving a lot of images. Now, only the 3 most recently seen images are saved into our `LruCache` structure to allow the user to check these images without having to wait for another network request to be completed.
+
+https://developer.android.com/studio/profile/memory-profiler
+https://developer.android.com/topic/performance/graphics/manage-memory
+https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2
+
+
+
 ## Business questions
 
 Type 1: What are the most frequently occurring events within the app?

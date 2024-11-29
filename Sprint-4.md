@@ -1,3 +1,34 @@
+<details close>
+<summary>
+
+# Contributions (Click to open)</summary>
+
+<details close>
+<summary>
+
+## Daniel Escalante Perez (Commit comments including every modification in detail, click to see them)</summary>
+
+</details>
+
+## Santiago Chamie Rey
+* Implemented the flutter profile screen
+* Implemented the local storage strategy flutter
+* Contribution to ethic's video
+* Implemented detail screen map button BQ endpoint
+* Documented local storage strategy
+
+## Luis Felipe Torres
+
+## Samuel Goncalves
+
+## Manuela Pacheco Malagón
+
+
+## Diego Ortiz
+
+
+</details>
+
 ## Micro optimizations
 ### Kotlin
 
@@ -90,8 +121,6 @@ In conclusion, we can say that this micro-optimization improves the use of memor
 https://developer.android.com/studio/profile/memory-profiler
 https://developer.android.com/topic/performance/graphics/manage-memory
 https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2
-
-
 
 ## Business questions
 

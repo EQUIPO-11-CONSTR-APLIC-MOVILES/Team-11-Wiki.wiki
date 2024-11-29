@@ -5,7 +5,7 @@ When looking for micro-optimization opportunities we came across our custom cach
 
 To evaluate the effectiveness of the micro-optimization we profiled memory before implementing the change, more specifically we defined a scenario where the user would enter the search page, then the map in the Uniandes area, trigger a garbage collection event and click on about 6 pins to load the images in memory, return to the search page and then trigger another garbage collection event. With this sequence of events, we could evaluate  how much memory was used under the original and optimized case.
 
-In the `MapState` data class it is seen how the images are saved in a list (line 6) that then it is initialized with the size of the restaurants list. In the `downloadImage` method from the `MapViewModel`, it can be seen how it is checked if the image is already saved (line 2), if it’s not, the image is retrieved via the corresponding use case (line 4), the list is copied into a mutable list to make the modification (lines 5 and 6) and then the state is updated (line 7). This implementation has a lot of problems, first, the images are never dropped within the session and accumulate in the list, additionally, a new list is created whenever a new image is retrieved.
+In the `MapState` data class it is seen how the images are saved in a list **(line 6)** that then it is initialized with the size of the restaurants list. In the `downloadImage` method from the `MapViewModel`, it can be seen how it is checked if the image is already saved **(line 2)**, if it’s not, the image is retrieved via the corresponding use case **(line 4)**, the list is copied into a mutable list to make the modification **(lines 5 and 6)** and then the state is updated **(line 7-9)**. This implementation has a lot of problems, first, the images are never dropped within the session and accumulate in the list, additionally, a new list is created whenever a new image is retrieved.
 
 ``` kotlin
 
@@ -46,7 +46,7 @@ We analyzed the Shallow Size of the `byte[]` objects which are related to the Bi
 ![imagen](https://github.com/user-attachments/assets/fb761a1d-66e3-4504-b3ae-2b9733cf4d7c)
 
 
-Now, the implementation of the micro optimization can be seen. It is highlighted that instead of the list of `ImageBitmap` we see a `LruCache` with integers as keys and `ImageBitmap` as the value (line 6). The `downloadImage` method’s implementation changes slightly, we see how the implementation is drastically shortened because, instead of having to copy the array, save the item and update the state, we just simply insert the image in the LruCache (lines 5-7).
+Now, the implementation of the micro optimization can be seen. It is highlighted that instead of the list of `ImageBitmap` we see a `LruCache` with integers as keys and `ImageBitmap` as the value **(line 6)**. The `downloadImage` method’s implementation changes slightly, we see how the implementation is drastically shortened because, instead of having to copy the array, save the item and update the state, we just simply insert the image in the LruCache **(lines 5-7)**.
 
 ``` kotlin
 

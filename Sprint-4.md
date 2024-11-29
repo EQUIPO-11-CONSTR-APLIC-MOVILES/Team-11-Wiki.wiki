@@ -29,10 +29,10 @@
 
 </details>
 
-## Value Proposition
+# Value Proposition
 
-## Micro optimizations
-### Kotlin
+# Micro optimizations
+## Kotlin
 
 When looking for micro-optimization opportunities we came across our custom cache for the images of the restaurants portrayed in the map. In the map, when pressing a pin, a picture of the restaurant, it’s name and review are shown. The restaurants’ pictures aren’t saved in the coil library’s cache due to it’s incompatibility with the Google Maps library, the images are saved in a list with bitmaps in the view model. This can be optimized because every single image visited is saved rather than the most recent ones. This can be improved by changing the list with an LRU cache structure that keeps the 3 most recent images saved with strong references and the others can be collected by the garbage collector. 
 
@@ -124,9 +124,9 @@ https://developer.android.com/studio/profile/memory-profiler
 https://developer.android.com/topic/performance/graphics/manage-memory
 https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2
 
-## Implemented features
+# Implemented features
 
-## Business questions
+# Business questions
 
 Type 1: What are the most frequently occurring events within the app?
 
@@ -138,10 +138,10 @@ Type 3: How many times was the Google Maps redirection button cliked in the deta
 
 Type 4: What are the most popular categories according to users?
 
-##  Eventual connectivity strategies
+#  Eventual connectivity strategies
 
-## Local storage strategies
+# Local storage strategies
 
-## Multi-threading strategies
+# Multi-threading strategies
 
-## Caching strategies
+# Caching strategies

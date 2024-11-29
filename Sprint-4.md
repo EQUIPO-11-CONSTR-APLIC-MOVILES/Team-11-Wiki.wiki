@@ -122,6 +122,8 @@ https://developer.android.com/studio/profile/memory-profiler
 https://developer.android.com/topic/performance/graphics/manage-memory
 https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2
 
+## Implemented features
+
 ## Business questions
 
 Type 1: What are the most frequently occurring events within the app?
@@ -133,3 +135,11 @@ Type 3: How many reviews are left per week?
 Type 3: How many times was the Google Maps redirection button cliked in the detail screen in the last week?
 
 Type 4: What are the most popular categories according to users?
+
+##  Eventual connectivity strategies
+
+## Local storage strategies
+
+## Multi-threading strategies
+
+## Caching strategies

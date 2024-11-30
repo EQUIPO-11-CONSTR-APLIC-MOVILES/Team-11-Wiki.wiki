@@ -157,8 +157,8 @@ Type 3: How many times was the Google Maps redirection button cliked in the deta
 Type 4: What are the most popular categories according to users?
 
 # Eventual connectivity strategies
-
-## Menu list
+## Kotlin
+### Menu list
 
 | Event Description | The user wants to see the menu list of a restaurant but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|
@@ -181,12 +181,41 @@ Type 4: What are the most popular categories according to users?
 | Rationale | A message will be shown to the user telling them that there is no connectivity because there is no saved information and the user needs to connect to fetch the desired data. |
 
 ---
+## Flutter
+### Menu list
+### Item detail
+### Profile screen
+
+| Event Description | The user wants to update his username but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will save the new name in cache and send it to the database when connection is regained. |
+| Possible Antipatterns | #8 Unclear behavior, #7 Unavailable Functionality after Connection Recovery                                     |
+| Caching + Retrieving Strategy | Cache falling back on network                                                                             |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
+| Stored Data Type  | String                                                                                                |
+| Rationale | The name will be stored in shared preferences and will update the database when connection is regained, so the app continues to work normally |
+
+---
+
+| Event Description | The user wants to log out but has no internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will save the new name in cache and send it to the database when connection is regained. |
+| Possible Antipatterns | #8 Unclear behavior, #7 Unavailable Functionality after Connection Recovery                                     |
+| Caching + Retrieving Strategy | Cache falling back on network                                                                             |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
+| Stored Data Type  | String                                                                                                |
+| Rationale | The name will be stored in shared preferences and will update the database when connection is regained, so the app continues to work normally |
 
 # Local storage strategies
+## Kotlin
+## Flutter
 
 # Multi-threading strategies
+## Kotlin
+## Flutter
 
 # Caching strategies
+## Kotlin
 
 For the caching strategy of this sprint we included the caching of the menu items that the user has seen. We see that in the `MenuItemsRepositoryImpl`, when a restaurant's menu items are retrieved in the `getMenuItems` method using the `get` method in **line 13** (implementation in the first image after the following code), firebase calls a `get` method that takes a `Source` type parameter which is an enumeration (second image after the implementation) that defines where the information will be retrieved from (`DEFAULT`, `SERVER`, `CACHE`). Since we are not specifying a source in **line 13**, firebase uses `DEFAULT` in which firebase tries to retrieve the information from the server but fallback on cache. When server returns information successfully, data is saved in cache.
 
@@ -226,3 +255,6 @@ class MenuItemsRepositoryImpl(
 
 ![imagen](https://github.com/user-attachments/assets/a367b0f8-797b-4c11-a306-8fe419971d29)
 
+## Flutter
+
+# Ethics Video

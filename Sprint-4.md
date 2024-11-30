@@ -210,6 +210,53 @@ Type 4: What are the most popular categories according to users?
 ## Kotlin
 ## Flutter
 
+The local storage strategy in the Flutter app was implemented in the profile screen, where the user can update their username and checkout their profile picture. To implement this, whenever the username is updated, the new value is stored in the app's shared_preferences. Additionally, when these values are required, they are also fetched from shared_preferences.
+``` dart
+Future<String?> getUserName() async {
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    String? name = prefs.getString('user_name');
+    return name;
+  }
+```
+The previous code shows the function to get the username in the user_viewmodel.dart file, which is also a singleton, accessed throughout the app.
+
+``` dart
+Future<void> updateUserName(String newName) async {
+    try {
+      // Get the current user's email
+      String? email = FirebaseAuth.instance.currentUser?.email;
+
+      if (email == null) {
+        throw Exception("User is not logged in.");
+      }
+
+      // Query the user's document in Firestore
+      QuerySnapshot querySnapshot = await _db.collection('users')
+          .where('email', isEqualTo: email)
+          .get();
+
+      if (querySnapshot.docs.isNotEmpty) {
+        // Get the document ID of the user
+        String docId = querySnapshot.docs.first.id;
+
+        // Update the name in Firestore
+        await _db.collection('users').doc(docId).update({'name': newName});
+
+        // Optionally update SharedPreferences if needed
+        final SharedPreferences prefs = await SharedPreferences.getInstance();
+        await prefs.setString('user_name', newName);
+
+        print("User name updated successfully.");
+      } else {
+        print('No user found with email: $email');
+      }
+    } catch (e) {
+      print("Error updating user name: $e");
+    }
+  }
+```
+On the other hand, the method that updates the username, updates the current value stored in shared preferences, as well as sending a petition to firebase, which will be stored by the firebase cache and sent whenever a connection can be made.
+
 # Multi-threading strategies
 ## Kotlin
 ## Flutter

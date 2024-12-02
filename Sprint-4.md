@@ -96,7 +96,16 @@ A comprehensive list of all reviews submitted by users for a specific restaurant
 ### Restaurant detail
 A detailed view for each restaurant that aggregates all relevant information in one place. This screen includes the restaurant's name, description, menu, location, business hours, contact information, user reviews, and personalized match percentage based on user preferences. The goal is to offer users a complete picture of the restaurant to streamline decision-making.
 
+## Sprint 4
 
+### Menu List
+Displays the full menu of a selected restaurant in an organized and visually appealing layout. Users can browse through appetizers, main courses, desserts, and drinks.
+
+### Menu Detail
+Provides an in-depth look at individual menu items. Each item includes a name, description and an accompanying photo.
+
+### User Profile Modifications
+A dedicated section where users can update their personal information, preferences, and settings. Users can change their profile picture and modify their name. 
 
 # Value Proposition
 RestaU aims to revolutionize how students and staff around the Uniandes area discover and access restaurants. By centralizing information, the app addresses the pain points of disorganization, lack of reliable reviews, and inefficiency in finding dining options that match dietary preferences and budgets. Unlike generic alternatives, RestaU offers tailored solutions designed specifically for the unique needs of this community.

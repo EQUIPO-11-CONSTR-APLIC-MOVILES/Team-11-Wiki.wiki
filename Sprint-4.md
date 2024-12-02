@@ -60,6 +60,12 @@
 
 </details>
 
+# Features Delivered
+## Sprint 2
+## Sprint 3
+## Sprint 4
+
+
 # Value Proposition
 RestaU aims to revolutionize how students and staff around the Uniandes area discover and access restaurants. By centralizing information, the app addresses the pain points of disorganization, lack of reliable reviews, and inefficiency in finding dining options that match dietary preferences and budgets. Unlike generic alternatives, RestaU offers tailored solutions designed specifically for the unique needs of this community.
 

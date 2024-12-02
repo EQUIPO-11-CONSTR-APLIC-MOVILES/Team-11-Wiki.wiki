@@ -96,6 +96,9 @@ A comprehensive list of all reviews submitted by users for a specific restaurant
 ### Restaurant detail
 A detailed view for each restaurant that aggregates all relevant information in one place. This screen includes the restaurant's name, description, menu, location, business hours, contact information, user reviews, and personalized match percentage based on user preferences. The goal is to offer users a complete picture of the restaurant to streamline decision-making.
 
+### Random Restaurant
+A fun feature designed to help indecisive users quickly choose a dining spot. With a simple tap on the "Random Restaurant" button, the app selects a restaurant from the user’s liked restaurants. The result is presented with key details, such as name, cuisine type, and match percentage. This feature encourages users to explore new places while saving time in decision-making.
+
 ## Sprint 4
 
 ### Menu List

@@ -208,6 +208,75 @@ Type 4: What are the most popular categories according to users?
 
 # Local storage strategies
 ## Kotlin
+
+The local storage strategy in Kotlin uses SharedPreferences as a persistent cache to optimize access to user data. This approach reduces the need for frequent queries to Firebase and enhances performance by enabling quick, local data retrieval.
+
+When the getUser function is called, it first checks SharedPreferences for the requested user’s data. If found, the data is deserialized using Gson and returned immediately, avoiding a Firebase query. If the data is not present locally, the function queries Firebase and, upon successfully fetching the data, stores it in SharedPreferences for future use. This caching mechanism minimizes redundant network requests.
+
+``` kotlin
+
+override suspend fun getUser(email: String): User {
+        val sharedPreferences = context.getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)
+        val userJson = sharedPreferences.getString(email, null)
+        var user: User
+
+        if (userJson != null) {
+            user = Gson().fromJson(userJson, User::class.java)
+        } else {
+            try {
+                val snapshot = db
+                    .collection("users")
+                    .whereEqualTo("email", email)
+                    .get()
+                    .await()
+                user = User()
+                for (document in snapshot.documents) {
+                    document.toObject<User>()?.let {
+                        user = it.copy(documentId = document.id)
+                    }
+                }
+
+                val editor = sharedPreferences.edit()
+                editor.putString(email, Gson().toJson(user))
+                editor.apply()
+            } catch (e: Exception) {
+                Log.w(TAG, e.toString())
+                user = User()
+            }
+        }
+        return user
+    }
+
+```
+
+Updates to user data, such as with the updateUserInfo function, are synchronized with both Firebase and SharedPreferences. Once the updates are successfully sent to Firebase, the new data is stored locally, ensuring that SharedPreferences always reflect the latest user information. Each user is stored independently in SharedPreferences, with their email address serving as the unique key. This design supports applications with multiple users, keeping their data separate and easily accessible.
+
+``` kotlin
+
+    override suspend fun updateUserInfo(user: User): Boolean {
+        return try {
+            val info = mapOf(
+                "name" to user.name,
+                "profilePic" to user.profilePic
+            )
+
+            db.collection("users").document(user.documentId).set(info, SetOptions.merge()).await()
+
+            val sharedPreferences = context.getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)
+            val editor = sharedPreferences.edit()
+            editor.putString(user.email, Gson().toJson(user))
+            editor.apply()
+
+            true
+        } catch (e: Exception) {
+            Log.e("UsersRepository", "updateUserInfo: failure", e)
+            false
+        }
+    }
+```
+
+By combining SharedPreferences for local storage and Firebase as the primary data source, this strategy achieves an efficient balance between performance and data consistency, offering a seamless experience for managing user information.
+
 ## Flutter
 
 The local storage strategy in the Flutter app was implemented in the profile screen, where the user can update their username and checkout their profile picture. To implement this, whenever the username is updated, the new value is stored in the app's shared_preferences. Additionally, when these values are required, they are also fetched from shared_preferences.

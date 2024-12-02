@@ -147,6 +147,28 @@ We see the `byte[]` objects occupying 3,768,243 bytes which is 116,028 bytes (11
 
 In conclusion, we can say that this micro-optimization improves the use of memory avoiding the constant copying of lists and saving a lot of images. Now, only the 3 most recently seen images are saved into our `LruCache` structure to allow the user to check these images without having to wait for another network request to be completed.
 
+---
+
+## Use indexed loops instead of iterator and for-each loop
+
+In this micro-optimization the goal was to identify the performance impact between two implementations: iterating directly over the list objects (items(restaurants)) and using indices to access the elements (items(restaurants.size)) in the search screen. This analysis aims to document the findings and justify the final decision based on measurable data.
+
+
+In the original implementation, which directly iterated over the list objects, we observed a higher number of memory allocations, particularly for structures like float[], int[], and Object[]. This is because Jetpack Compose creates additional references to the objects during iteration, which can introduce minor overhead in terms of allocations. However, this implementation optimizes object management at the recomposition level, as Compose can more efficiently track changes to the rendered elements.
+
+![image](https://github.com/user-attachments/assets/63c3f09d-7e04-4e0d-a3cb-95e38aba519e)
+![image](https://github.com/user-attachments/assets/665e4811-5ab4-4a8e-825d-cd0b2ce94173)
+
+Switching to the index-based implementation resulted in a significant reduction in memory allocations, especially for structures like float[]. This is because accessing the list elements directly via their indices avoids creating extra references during iteration. This optimization is beneficial in scenarios where frequent allocations are a bottleneck, such as rendering large lists or running on resource-constrained devices.
+
+![image](https://github.com/user-attachments/assets/73d2e0ad-080f-4984-bf61-14baf193b3e8)
+![image](https://github.com/user-attachments/assets/07fc303c-7db6-4332-bcc0-75eb62b6c60f)
+
+When comparing the total memory usage between both implementations, we found only a minor difference. This suggests that there was no substantial improvement in this area, and the variations observed could be attributed to external factors, such as the system’s internal memory handling during tests. Since the difference is negligible, the results can fluctuate slightly between runs, making it difficult to claim a definitive advantage in terms of total memory usage for either approach.
+
+After analyzing the metrics and the main use cases of our application, we decided to retain the original implementation that directly iterates over the objects. This decision aligns with Jetpack Compose best practices, ensuring more efficient recomposition handling and a more consistent experience on low-resource devices. Additionally, we prioritized code clarity to facilitate long-term maintenance.
+
+
 https://developer.android.com/studio/profile/memory-profiler
 https://developer.android.com/topic/performance/graphics/manage-memory
 https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2

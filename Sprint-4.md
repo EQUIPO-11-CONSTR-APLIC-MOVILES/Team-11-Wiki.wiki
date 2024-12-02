@@ -62,8 +62,29 @@
 
 # Features Delivered
 ## Sprint 2
-## Sprint 3
-## Sprint 4
+### Restaurant Listing
+Depending on the location of the user and the established search radius, this context aware feature will automatically adapt and show the restaurants near the user. This will improve the user's experience by narrowing down the restaurant search space by showing only the restaurants the user is willing to reach/transport to. This will allow the user to find a restaurant within distances he/she feels comfortable with.
+
+### Open Restaurants Listing
+A dedicated section in the app highlights only the restaurants currently open based on real-time business hours. This feature ensures that users can instantly find operational dining options, saving time and avoiding inconvenience.
+
+### Recommended Restaurants Listing
+For the smart feature there is a section in the home screen that recommends the user restaurants they might like and improve their experience through the highlighting of restaurants that match their registered likings in the app. They will see this information by just pressing the "For you" button in the home screen.
+
+### Liked Restaurants Listing
+This section allows users to easily access and manage their list of favorite restaurants. By keeping track of liked places, users can quickly revisit or recommend them to friends and family, enhancing their overall dining experience.
+
+### User Authentication
+Login and register screens for users to enjoy all the personalization the app offers. This feature ensures secure access and allows users to save their preferences and interactions across devices.
+
+### Set User Preferences (e.g. cuisine types, dietary restrictions)
+A menu where users can specify their favorite cuisines, dietary needs, and other preferences. This information helps tailor restaurant recommendations, menus, and listings, making the app feel uniquely personalized.
+
+### Search Restaurant
+Functionality that uses the phone's microphone to listen to the user's voice to fill the search field with their words when searching for restaurants in the search screen. This feature enables hands-free searching, improving accessibility and convenience.
+
+### Interactive Map with personalized cards for the restaurants
+A visually dynamic map feature that shows restaurants as interactive cards. These cards display essential details like the name, distance, ratings, and current status of each restaurant, offering a seamless exploration experience for users.
 
 
 # Value Proposition

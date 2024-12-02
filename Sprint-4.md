@@ -57,6 +57,17 @@
 </details>
 
 # Value Proposition
+RestaU aims to revolutionize how students and staff around the Uniandes area discover and access restaurants. By centralizing information, the app addresses the pain points of disorganization, lack of reliable reviews, and inefficiency in finding dining options that match dietary preferences and budgets. Unlike generic alternatives, RestaU offers tailored solutions designed specifically for the unique needs of this community.
+
+Our core features empower users to make informed dining decisions. With comprehensive restaurant details such as menus, reviews, average pricing, and operating hours, users can quickly evaluate their options. Advanced filters allow users to search by criteria like budget, type of cuisine, seating arrangements, and user ratings. Additionally, the randomizer feature removes decision fatigue, offering users an exciting way to explore their favorite or nearby restaurants. Integration with maps ensures seamless navigation, eliminating frustration from finding closed or inconveniently located eateries. These features enhance user satisfaction by providing convenience and minimizing the time spent choosing a restaurant.
+
+RestaU’s implemented business questions demonstrate our commitment to data-driven decisions. By analyzing metrics such as the most popular categories, user preferences, and interaction patterns, we ensure that the platform evolves to meet user expectations. For example, identifying frequently clicked categories or popular times for Google Maps redirection helps us fine-tune recommendations and provide valuable insights to restaurant partners. Tracking reviews over time encourages community interaction, creating a reliable and dynamic ecosystem of feedback.
+
+The revenue model of RestaU ensures sustainability and growth. By offering advertising opportunities to local restaurants, such as promoting their listings in search results or highlighting them on the map, we provide them with a cost-effective way to reach their target audience. This strategy not only generates revenue but also supports new and small businesses by increasing their visibility, fostering a more vibrant and diverse gastronomic community around the campus.
+
+Our technical optimizations enhance user experience and ensure efficient performance. For example, caching strategies, such as storing menu items locally or optimizing image handling with an LRU cache, reduce latency and improve app responsiveness. By minimizing memory usage and network dependency, these micro-optimizations deliver a smoother experience, even on resource-constrained devices. Additionally, features like local storage in the profile screen enhance personalization and reliability, ensuring a consistent user experience even when offline.
+
+RestaU stands out for its commitment to community-building and inclusivity. By enabling users to share reviews and display their favorite restaurants, we foster a sense of connection. Highlighting new restaurants ensures continuous discovery while supporting the growth of emerging businesses. These elements differentiate RestaU from generic platforms, making it a unique and indispensable tool for the Uniandes community.
 
 # Micro optimizations
 ## Kotlin

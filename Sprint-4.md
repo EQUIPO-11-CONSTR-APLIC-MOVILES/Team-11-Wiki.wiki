@@ -151,17 +151,57 @@ In conclusion, we can say that this micro-optimization improves the use of memor
 
 ## Use indexed loops instead of iterator and for-each loop
 
-In this micro-optimization the goal was to identify the performance impact between two implementations: iterating directly over the list objects (items(restaurants)) and using indices to access the elements (items(restaurants.size)) in the search screen. This analysis aims to document the findings and justify the final decision based on measurable data.
+In this micro-optimization the goal was to identify the performance impact between two implementations: iterating directly over the list objects (`items(restaurants)`) and using indices to access the elements (`items(restaurants.size)`) in the search screen. This analysis aims to document the findings and justify the final decision based on measurable data.
 
 
-In the original implementation, which directly iterated over the list objects, we observed a higher number of memory allocations, particularly for structures like float[], int[], and Object[]. This is because Jetpack Compose creates additional references to the objects during iteration, which can introduce minor overhead in terms of allocations. However, this implementation optimizes object management at the recomposition level, as Compose can more efficiently track changes to the rendered elements.
+In the original implementation, which directly iterated over the list objects, we observed a higher number of memory allocations, particularly for structures like `float[]`, `int[]`, and `Object[]`. This is because Jetpack Compose creates additional references to the objects during iteration, which can introduce minor overhead in terms of allocations. However, this implementation optimizes object management at the recomposition level, as Compose can more efficiently track changes to the rendered elements.
 
+Before micro-optmization:
+``` kotlin
+        items(restaurants) { restaurant ->
+            RestaurantCard(
+                isNew = false,
+                isFavorite = true,
+                restaurantId = restaurant.documentId,
+                name = restaurant.name,
+                imageUrl = restaurant.imageUrl,
+                placeName = restaurant.placeName,
+                averageRating = restaurant.averageRating.toFloat(),
+                onFavorite = {},
+                onClick = { onRestaurantClick(restaurant) },
+                showLikeButton = false
+            )
+            Spacer(modifier = modifier.height(29.dp))
+        }
+```
+After micro-optmization:
+``` kotlin
+        items(restaurants.size) { index ->
+            RestaurantCard(
+                isNew = false,
+                isFavorite = false,
+                restaurantId = restaurants[index].documentId,
+                name = restaurants[index].name,
+                imageUrl = restaurants[index].imageUrl,
+                placeName = restaurants[index].placeName,
+                averageRating = restaurants[index].averageRating.toFloat(),
+                onFavorite = {},
+                onClick = { onRestaurantClick(restaurants[index]) },
+                showLikeButton = false
+            )
+            Spacer(modifier = modifier.height(29.dp))
+        }
+```
+Before micro-optmization:
 ![image](https://github.com/user-attachments/assets/63c3f09d-7e04-4e0d-a3cb-95e38aba519e)
+After micro-optmization:
 ![image](https://github.com/user-attachments/assets/665e4811-5ab4-4a8e-825d-cd0b2ce94173)
 
 Switching to the index-based implementation resulted in a significant reduction in memory allocations, especially for structures like float[]. This is because accessing the list elements directly via their indices avoids creating extra references during iteration. This optimization is beneficial in scenarios where frequent allocations are a bottleneck, such as rendering large lists or running on resource-constrained devices.
 
+Before micro-optmization:
 ![image](https://github.com/user-attachments/assets/73d2e0ad-080f-4984-bf61-14baf193b3e8)
+After micro-optmization:
 ![image](https://github.com/user-attachments/assets/07fc303c-7db6-4332-bcc0-75eb62b6c60f)
 
 When comparing the total memory usage between both implementations, we found only a minor difference. This suggests that there was no substantial improvement in this area, and the variations observed could be attributed to external factors, such as the system’s internal memory handling during tests. Since the difference is negligible, the results can fluctuate slightly between runs, making it difficult to claim a definitive advantage in terms of total memory usage for either approach.

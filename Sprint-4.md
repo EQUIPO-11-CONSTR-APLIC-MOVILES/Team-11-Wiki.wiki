@@ -33,7 +33,9 @@
 * Implemented the local storage strategy flutter
 * Contribution to ethic's video
 * Implemented detail screen map button BQ endpoint
-* Documented local storage strategy
+* Documented local storage strategy 
+* Documented eventual connectivity strategy for profile screen
+* Editted and uploaded ethic's video
 
 ## Luis Felipe Torres
 * Implemented menu item detail

@@ -524,4 +524,4 @@ class MenuItemsRepositoryImpl(
 
 ## Flutter
 
-# Ethics Video
+# [Ethics Video](https://drive.google.com/file/d/1QozRYO1QG0Tm-AXJRO9zFqak1qK-etF5/view?usp=sharing)

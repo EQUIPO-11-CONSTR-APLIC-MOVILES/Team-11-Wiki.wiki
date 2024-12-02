@@ -224,7 +224,28 @@ Type 4: What are the most popular categories according to users?
 
 ---
 ## Flutter
+
 ### Menu list
+
+| Event Description | The user wants once on the restaurant detail screen wants to see the menu but lost connection. |
+|-------------------|------------------------------------------------------------------------------------------------|
+| System Response   | The system will still show the menu list but using the last locally saved data.              |
+| Possible Antipatterns | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message                        |
+| Caching + Retrieving Strategy | #3 Network falling back to cache, #4 Cached on network response |
+| Storage Type      | 1.e. Firestore cache.                                   |
+| Stored Data Type  | Menu Items Documents, User Document, Image files                                              |
+| Rationale | The menu is quite static information that does not change very often. |
+
+---
+
+| Event Description | The user wants to see a menu list for the first time but lost internet connection. |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| System Response   | The system will show a message suggesting the user to connect its device to internet. |
+| Possible Antipatterns | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message                                        |
+| Caching + Retrieving Strategy | #6 Generic fallback                                                                                |
+| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
+| Stored Data Type  | Strings and XML                                                                                                |
+| Rationale | A message will be shown to the user telling them that the internet connection is compulsory to display the menu this time. |
 ### Item detail
 ### Profile screen
 

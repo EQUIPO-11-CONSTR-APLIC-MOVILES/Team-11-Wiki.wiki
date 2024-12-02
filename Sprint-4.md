@@ -308,7 +308,10 @@ Type 4: What are the most popular categories according to users?
 | Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
 | Stored Data Type  | Strings and XML                                                                                                |
 | Rationale | A message will be shown to the user telling them that the internet connection is compulsory to display the menu this time. |
+
 ### Item detail
+
+
 ### Profile screen
 
 | Event Description | The user wants to update his username but has no internet connection. |
@@ -324,12 +327,12 @@ Type 4: What are the most popular categories according to users?
 
 | Event Description | The user wants to log out but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------------------------|
-| System Response   | The system will save the new name in cache and send it to the database when connection is regained. |
-| Possible Antipatterns | #8 Unclear behavior, #7 Unavailable Functionality after Connection Recovery                                     |
+| System Response   | The system will allow the user to log out. |
+| Possible Antipatterns | #8 Unclear behavior, #6 Redirection without connectivity check                                     |
 | Caching + Retrieving Strategy | Cache falling back on network                                                                             |
-| Storage Type      | 1.d. App's stored files with texts and icons.                                                                  |
-| Stored Data Type  | String                                                                                                |
-| Rationale | The name will be stored in shared preferences and will update the database when connection is regained, so the app continues to work normally |
+| Storage Type      | N/A                                                                |
+| Stored Data Type  | N/A |
+| Rationale | The user will be able to perform this task as if they had connection |
 
 # Local storage strategies
 ## Kotlin

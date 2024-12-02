@@ -180,7 +180,7 @@ Type 4: What are the most popular categories according to users?
 | Stored Data Type  | Strings and XML                                                                                                |
 | Rationale | A message will be shown to the user telling them that there is no connectivity because there is no saved information and the user needs to connect to fetch the desired data. |
 
-###Profile screen
+### Profile screen
 
 | Event Description | The user wants to see his profile information but has no internet connection. |
 |-------------------|------------------------------------------------------------------------------------------------|

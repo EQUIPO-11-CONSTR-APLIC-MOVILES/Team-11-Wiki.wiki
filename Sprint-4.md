@@ -39,6 +39,15 @@
 
 ## Samuel Goncalves
 
+* Implemented the Kotlin profile screen.
+* Implemented the local storage strategy kotlin with SharedPreferences.
+* Contribution to ethic's video.
+* Implemented reviews left per week BQ endpoint.
+* Documented local storage strategy in kotlin.
+* Logout implementation.
+* Eventual connectivity strategies documentation profile screen.
+* Update user information implementation across the app.
+
 ## Manuela Pacheco Malagón
 
 

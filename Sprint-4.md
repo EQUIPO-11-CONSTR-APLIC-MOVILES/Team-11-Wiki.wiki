@@ -36,6 +36,10 @@
 * Documented local storage strategy
 
 ## Luis Felipe Torres
+* Implemented menu item detail
+* Implemented BQ: What is the match percentage between a restaurant and the user preferences?
+* Implemented BQ: How far is a restaurant from the user?
+* Participation in the ethics video.
 
 ## Samuel Goncalves
 

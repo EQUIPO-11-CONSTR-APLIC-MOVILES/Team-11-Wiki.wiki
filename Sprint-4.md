@@ -86,6 +86,17 @@ Functionality that uses the phone's microphone to listen to the user's voice to 
 ### Interactive Map with personalized cards for the restaurants
 A visually dynamic map feature that shows restaurants as interactive cards. These cards display essential details like the name, distance, ratings, and current status of each restaurant, offering a seamless exploration experience for users.
 
+## Sprint 3
+### Write Review
+Users can share their dining experiences by writing reviews for restaurants they have visited. This feature includes a user-friendly interface where users can rate restaurants and provide comments. This helps create a reliable database of feedback that enhances the community-driven aspect of the app.
+
+### Review Listing
+A comprehensive list of all reviews submitted by users for a specific restaurant. This feature organizes reviews in an intuitive format.
+
+### Restaurant detail
+A detailed view for each restaurant that aggregates all relevant information in one place. This screen includes the restaurant's name, description, menu, location, business hours, contact information, user reviews, and personalized match percentage based on user preferences. The goal is to offer users a complete picture of the restaurant to streamline decision-making.
+
+
 
 # Value Proposition
 RestaU aims to revolutionize how students and staff around the Uniandes area discover and access restaurants. By centralizing information, the app addresses the pain points of disorganization, lack of reliable reviews, and inefficiency in finding dining options that match dietary preferences and budgets. Unlike generic alternatives, RestaU offers tailored solutions designed specifically for the unique needs of this community.

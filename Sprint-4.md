@@ -149,7 +149,7 @@ In conclusion, we can say that this micro-optimization improves the use of memor
 
 ---
 
-## Use indexed loops instead of iterator and for-each loop
+### Use indexed loops instead of iterator and for-each loop
 
 In this micro-optimization the goal was to identify the performance impact between two implementations: iterating directly over the list objects (`items(restaurants)`) and using indices to access the elements (`items(restaurants.size)`) in the search screen. This analysis aims to document the findings and justify the final decision based on measurable data.
 
@@ -197,7 +197,7 @@ Before micro-optmization:
 After micro-optmization:
 ![image](https://github.com/user-attachments/assets/665e4811-5ab4-4a8e-825d-cd0b2ce94173)
 
-Switching to the index-based implementation resulted in a significant reduction in memory allocations, especially for structures like float[]. This is because accessing the list elements directly via their indices avoids creating extra references during iteration. This optimization is beneficial in scenarios where frequent allocations are a bottleneck, such as rendering large lists or running on resource-constrained devices.
+Switching to the index-based implementation resulted in a significant reduction in memory allocations, especially for structures like `float[]`. This is because accessing the list elements directly via their indices avoids creating extra references during iteration. This optimization is beneficial in scenarios where frequent allocations are a bottleneck, such as rendering large lists or running on resource-constrained devices.
 
 Before micro-optmization:
 ![image](https://github.com/user-attachments/assets/73d2e0ad-080f-4984-bf61-14baf193b3e8)

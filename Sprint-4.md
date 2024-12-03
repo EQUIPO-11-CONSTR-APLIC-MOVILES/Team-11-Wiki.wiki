@@ -294,6 +294,32 @@ https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2
 
 # Business questions
 
+## Sprint 2
+
+Type 1: What features are causing the app to crash unexpectedly?
+
+Type 2: Is there a new restaurant nearby that matches the user's 'liked' cuisine types?
+
+Type 3: What are the screens where the users in average spend the least time weekly?
+
+Type 3: What are the most common navigation paths users take within the app?
+
+Type 4: What are the most searched cuisines or types of food by the users?
+
+Type 5: Which of the app's features are the most used?
+## Sprint 3
+Type 1: What is the number of users per device model?
+
+Type 2: What restaurant(s) have been the most liked or positively reviewed this week?
+
+Type 2: What percentage of the restaurants has the user left a review in?
+
+Type 3: How often does a user leave a review after using the "randomize restaurant" feature?
+
+Type 4: What common qualities are shared by the restaurants most frequently added to users' favorites?
+
+Type 5: In what area are the restaurants that are the most liked?
+## Sprint 4
 Type 1: What are the most frequently occurring events within the app?
 
 Type 2: What is the match percentage between a restaurant and the user preferences?

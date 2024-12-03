@@ -287,8 +287,6 @@ https://developer.android.com/studio/profile/memory-profiler
 https://developer.android.com/topic/performance/graphics/manage-memory
 https://www.kodeco.com/4557771-android-memory-profiler-getting-started/page/2
 
-# Implemented features
-
 # Business questions
 
 Type 1: What are the most frequently occurring events within the app?

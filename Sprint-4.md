@@ -23,6 +23,8 @@
 * Implementation and inclusion in the wiki of the caching strategy of the menu list.
 * Implementation of the favorite categories business question.
 * Participation in the ethics video.
+* Updating shared preferences to include the likes in the local storage and fix the likes feature.
+* Including error icon on menu item images for when image network request fails.
 
 
 

@@ -39,7 +39,7 @@
 
 ## Luis Felipe Torres
 * Implemented menu item detail
-* Implemented BQ: What is the match percentage between a restaurant and the user preferences?
+* Implemented BQ Presentation: What is the match percentage between a restaurant and the user preferences?
 * Implemented BQ: How far is a restaurant from the user?
 * Participation in the ethics video.
 
@@ -55,7 +55,14 @@
 * Update user information implementation across the app.
 
 ## Manuela Pacheco Malagón
-
+* Menu Detail re design
+* Menu Detail Implementation
+* Implemented BQ: What is the match percentage between a restaurant and the user preferences?
+* Implemented BQ Presentation: How far is a restaurant from the user?
+* Documented Multithreading strategy
+* Listed Delivered Features
+* Eventual connectivity strategies documentation for Menu Detail
+* Participation in the ethics video.
 
 ## Diego Ortiz
 

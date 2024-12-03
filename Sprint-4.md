@@ -547,6 +547,46 @@ On the other hand, the method that updates the username, updates the current val
 
 # Multi-threading strategies
 ## Kotlin
+MenuDetailViewModel employs multithreading through Coroutines, using viewModelScope to perform background tasks without blocking the main thread. When the MenuDetail Screen is launched it initiates a coroutine using viewModelScope.launch, which runs in the background to retrieve a menu item from the MenuItemsUseCases asynchronously. This design ensures that even when the operation involves network delays, the main thread remains free to handle user interactions.
+
+´´´
+private fun onLaunch(itemID: String){
+        viewModelScope.launch {
+            try {
+
+                val item = menuItemsUseCases.getMenuItem(itemID)
+                state = state.copy(item = item)
+
+                showFallback = !isConnected.value && item.documentId.isEmpty()
+
+            } catch (e: Exception) {
+                Log.e("MenuDetailViewModel", "Error during onLaunch", e)
+            }
+        }
+    }
+´´´
+
+The getMenuItem function in MenuItemsUseCases interacts with Firestore to fetch a document associated with a menu item. This operation leverages the await() function to suspend execution until the asynchronous Firestore call completes, without blocking the thread.
+
+´´´
+    override suspend fun getMenuItem(itemID: String): MenuItem {
+        try{
+            val snapshot = db
+                .collection("menu_items")
+                .document(itemID)
+                .get()
+                .await()
+
+            return snapshot.toObject<MenuItem>()?.copy(documentId = snapshot.id) ?: MenuItem()
+        } catch (e: Exception) {
+            Log.w(TAG, e.toString())
+            return MenuItem()
+        }
+    }
+´´´
+
+This use of multithreading provides UI responsiveness and lifecycle-aware resource management. Coroutines launched with viewModelScope are automatically canceled when the ViewModel is cleared, preventing memory leaks. 
+
 ## Flutter
 
 # Caching strategies

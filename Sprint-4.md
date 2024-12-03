@@ -549,7 +549,7 @@ On the other hand, the method that updates the username, updates the current val
 ## Kotlin
 MenuDetailViewModel employs multithreading through Coroutines, using viewModelScope to perform background tasks without blocking the main thread. When the MenuDetail Screen is launched it initiates a coroutine using viewModelScope.launch, which runs in the background to retrieve a menu item from the MenuItemsUseCases asynchronously. This design ensures that even when the operation involves network delays, the main thread remains free to handle user interactions.
 
-```
+``` kotlin
 private fun onLaunch(itemID: String){
         viewModelScope.launch {
             try {
@@ -568,7 +568,7 @@ private fun onLaunch(itemID: String){
 
 The getMenuItem function in MenuItemsUseCases interacts with Firestore to fetch a document associated with a menu item. This operation leverages the await() function to suspend execution until the asynchronous Firestore call completes, without blocking the thread.
 
-```
+``` kotlin
     override suspend fun getMenuItem(itemID: String): MenuItem {
         try{
             val snapshot = db

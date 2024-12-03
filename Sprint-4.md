@@ -597,6 +597,23 @@ This use of multithreading provides UI responsiveness and lifecycle-aware resour
 
 ## Flutter
 
+The MenuScreen class utilizes asynchronous programming via Future to fetch data without blocking the UI. This is evident in the _fetchMenuItems method, which determines whether to fetch menu items from Firestore (online) or from a local cache (offline) based on the device's connectivity status. The method uses the async/await keywords to handle asynchronous operations, such as checking connectivity with Connectivity().checkConnectivity() and retrieving data using repository methods like fetchMenuItemsByRestaurantId or getCachedMenuItems. This ensures smooth and efficient data fetching while keeping the UI responsive.
+
+The class also employs a FutureBuilder to dynamically update the UI based on the state of the Future returned by _fetchMenuItems. While waiting for the data, a loading spinner (CircularProgressIndicator) is displayed. In the case of an error or no data, appropriate messages are shown. Once the data is successfully fetched, a list of menu items is displayed using a ListView.builder. The repository methods themselves, such as fetchMenuItemsByRestaurantId and getCachedMenuItems, handle Firestore and local cache operations asynchronously, making the data layer efficient and non-blocking.
+
+``` dart
+
+Future<List<MenuItem>> _fetchMenuItems() async {
+  var connectivityResult = await Connectivity().checkConnectivity();
+  if (connectivityResult == ConnectivityResult.none) {
+    return MenuItemsRepository().getCachedMenuItems(restaurantID);
+  } else {
+    return MenuItemsRepository().fetchMenuItemsByRestaurantId(restaurantID);
+  }
+}
+
+
+```
 # Caching strategies
 ## Kotlin
 

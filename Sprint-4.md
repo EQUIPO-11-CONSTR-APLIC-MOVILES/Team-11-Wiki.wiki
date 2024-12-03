@@ -640,4 +640,31 @@ class MenuItemsRepositoryImpl(
 
 ## Flutter
 
+The caching strategy in the Flutter app was implemented in the menu detail screen, where the menu item is displayed. When the user navigates to the menu detail screen, the app first checks if the menu item is already stored in the cache. If the item is found, it is displayed immediately, enhancing the user experience by reducing loading times. If the item is not cached, the app fetches the data from the server and stores it in the cache for future use.
+
+This can be seen in the following code:
+``` dart
+CachedNetworkImage(
+    imageUrl: menuItem.imageUrl,
+    fit: BoxFit.fill,
+    placeholder: (context, url) => const CircularProgressIndicator(),
+    errorWidget: (context, url, error) => const Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+        Icon(
+            Icons.error,
+            size: 50,
+        ),
+        SizedBox(height: 8),
+        Text(
+            'Unable to load image (connect to internet)',
+            textAlign: TextAlign.center,
+        ),
+        SizedBox(height: 16.0),
+        ],
+    ),
+)
+```
+Which shows a Circular progress Indicator when the image is being loaded, and an error message when the image cannot be loaded.
+
 # [Ethics Video](https://drive.google.com/file/d/1QozRYO1QG0Tm-AXJRO9zFqak1qK-etF5/view?usp=sharing)

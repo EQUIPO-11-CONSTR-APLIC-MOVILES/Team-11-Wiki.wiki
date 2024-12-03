@@ -68,6 +68,9 @@
 
 ## Diego Ortiz
 
+* Implemented menu screen
+* Implemented BQ: What is average rating per week?
+* Participation in the ethics video.
 
 </details>
 
